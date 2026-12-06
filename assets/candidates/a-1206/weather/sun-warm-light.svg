@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 384" width="768" height="384">
+<title>Sunny amber light, transparent background-only weather overlay</title>
+<defs><radialGradient id="warm" cx="79%" cy="5%" r="75%">
+ <stop offset="0" stop-color="#ffdb83" stop-opacity=".22"/>
+ <stop offset=".44" stop-color="#ffab66" stop-opacity=".1"/>
+ <stop offset="1" stop-color="#ffab66" stop-opacity="0"/>
+</radialGradient></defs>
+<rect width="768" height="384" fill="url(#warm)"/>
+</svg>

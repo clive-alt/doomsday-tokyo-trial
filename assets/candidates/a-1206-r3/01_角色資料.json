@@ -1,0 +1,292 @@
+{
+  "sourceOfTruth": "00_製作人方向與交付順序.md",
+  "baseRosterFirst": [
+    "chef",
+    "baseball-student",
+    "arcade-geek"
+  ],
+  "previewRosterCount": 33,
+  "fieldCapCandidate": 10,
+  "clipsRequired": [
+    "idle",
+    "walk",
+    "attack",
+    "skill",
+    "hit",
+    "downed",
+    "camp"
+  ],
+  "animationImport": "HOLD_ALL_EXISTING_UNREVIEWED",
+  "characterRows": [
+    {
+      "id": "chef",
+      "name": "廚師",
+      "group": "base-roster-confirmed",
+      "normalAttackProp": "菜刀",
+      "signatureSkill": "補血",
+      "staticPortrait": "roles/starter/chef-pose-a.png",
+      "animation": "HOLD",
+      "writeOverSave": false
+    },
+    {
+      "id": "baseball-student",
+      "name": "女學生",
+      "group": "base-roster-confirmed",
+      "normalAttackProp": "球棒",
+      "signatureSkill": "鼓舞補氣，跟攻速支援相連",
+      "staticPortrait": "roles/starter/baseball-student-pose-a.png",
+      "animation": "HOLD",
+      "writeOverSave": false
+    },
+    {
+      "id": "arcade-geek",
+      "name": "宅男學生",
+      "group": "base-roster-confirmed",
+      "normalAttackProp": "小刀",
+      "signatureSkill": "丟學具",
+      "staticPortrait": "roles/starter/arcade-geek-pose-a.png",
+      "animation": "HOLD",
+      "writeOverSave": false
+    },
+    {
+      "id": "traffic-officer",
+      "name": "巡警",
+      "group": "draft-not-unlocked",
+      "staticPortrait": "roles/candidate-support/traffic-officer-pose-a.png",
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "heavy-support",
+      "name": "重裝援軍",
+      "group": "draft-not-unlocked",
+      "staticPortrait": "roles/candidate-support/heavy-support-pose-a.png",
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "radio-mechanic",
+      "name": "通訊技師",
+      "group": "draft-not-unlocked",
+      "staticPortrait": "roles/candidate-support/radio-mechanic-pose-a.png",
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "courier",
+      "name": "快遞員",
+      "group": "draft-not-unlocked",
+      "staticPortrait": "roles/candidate-support/courier-pose.png",
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "heat-trooper",
+      "name": "高熱救援隊",
+      "group": "draft-not-unlocked",
+      "staticPortrait": "roles/candidate-support/heat-trooper-pose.png",
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "rescue-medic",
+      "name": "救護員",
+      "group": "draft-not-unlocked",
+      "staticPortrait": "roles/candidate-support/rescue-medic-pose.png",
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "sanitation",
+      "name": "清潔隊",
+      "group": "draft-not-unlocked",
+      "staticPortrait": "roles/candidate-support/sanitation-pose.png",
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "ice-shop-owner",
+      "name": "冰店老闆",
+      "group": "corrected-art-approved-for-split; original-reference-only",
+      "staticPortrait": null,
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "stage-lighting-technician",
+      "name": "燈光師",
+      "group": "corrected-art-approved-for-split; original-reference-only",
+      "staticPortrait": null,
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "toy-repairer",
+      "name": "玩具維修師",
+      "group": "corrected-art-approved-for-split; original-reference-only",
+      "staticPortrait": null,
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "bakery-worker",
+      "name": "烘焙助手",
+      "group": "draft-not-unlocked",
+      "staticPortrait": "roles/candidate-expansion/bakery-worker-a-pose.png",
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "taxi-driver",
+      "name": "計程車司機",
+      "group": "draft-not-unlocked",
+      "staticPortrait": "roles/candidate-expansion/taxi-driver-a-pose.png",
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "florist",
+      "name": "花藝師",
+      "group": "draft-not-unlocked",
+      "staticPortrait": "roles/candidate-expansion/florist-a-pose.png",
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "construction-signaler",
+      "name": "施工引導員",
+      "group": "draft-not-unlocked",
+      "staticPortrait": "roles/candidate-expansion/construction-signaler-a-pose.png",
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "community-librarian",
+      "name": "社區圖書員",
+      "group": "draft-not-unlocked",
+      "staticPortrait": "roles/candidate-expansion/community-librarian-a-pose.png",
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "lifeguard",
+      "name": "救生員",
+      "group": "draft-not-unlocked",
+      "staticPortrait": "roles/candidate-expansion/lifeguard-a-pose.png",
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "barber",
+      "name": "理髮師",
+      "group": "draft-not-unlocked",
+      "staticPortrait": "roles/candidate-expansion/barber-a-pose.png",
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "photographer",
+      "name": "攝影師",
+      "group": "draft-not-unlocked",
+      "staticPortrait": "roles/candidate-expansion/photographer-a-pose.png",
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "plumber",
+      "name": "水電師傅",
+      "group": "draft-not-unlocked",
+      "staticPortrait": "roles/candidate-expansion/plumber-a-pose.png",
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "bicycle-mechanic",
+      "name": "單車維修師",
+      "group": "draft-not-unlocked",
+      "staticPortrait": "roles/candidate-expansion/bicycle-mechanic-a-pose.png",
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "weather-observer",
+      "name": "氣象員",
+      "group": "draft-not-unlocked",
+      "staticPortrait": "roles/candidate-expansion/weather-observer-a-pose.png",
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "postal-clerk",
+      "name": "郵務員",
+      "group": "draft-not-unlocked",
+      "staticPortrait": "roles/candidate-expansion/postal-clerk-a-pose.png",
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "train-conductor",
+      "name": "退休列車長",
+      "group": "draft-not-unlocked",
+      "staticPortrait": "roles/candidate-expansion/train-conductor-a-pose.png",
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "sound-dj",
+      "name": "音控 DJ",
+      "group": "draft-not-unlocked",
+      "staticPortrait": "roles/candidate-expansion/sound-dj-a-pose.png",
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "community-gardener",
+      "name": "社區園丁",
+      "group": "draft-not-unlocked",
+      "staticPortrait": "roles/candidate-expansion/community-gardener-a-pose.png",
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "market-fruit-vendor",
+      "name": "水果攤老闆",
+      "group": "draft-not-unlocked",
+      "staticPortrait": "roles/candidate-expansion/market-fruit-vendor-a-pose.png",
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "convenience-clerk",
+      "name": "便利店店員",
+      "group": "draft-not-unlocked",
+      "staticPortrait": "roles/candidate-expansion/convenience-clerk-a-pose.png",
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "community-radio-host",
+      "name": "電台主持人",
+      "group": "draft-not-unlocked",
+      "staticPortrait": null,
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "laundromat-owner",
+      "name": "洗衣店老闆",
+      "group": "draft-not-unlocked",
+      "staticPortrait": null,
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    },
+    {
+      "id": "aquarium-caretaker",
+      "name": "水族館員",
+      "group": "draft-not-unlocked",
+      "staticPortrait": null,
+      "animation": "HOLD",
+      "replaceExistingGameRole": false
+    }
+  ]
+}

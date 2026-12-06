@@ -1,0 +1,254 @@
+{
+  "frames": {
+    "student_attack_00": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 212,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 212,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 212,
+        "h": 176
+      },
+      "anchor": {
+        "x": 0.4339622641509434,
+        "y": 0.9261363636363636
+      }
+    },
+    "student_attack_01": {
+      "frame": {
+        "x": 212,
+        "y": 0,
+        "w": 212,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 212,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 212,
+        "h": 176
+      },
+      "anchor": {
+        "x": 0.4339622641509434,
+        "y": 0.9261363636363636
+      }
+    },
+    "student_attack_02": {
+      "frame": {
+        "x": 424,
+        "y": 0,
+        "w": 212,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 212,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 212,
+        "h": 176
+      },
+      "anchor": {
+        "x": 0.4339622641509434,
+        "y": 0.9261363636363636
+      }
+    },
+    "student_attack_03": {
+      "frame": {
+        "x": 636,
+        "y": 0,
+        "w": 212,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 212,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 212,
+        "h": 176
+      },
+      "anchor": {
+        "x": 0.4339622641509434,
+        "y": 0.9261363636363636
+      }
+    },
+    "student_attack_04": {
+      "frame": {
+        "x": 0,
+        "y": 176,
+        "w": 212,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 212,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 212,
+        "h": 176
+      },
+      "anchor": {
+        "x": 0.4339622641509434,
+        "y": 0.9261363636363636
+      }
+    },
+    "student_attack_05": {
+      "frame": {
+        "x": 212,
+        "y": 176,
+        "w": 212,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 212,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 212,
+        "h": 176
+      },
+      "anchor": {
+        "x": 0.4339622641509434,
+        "y": 0.9261363636363636
+      }
+    },
+    "student_attack_06": {
+      "frame": {
+        "x": 424,
+        "y": 176,
+        "w": 212,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 212,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 212,
+        "h": 176
+      },
+      "anchor": {
+        "x": 0.4339622641509434,
+        "y": 0.9261363636363636
+      }
+    },
+    "student_attack_07": {
+      "frame": {
+        "x": 636,
+        "y": 176,
+        "w": 212,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 212,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 212,
+        "h": 176
+      },
+      "anchor": {
+        "x": 0.4339622641509434,
+        "y": 0.9261363636363636
+      }
+    },
+    "student_attack_08": {
+      "frame": {
+        "x": 0,
+        "y": 352,
+        "w": 212,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 212,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 212,
+        "h": 176
+      },
+      "anchor": {
+        "x": 0.4339622641509434,
+        "y": 0.9261363636363636
+      }
+    },
+    "student_attack_09": {
+      "frame": {
+        "x": 212,
+        "y": 352,
+        "w": 212,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 212,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 212,
+        "h": 176
+      },
+      "anchor": {
+        "x": 0.4339622641509434,
+        "y": 0.9261363636363636
+      }
+    }
+  },
+  "meta": {
+    "app": "manual layer assembly",
+    "image": "student_attack_atlas.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 848,
+      "h": 528
+    },
+    "scale": "1"
+  }
+}

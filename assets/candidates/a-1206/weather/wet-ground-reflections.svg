@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 64" width="768" height="64">
+<title>Broken wet road highlights, transparent overlay</title>
+<g fill="none" stroke-linecap="round">
+<path stroke="#7a5aeb" opacity=".45" stroke-width="3.5" d="M21 23H135m17 1h24m96 11h72m12 1h53m51-17h75m23 1h15m31 22h113m7 0h5"/>
+<path stroke="#6fdbfd" opacity=".54" stroke-width="2" d="M23 22h68m8 0h34m22 1h18m101 11h37m7 0h25m14 1h47m58-17h57m10 0h5m22 1h12m37 22h49m10 0h56m6 0h5"/>
+<path stroke="#fff2bb" opacity=".36" stroke-width="2" d="M48 39h30m12 0h11m280 10h63m22-16h19m19 0h46m76-4h11m8 0h24"/>
+<path stroke="#adcaff" opacity=".33" stroke-width="1.2" d="M194 47q18-8 37 0q-20 6-37 0M576 57q19-7 40 0q-21 5-40 0M670 9q13-4 28 0q-14 4-28 0"/>
+</g>
+</svg>

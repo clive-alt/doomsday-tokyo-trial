@@ -1,0 +1,130 @@
+{
+  "revision": "A 機台・厚殼 v2，替代未核准的細邊框和細線素材；不代表遊戲接入",
+  "resolution": [
+    680,
+    300
+  ],
+  "panelFill": "深色空底，獨立再疊遊戲圖示，不要用舊版孔位",
+  "modeTextures": {
+    "single": "slot-a-single-heavy.png",
+    "multiline": "slot-a-multiline-heavy.png"
+  },
+  "orderedWindowsXYWH": {
+    "single": [
+      [
+        93,
+        104,
+        160,
+        110
+      ],
+      [
+        260,
+        104,
+        160,
+        110
+      ],
+      [
+        427,
+        104,
+        160,
+        110
+      ]
+    ],
+    "multiline": [
+      [
+        93,
+        100,
+        160,
+        37
+      ],
+      [
+        260,
+        100,
+        160,
+        37
+      ],
+      [
+        427,
+        100,
+        160,
+        37
+      ],
+      [
+        93,
+        144,
+        160,
+        37
+      ],
+      [
+        260,
+        144,
+        160,
+        37
+      ],
+      [
+        427,
+        144,
+        160,
+        37
+      ],
+      [
+        93,
+        188,
+        160,
+        37
+      ],
+      [
+        260,
+        188,
+        160,
+        37
+      ],
+      [
+        427,
+        188,
+        160,
+        37
+      ]
+    ]
+  },
+  "effects": {
+    "turbo": {
+      "asset": "fx-turbo-heavy.png",
+      "layout": "4×2，依列",
+      "frame": [
+        680,
+        300
+      ],
+      "count": 8,
+      "fps": 18,
+      "blend": "normal",
+      "loop": false
+    },
+    "multi_line": {
+      "asset": "fx-multi_line-heavy.png",
+      "layout": "4×2，依列",
+      "frame": [
+        680,
+        300
+      ],
+      "count": 8,
+      "fps": 15,
+      "blend": "normal",
+      "loop": false
+    },
+    "camp": {
+      "asset": "fx-camp-heavy.png",
+      "layout": "4×2，依列",
+      "frame": [
+        680,
+        300
+      ],
+      "count": 8,
+      "fps": 12,
+      "blend": "normal",
+      "loop": false
+    }
+  },
+  "lineFx": "中央定位 (340,151)，將實際命中線的端點與圖上端點對齊，動畫壓到圖示層下；置換 lane rotation 按層配置，不重新結算。",
+  "source_sha256": "fe90ec147bd14660e554401c5249db80dca076ebd1044df26fb660759a19aaff"
+}
