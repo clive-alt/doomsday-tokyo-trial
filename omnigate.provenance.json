@@ -1,0 +1,40 @@
+{
+  "schema": "omnigate.provenance/1",
+  "builtAt": "2026-12-08T14:55:06.196Z",
+  "build": {
+    "fingerprint": "43cafb9ce467c52919bc895222cfe598df65bb6f7c21ae8444e41b0995a083ac",
+    "fileCount": 427
+  },
+  "source": {
+    "path": "../source",
+    "fingerprint": "c4cc65dbe6c876fde518df7a257aa9fa0f3f4b592b4ee9ab14bc715fce09ef6a",
+    "fileCount": 588,
+    "copiedFrom": "share/pages-build-9242-1208",
+    "items": [
+      "index.html",
+      "package.json",
+      "tsconfig.json",
+      "vite.config.ts",
+      "src",
+      "public",
+      "data",
+      "scripts",
+      "tests"
+    ]
+  },
+  "lockfile": {
+    "path": "../../../package-lock.json",
+    "sha256": "47febf26a8bcb4296ebfec5ded461ab9822effac477079a0de796686083dbb87",
+    "note": "快照未帶鎖定檔，使用 Ant 根目錄的鎖定檔與 node_modules"
+  },
+  "toolchain": {
+    "node": "v22.23.4",
+    "vite": "8.4.1",
+    "typescript": "7.0.2",
+    "phaser": "3.90.0"
+  },
+  "buildCommand": "npm run build -- --outDir <dist> --emptyOutDir",
+  "env": {
+    "VITE_DOOM_PUBLIC_RELEASE_HOST": "clive-alt.github.io"
+  }
+}
