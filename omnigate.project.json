@@ -1,0 +1,167 @@
+{
+  "project": "doomsday-wheel-squad",
+  "displayName": "末日轉輪：倖存者小隊",
+  "run": {
+    "query": "",
+    "viewport": [
+      375,
+      812
+    ],
+    "steps": [
+      {
+        "do": "navigate"
+      },
+      {
+        "do": "snapshot",
+        "name": "cold"
+      },
+      {
+        "do": "wait",
+        "label": "畫布出現",
+        "expr": "document.querySelector('#game canvas')?.width>0",
+        "timeoutMs": 30000
+      },
+      {
+        "do": "tap",
+        "label": "略過序章",
+        "selector": "button[aria-label=\"略過序章\"]",
+        "timeoutMs": 20000,
+        "optional": true
+      },
+      {
+        "do": "wait",
+        "label": "進入營地",
+        "expr": "localStorage.getItem('doomsday-wheel-squad.a1208-batchroles.camp.seen.v1')==='1'",
+        "timeoutMs": 30000
+      },
+      {
+        "do": "sleep",
+        "ms": 1500
+      },
+      {
+        "do": "snapshot",
+        "name": "home"
+      },
+      {
+        "do": "screenshot",
+        "name": "home"
+      },
+      {
+        "do": "tap",
+        "label": "營地「東京出征」",
+        "fx": 0.166,
+        "fy": 0.443
+      },
+      {
+        "do": "wait",
+        "label": "路線選單出現",
+        "expr": "!!document.querySelector('.tokyo-ten-route')",
+        "timeoutMs": 15000
+      },
+      {
+        "do": "screenshot",
+        "name": "route"
+      },
+      {
+        "do": "tap",
+        "label": "選第 1 段",
+        "selector": ".stage-card[data-stage=\"shibuya-approach\"]"
+      },
+      {
+        "do": "tap",
+        "label": "確認出征",
+        "selector": ".tokyo-ten-route footer button.launch"
+      },
+      {
+        "do": "wait",
+        "label": "離開路線選單",
+        "expr": "!document.querySelector('.tokyo-ten-route')",
+        "timeoutMs": 15000
+      },
+      {
+        "do": "snapshot",
+        "name": "launched"
+      },
+      {
+        "do": "screenshot",
+        "name": "battle-start"
+      },
+      {
+        "do": "wait",
+        "name": "battle",
+        "label": "第 1 段結算寫入",
+        "expr": "(JSON.parse(localStorage.getItem('doomsday-wheel-squad.a1208-batchroles.tokyo-ten-stage-best.v1')||'{}')['shibuya-approach']??0)>=1",
+        "timeoutMs": 330000,
+        "pollMs": 1000,
+        "screenshotEveryMs": 45000
+      },
+      {
+        "do": "sleep",
+        "ms": 3000
+      },
+      {
+        "do": "snapshot",
+        "name": "settled"
+      },
+      {
+        "do": "screenshot",
+        "name": "settled"
+      },
+      {
+        "do": "reload"
+      },
+      {
+        "do": "wait",
+        "label": "重新載入後畫布出現",
+        "expr": "document.querySelector('#game canvas')?.width>0",
+        "timeoutMs": 30000
+      },
+      {
+        "do": "sleep",
+        "ms": 4000
+      },
+      {
+        "do": "snapshot",
+        "name": "reloaded"
+      },
+      {
+        "do": "screenshot",
+        "name": "reloaded"
+      }
+    ]
+  },
+  "probes": {
+    "releaseMarker": "document.querySelector('meta[name=doomsday-release]')?.content ?? null",
+    "reachedHome": "localStorage.getItem('doomsday-wheel-squad.a1208-batchroles.camp.seen.v1')==='1'",
+    "debugHooks": "Boolean(window.__campScene||window.__r4log||window.__r4units||window.__r4onNote)",
+    "testFlagsInUrl": "/(?:^|[?&])(r4test|guestplaytest)=/.test(location.search)",
+    "stageBest": "localStorage.getItem('doomsday-wheel-squad.a1208-batchroles.tokyo-ten-stage-best.v1')",
+    "runCount": "(JSON.parse(localStorage.getItem('doomsday-wheel-squad.a1208-batchroles.bag.v1')||'{}').runs||[]).length",
+    "bagItems": "JSON.stringify(JSON.parse(localStorage.getItem('doomsday-wheel-squad.a1208-batchroles.bag.v1')||'{}').items||{})",
+    "pageUrl": "location.pathname+location.search"
+  },
+  "expect": {
+    "releaseMarker": "9242",
+    "firstStageId": "shibuya-approach",
+    "stageTimeLimitMs": 300000
+  },
+  "_sources": {
+    "build.dir": "share/pages-publish-9242-1208（GitHub Pages repo，commit 1acb6ca，尚未 push）",
+    "build.compareWith": "share/release-9242-r1/dist（附 omnigate.provenance.json，來源快照在 ../source）",
+    "run.host + mountPath": "src/core/publicRelease9242.ts:4-6（只在 https＋正式網域＋/doomsday-tokyo-trial/ 套正式設定）；網域寫死在建置 assets/index-DZuzjbHE.js",
+    "存檔命名空間 a1208-batchroles": "src/core/publicRelease9242.ts:13（正式旗標含 batchroles=1）＋ src/a1206Roster.ts:58",
+    "camp.seen 鍵": "src/scenes/CampScene.ts:52",
+    "bag 鍵與 runs": "src/a1206.ts:14、185-189（commitBag）",
+    "星等存檔鍵": "src/core/tokyoTenStages.ts:7 ＋ src/a1207TokyoTenSave.ts:12、22-28",
+    "略過序章按鈕": "src/scenes/BootScene.ts:40",
+    "出征點擊位置 fx/fy": "public/assets/candidates/a-1206-camp/camp-layout.json:470-483 gate.hitRectPx [17,467,205,201]，中心 (119.5,567.5)/(720,1280)",
+    "路線選單選擇器": "src/scenes/tokyoTenRoutePicker.ts:73（確認出征 .launch）、94（.stage-card[data-stage]）",
+    "第 1 段 id": "src/core/tokyoTenStages.ts:9",
+    "關卡時限 300 秒": "src/core/tokyoStages.ts:2",
+    "版本標記 9242": "share/pages-build-9242-1208/index.html:6",
+    "除錯掛勾名稱": "src/scenes/CampScene.ts:240、RoadGameScene.ts:1093、1095、1547",
+    "不用 r4test 的理由": "src/scenes/RoadGameScene.ts:447-448：r4test 會讓敵人傷害 ×6，改變玩法，正式驗收不可用",
+    "build.sourceSnapshot": "Ant/scripts/release-build.mjs 產出的 share/release-9242-r1/source；以指紋核對真偽"
+  },
+  "filledBy": "Claude（AI 代填，2026-12-09）線上交件：release-9242-r2"
+}

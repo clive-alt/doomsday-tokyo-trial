@@ -1,9 +1,2146 @@
 {
   "schema": "omnigate.provenance/1",
-  "builtAt": "2026-12-08T14:55:06.196Z",
+  "builtAt": "2026-12-08T19:46:37.321Z",
   "build": {
     "fingerprint": "43cafb9ce467c52919bc895222cfe598df65bb6f7c21ae8444e41b0995a083ac",
-    "fileCount": 427
+    "fileCount": 427,
+    "files": [
+      {
+        "path": "assets/a1207GameBoot-Bxf4aiL2.js",
+        "sha256": "e9801878dea7cb6c73cc2c3be98fc55056e29806fa77e8c30fad86317b93c4b6",
+        "size": 1538787
+      },
+      {
+        "path": "assets/art/bg_road.png",
+        "sha256": "f0b7f95e6235d04db44bdead1f0dbeb73c8b36fed4026649b835ab2d551fdcfa",
+        "size": 3092102
+      },
+      {
+        "path": "assets/art/key_visual.png",
+        "sha256": "e271b73fa6f9a1288807b25e08923c75b81efa6ae81eef496dc6801df64ebeb5",
+        "size": 3379402
+      },
+      {
+        "path": "assets/art/styles/style_a_chibi_comic.png",
+        "sha256": "f02f305624ff0605a4d90013535d2c1115b16e9c6c58deb0f6e31caeb9c49796",
+        "size": 3100796
+      },
+      {
+        "path": "assets/art/styles/style_b_cozy_cute.png",
+        "sha256": "5847e0794ae1019a2f7de0fcc47229e35a09b293d7687ba2fd3ba3868edbce55",
+        "size": 2717962
+      },
+      {
+        "path": "assets/art/styles/style_c_arcade_pixel.png",
+        "sha256": "b275ba942fcfb81dca63ae7b4d52e9b0e775903b1ec914596a3bc8c07943ae96",
+        "size": 2308932
+      },
+      {
+        "path": "assets/art/survivor_base.png",
+        "sha256": "190286d9892811ec87dcbe2df648edbd5c7035a622683e7a565d9c2765b15c48",
+        "size": 1924931
+      },
+      {
+        "path": "assets/art/zombie_base.png",
+        "sha256": "35cb5e11b5889fd74da0cdcbb2fb4b01ca3d550344b34b7d16d47c8627080639",
+        "size": 1463165
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/actors/arcade-geek/camp.atlas.json",
+        "sha256": "e3f3bc955ab61be0da346d60dd6c3d414cb52aa3db85bb488c1741d693e5d311",
+        "size": 5124
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/actors/arcade-geek/camp.motion.json",
+        "sha256": "7d23b85c8961ff586816a6cd1ba01fe626e66fd52c0e367c5e0863cff0847c47",
+        "size": 6230
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/actors/arcade-geek/camp.png",
+        "sha256": "18d529c39d0b297bb26d138f3e16929ae33a879c87614b5a3604e4ac02ae0ea1",
+        "size": 211131
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/actors/baseball-student/camp.atlas.json",
+        "sha256": "e3f3bc955ab61be0da346d60dd6c3d414cb52aa3db85bb488c1741d693e5d311",
+        "size": 5124
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/actors/baseball-student/camp.motion.json",
+        "sha256": "f1e9697e03b6db95ed404911ea7f0f4caad5b4333cb59d911d2ba217b6fe5cb6",
+        "size": 6246
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/actors/baseball-student/camp.png",
+        "sha256": "cb965a707f10b0ad78acbb1cc8805f1bb4382867be196ec4782a9c49a91ab6a5",
+        "size": 249651
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/actors/chef/camp.atlas.json",
+        "sha256": "e3f3bc955ab61be0da346d60dd6c3d414cb52aa3db85bb488c1741d693e5d311",
+        "size": 5124
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/actors/chef/camp.motion.json",
+        "sha256": "8069070f2139731dc6713a8f8166c51a488a0b67f3b14119099e9de35dcdfe64",
+        "size": 6231
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/actors/chef/camp.png",
+        "sha256": "ddc90de5ba1181ccabe07eed970103f908bb01984452bd8b56301e3ac1c912d7",
+        "size": 223395
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/camp-layout.json",
+        "sha256": "332ff1bf77103eb5464339658eb70d1fa3c4a504630bda0d3a5fb6868ac18cc3",
+        "size": 10810
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/parts/crate-left.png",
+        "sha256": "f2e5fde9c2cd3fb83681439c0e65f7dec15fb9b7c82e3e01d8a06a599c4c8262",
+        "size": 11182
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/parts/crate-right.png",
+        "sha256": "ab5cf93ab8103d8e27e83e7090abe074d623e900f40f56fefff62d77d09ccde4",
+        "size": 11215
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/parts/floor.png",
+        "sha256": "eb8eecd506e15370a0a50832c660fbe1804e396c59109f5e5eead21cfc11b647",
+        "size": 719571
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/parts/foreground-left.png",
+        "sha256": "25cd7be9d641911fbbd7f8ece93262b7c5a42417b10b550910a6d99db0608090",
+        "size": 37143
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/parts/foreground-right.png",
+        "sha256": "303a632078249f1d944d06d005113d7c777851d911a60d0c1a43cd4b80e1b3d2",
+        "size": 25613
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/parts/garage-dock-selected.png",
+        "sha256": "e762f96e54f2f0cd9b7405a9517c769df8a7ee3c1227d9d5a66831fff5e3f529",
+        "size": 503
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/parts/garage-dock.png",
+        "sha256": "2b82e5759020ca8c089c2c7879fa7402538acf524832c8fbca4a575571ce4e88",
+        "size": 506
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/parts/garage-selected.png",
+        "sha256": "5716cf1af668dd08c6ad70a8d6d20cccce192ead9682948dca01716c13811d17",
+        "size": 95591
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/parts/garage.png",
+        "sha256": "e17a89c0ed900e24ed6e525851cec48d9f8797fc83f8bddef58c78fcf436f0bc",
+        "size": 91168
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/parts/gate-dock-selected.png",
+        "sha256": "1c42bfc9faf38d4499b1d3d76863ebb6d4dcf72a31acadc57f7a3f8c01f9529b",
+        "size": 503
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/parts/gate-dock.png",
+        "sha256": "2b82e5759020ca8c089c2c7879fa7402538acf524832c8fbca4a575571ce4e88",
+        "size": 506
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/parts/gate-selected.png",
+        "sha256": "a8c0838a1255e8059555e8d612b2760c02d34b29e761fb6421e519a7d3203e53",
+        "size": 79861
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/parts/gate.png",
+        "sha256": "c638c4d52110a6de0656182e1f7df655d075ad25efed24e4282cac405a422cbc",
+        "size": 77036
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/parts/ground-marks.png",
+        "sha256": "d0658bbceb38a6dcc28ecd08280a875d3933797f481207a7ae465e9030402bb6",
+        "size": 31828
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/parts/radio-dock-selected.png",
+        "sha256": "4b6e3369a15c904c630b0692c90e5ccf3fa69c6710d2f7140862e9cc470bbef7",
+        "size": 498
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/parts/radio-dock.png",
+        "sha256": "2b82e5759020ca8c089c2c7879fa7402538acf524832c8fbca4a575571ce4e88",
+        "size": 506
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/parts/radio-selected.png",
+        "sha256": "84a96d0cfa8c539c0d9aed49dfd4d989fc8acd5e011fe1cc38c6099cad8e7744",
+        "size": 73803
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/parts/radio.png",
+        "sha256": "48b6892a6b9c3d78f671da1161683219ad1ad953b29108a63230236fad03e557",
+        "size": 69118
+      },
+      {
+        "path": "assets/candidates/a-1206-camp/parts/skyline.png",
+        "sha256": "f3a110c738789d7580687ff1eca78abe6563b7d6efb8dfb9a1c59505dad3cf04",
+        "size": 599817
+      },
+      {
+        "path": "assets/candidates/a-1206-map/src/gatekeeper-seal.png",
+        "sha256": "93a8673ab4dd0cf0cfc31e53ba9234647aca7d2038e20a17d4977eefee476619",
+        "size": 68976
+      },
+      {
+        "path": "assets/candidates/a-1206-map/src/japan-base-no-markers.png",
+        "sha256": "2ff06e823e0a26b8dcb96573e4f8fff4ce77f4645c3d51276781b0dd280f5e42",
+        "size": 1229502
+      },
+      {
+        "path": "assets/candidates/a-1206-map/src/locked-city.png",
+        "sha256": "250790a6d18f7446ba3daa546f240ab42c1e1b87ea9855de9dd631a0056d8cb5",
+        "size": 18098
+      },
+      {
+        "path": "assets/candidates/a-1206-map/src/node-row.png",
+        "sha256": "919ee4eec6523b1642599171d79b39eb1e566589bf2768d3a0138010f47ca72a",
+        "size": 982
+      },
+      {
+        "path": "assets/candidates/a-1206-map/src/primary-button.png",
+        "sha256": "7a3f886cac2a9dbd0097ef88a357e1fcb537e39bda496d64e1d169e7b89ddd1b",
+        "size": 41228
+      },
+      {
+        "path": "assets/candidates/a-1206-map/src/route-dot.png",
+        "sha256": "c44effd975b7fc1db9fdd220ff263600d84609246fcfdc8d3f8faa518154b3df",
+        "size": 1384
+      },
+      {
+        "path": "assets/candidates/a-1206-map/src/secondary-button.png",
+        "sha256": "787f9d2dc51513565b6ec43c0a6aa2a3a996d9020ef93c99e1f84cdd1993654f",
+        "size": 33511
+      },
+      {
+        "path": "assets/candidates/a-1206-map/src/selected-city.png",
+        "sha256": "6ee9ba766754baf58c9c007863ff560fd20f332cc5f4b650bb1fc9638dd52f4b",
+        "size": 22416
+      },
+      {
+        "path": "assets/candidates/a-1206-map/src/thumb-arcade.png",
+        "sha256": "f2ef84204b03c3d42cf801e2940cc1fb700c31207d0a638c25fd17acc29badfc",
+        "size": 51311
+      },
+      {
+        "path": "assets/candidates/a-1206-map/src/thumb-overpass.png",
+        "sha256": "90796fc8d52b06dc2fb712553d3000d9a0b89ab7b432a68ad4fdf71cf7ba2034",
+        "size": 49146
+      },
+      {
+        "path": "assets/candidates/a-1206-map/src/thumb-supply.png",
+        "sha256": "4ae07f23b81afb4f329846508111a75322c8c1f976f12cd415c9b9e77378677a",
+        "size": 52202
+      },
+      {
+        "path": "assets/candidates/a-1206-map/src/tokyo-charm.png",
+        "sha256": "26e74ca26f2c89df5d33ad93d129fe744645b523b075573b1733f5900ce1337b",
+        "size": 80594
+      },
+      {
+        "path": "assets/candidates/a-1206-map/src/tokyo-ticket.png",
+        "sha256": "1484a3357b31af8dc765c187bebe86611c9c5d084faf539e12cf7380808014a2",
+        "size": 58578
+      },
+      {
+        "path": "assets/candidates/a-1206-map/world-map-a.manifest.json",
+        "sha256": "66718384370e53a8ff7211aeac13594329bd19117617e5b3f7c32b3ab1847f30",
+        "size": 1579
+      },
+      {
+        "path": "assets/candidates/a-1206-r3/roles/candidate-expansion/bakery-worker-a-pose.png",
+        "sha256": "ef69d967b75672f6e61df533fbe46671ffcedcf5501d7c9431740335bdf26776",
+        "size": 443921
+      },
+      {
+        "path": "assets/candidates/a-1206-r3/roles/candidate-expansion/barber-a-pose.png",
+        "sha256": "52e6bd80354709306e14dba671f97eade9862a9ee83381549c1e34ff365d7772",
+        "size": 404364
+      },
+      {
+        "path": "assets/candidates/a-1206-r3/roles/candidate-expansion/bicycle-mechanic-a-pose.png",
+        "sha256": "03987fc73a10c71474da69fd0874756e09c809d62f640e303738585d420407cf",
+        "size": 475051
+      },
+      {
+        "path": "assets/candidates/a-1206-r3/roles/candidate-expansion/community-gardener-a-pose.png",
+        "sha256": "76752ad979487a93c2e3b4176db0402a56bbd8d8559ed163436ece3fc2e891ed",
+        "size": 471294
+      },
+      {
+        "path": "assets/candidates/a-1206-r3/roles/candidate-expansion/community-librarian-a-pose.png",
+        "sha256": "136a71c70119e4a54114623d45581516299b4d8ec4e2374f90fb76805a962716",
+        "size": 416519
+      },
+      {
+        "path": "assets/candidates/a-1206-r3/roles/candidate-expansion/construction-signaler-a-pose.png",
+        "sha256": "afc4d6af9658618e056edf0c5eebbc98c83ed606e7f79e828fea84b74879e86f",
+        "size": 458456
+      },
+      {
+        "path": "assets/candidates/a-1206-r3/roles/candidate-expansion/convenience-clerk-a-pose.png",
+        "sha256": "933816539237a9d0e35ab66ef068003a63f6cf9b31802a627b41a29d35bfc2dd",
+        "size": 1568619
+      },
+      {
+        "path": "assets/candidates/a-1206-r3/roles/candidate-expansion/florist-a-pose.png",
+        "sha256": "faa9a6f7ffdf41dd6ce2d1eba1013e3f63ecc70ed879e2a93f274823cded87ea",
+        "size": 426097
+      },
+      {
+        "path": "assets/candidates/a-1206-r3/roles/candidate-expansion/lifeguard-a-pose.png",
+        "sha256": "15c188c21005b2805e043b360b9e3cead25f9bcf59d34996260342763d46787e",
+        "size": 429987
+      },
+      {
+        "path": "assets/candidates/a-1206-r3/roles/candidate-expansion/market-fruit-vendor-a-pose.png",
+        "sha256": "cc0701ad405f9df96f81d33a60ab6f5987b26ca12758dca0bfc0cc8a5affd7da",
+        "size": 460938
+      },
+      {
+        "path": "assets/candidates/a-1206-r3/roles/candidate-expansion/photographer-a-pose.png",
+        "sha256": "c9dbe80da14ef5bad0e9ab800d4d46ff5adb493e304af9074c2a73efab0b40fd",
+        "size": 421629
+      },
+      {
+        "path": "assets/candidates/a-1206-r3/roles/candidate-expansion/plumber-a-pose.png",
+        "sha256": "8e3830c18ee919bf0f9388e2b37d80beb2f43dc68772f6f04c3bf7c3657aa9ce",
+        "size": 424513
+      },
+      {
+        "path": "assets/candidates/a-1206-r3/roles/candidate-expansion/postal-clerk-a-pose.png",
+        "sha256": "1d5bc784a9b796a7482aedf14a651c7dc5188b6ba761b9f5e449aa8155cf850e",
+        "size": 445061
+      },
+      {
+        "path": "assets/candidates/a-1206-r3/roles/candidate-expansion/sound-dj-a-pose.png",
+        "sha256": "3abb10e4940822b5b277a8014f00309fe728df04e78fc67bf55b09c56213f9fd",
+        "size": 412816
+      },
+      {
+        "path": "assets/candidates/a-1206-r3/roles/candidate-expansion/taxi-driver-a-pose.png",
+        "sha256": "60bba84e2a4cf55fec0591e367dfdbd2026803b964bc0a9d896f53c4af619dd2",
+        "size": 380931
+      },
+      {
+        "path": "assets/candidates/a-1206-r3/roles/candidate-expansion/train-conductor-a-pose.png",
+        "sha256": "78bfbb79c678658d403137671d1b6251f5da8635e12389421f6412d7565f609a",
+        "size": 479683
+      },
+      {
+        "path": "assets/candidates/a-1206-r3/roles/candidate-expansion/weather-observer-a-pose.png",
+        "sha256": "03d8232c4281ec460fe4ccb2a8bc1ad059e2eea8b3b479e90f71a9d7f56fa0d3",
+        "size": 415044
+      },
+      {
+        "path": "assets/candidates/a-1206-r3/roles/candidate-support/courier-pose.png",
+        "sha256": "314cd5066ed065f84076bc0adbb128fbb6bea345bd42231be6d47d5097575773",
+        "size": 360334
+      },
+      {
+        "path": "assets/candidates/a-1206-r3/roles/candidate-support/heat-trooper-pose.png",
+        "sha256": "f0cbcd0f6ebb990abff7baf3e25b29436693942967dbf402a3dd19db037e0845",
+        "size": 415143
+      },
+      {
+        "path": "assets/candidates/a-1206-r3/roles/candidate-support/heavy-support-pose-a.png",
+        "sha256": "89dcbb018c3c7066e070469fbfa0b379ab3bb56f1924a83bcbc182d95e487e92",
+        "size": 461381
+      },
+      {
+        "path": "assets/candidates/a-1206-r3/roles/candidate-support/radio-mechanic-pose-a.png",
+        "sha256": "25f98d1920253cb5fc55750560099dd325a320e854561b0f6f16e8950086d46c",
+        "size": 466963
+      },
+      {
+        "path": "assets/candidates/a-1206-r3/roles/candidate-support/rescue-medic-pose.png",
+        "sha256": "485c16fb9c7a320f012003e81029dd2f1d0085d20411e248f5d5a5284e9672f5",
+        "size": 469558
+      },
+      {
+        "path": "assets/candidates/a-1206-r3/roles/candidate-support/sanitation-pose.png",
+        "sha256": "5c98502976da69ea4e90c63b8d2828df2be2c9e7281b3feb5b6234ae7658104c",
+        "size": 390926
+      },
+      {
+        "path": "assets/candidates/a-1206-r3/roles/candidate-support/traffic-officer-pose-a.png",
+        "sha256": "f896b0633adcea27f447454c611374a09ae57d92a4b0ff0528530ac76d90ae90",
+        "size": 346702
+      },
+      {
+        "path": "assets/candidates/a-1206-r3/roles/starter/arcade-geek-pose-a.png",
+        "sha256": "a28dd0b3f669cb9392e7905aa7fe1645c380603a13d467aa72e5710d6051f69d",
+        "size": 490771
+      },
+      {
+        "path": "assets/candidates/a-1206-r3/roles/starter/baseball-student-pose-a.png",
+        "sha256": "05dcbce588af9fc5a9609d07b7edd8860b73c08a160323984e8d53e2b6e32bdc",
+        "size": 567633
+      },
+      {
+        "path": "assets/candidates/a-1206-r3/roles/starter/chef-pose-a.png",
+        "sha256": "3a66f7d80c035c9b8eddf2c59cae1e5c9515a7f77bdee962fff4e721ec60800d",
+        "size": 568390
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/arcade-geek/actor-layers/far.png",
+        "sha256": "3fbfe2a5119a4ef61de12db01a495cad89710b9cd7cdd0573115d334951fce38",
+        "size": 81555
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/arcade-geek/actor-layers/leg-far.png",
+        "sha256": "f94b940e6cd132155948500441ca63abf0b097faba876396fe3c85925719bc07",
+        "size": 40117
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/arcade-geek/actor-layers/leg-near.png",
+        "sha256": "478368cd5ac8fab93ba4c0f2aea56f7b93800db9551a5c5524bf4f66991ce396",
+        "size": 39818
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/arcade-geek/actor-layers/near.png",
+        "sha256": "d2bad006259ea67cac38baa83661d416746a2fa3eca06f0663cf6ef2fe8bce3c",
+        "size": 140799
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/arcade-geek/actor-layers/signature.png",
+        "sha256": "c8dfddaac59bf6435b1bc1c2ec0afb3c668da4b6043c81fb2bbe9d783d1eefb7",
+        "size": 35587
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/arcade-geek/actor-layers/torso.png",
+        "sha256": "053ec72162d191014042333bcc20e9450b18d08ec745c3a9ec63c2692178ca30",
+        "size": 348345
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/arcade-geek/frames/student_attack_00.png",
+        "sha256": "e30713de5b946a103945491dbb4213a100dff5576347977f529e68d5fa251140",
+        "size": 34944
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/arcade-geek/frames/student_attack_01.png",
+        "sha256": "017a3e2861d0536502b539e2f4fca572f89d5e5fb23f414eb2319756e4497093",
+        "size": 34756
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/arcade-geek/frames/student_attack_02.png",
+        "sha256": "066ee5419691a8a2eac8fd1cbc7a8450761b6efc065de0481f3c7c2760064833",
+        "size": 34115
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/arcade-geek/frames/student_attack_03.png",
+        "sha256": "541495871cf0fcbd4185613dca84b0d029d0b229d080e1395e60363d72f248b4",
+        "size": 33303
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/arcade-geek/frames/student_attack_04.png",
+        "sha256": "6e1649c34465af5f51927862f66bccc979bdb07976968ccb53e31060da5973b6",
+        "size": 32712
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/arcade-geek/frames/student_attack_05.png",
+        "sha256": "ec92e1d7e7d3cf64ac5c80c55a756e582b5e0f287eef6a4aec96d64306a92c0b",
+        "size": 32773
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/arcade-geek/frames/student_attack_06.png",
+        "sha256": "64620c6dd4cf14b8a154762cd49e173479a7087416c0e328de706182740c8c13",
+        "size": 33248
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/arcade-geek/frames/student_attack_07.png",
+        "sha256": "35d435fb63f83388672c59beba35dab49eeab92c99188a4356781d691aca78de",
+        "size": 34100
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/arcade-geek/frames/student_attack_08.png",
+        "sha256": "8b05eabb6879d1561158ec8bdcf0f798a6a0b1dd5d0f0a3cade3fe2271fad623",
+        "size": 34724
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/arcade-geek/frames/student_attack_09.png",
+        "sha256": "e30713de5b946a103945491dbb4213a100dff5576347977f529e68d5fa251140",
+        "size": 34944
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/arcade-geek/student_attack_atlas.json",
+        "sha256": "55cfdfc64be9a870eeb6ee07c61665e78efaf579dfa24839ac211de8f3fbd7a8",
+        "size": 4595
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/arcade-geek/student_attack_atlas.png",
+        "sha256": "df9bb8b3c44b8d4daf4145b2909a37a03a0266e3a8f148cf99b669e39abfcf0a",
+        "size": 298616
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/arcade-geek/student_attack_contact.png",
+        "sha256": "8d5fb927eee0de705d32b223c17e5871b30e14878daa6c14a543f04e0dfd2a84",
+        "size": 268928
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/arcade-geek/student_attack_motion.json",
+        "sha256": "0272ac81462d7513891b062ce962bb53f4eb9bf7a7792703f03035010199e442",
+        "size": 2818
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/baseball-student/actor-layers/far.png",
+        "sha256": "453330185cd79ba7510db00420eafeb445603e2cd199f0bea0609457bdefd86d",
+        "size": 79653
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/baseball-student/actor-layers/leg-far.png",
+        "sha256": "9d53e1b820a0370a2050fb2797550527a2182ec5645aadd31e19b0e653ab5bd2",
+        "size": 45754
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/baseball-student/actor-layers/leg-near.png",
+        "sha256": "aa41278df5da35eb9ae70ab01e90362651bc223f925ac248871dbb807086dd49",
+        "size": 44363
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/baseball-student/actor-layers/near.png",
+        "sha256": "da4b56f094a471852d0a34a2e285696f333fae1a94da342b7834a860aeafafdf",
+        "size": 144484
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/baseball-student/actor-layers/signature.png",
+        "sha256": "dae1d5de7b21e6ed009fcf93108d18223b3225eaf08252ecb1505224a0b0145c",
+        "size": 84344
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/baseball-student/actor-layers/torso.png",
+        "sha256": "88bae44a59933edcae050fe97287fdb987928086993fd03a805f75954cc21ea1",
+        "size": 373227
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/baseball-student/baseball_attack_atlas.json",
+        "sha256": "0dd758ff16485cec1b0dd1b61ca2fec269d7884244610fa5bc846e9dd315a0d3",
+        "size": 4606
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/baseball-student/baseball_attack_atlas.png",
+        "sha256": "c2f1716cded4a0a32d819eaa2a968205cdb9941cefd88b76cf8445d6fe5b1a35",
+        "size": 323265
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/baseball-student/baseball_attack_contact.png",
+        "sha256": "a6b1d8a21f0e90b1c1c3b487b193ffaa394a6a683377d0f430b17da71de86dc5",
+        "size": 288361
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/baseball-student/baseball_attack_motion.json",
+        "sha256": "41612f46ee91b32e98244c094bcd390c00a4e4c7ad35909ac5abd6b23f92dd41",
+        "size": 2831
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/baseball-student/frames/baseball_attack_00.png",
+        "sha256": "4232e9dd44868a9038d98ba2e32941718dccb8318826f70a1e8c04f0cb04b860",
+        "size": 37374
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/baseball-student/frames/baseball_attack_01.png",
+        "sha256": "efa43a9c258c49bb4161dc324928b7fd5b2ac5e4538fd03a2507105bb986c59d",
+        "size": 36358
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/baseball-student/frames/baseball_attack_02.png",
+        "sha256": "3403f7ab7a4e0fea83a83019deef8f012cecef237acc06e03ec0f4c6c788fa33",
+        "size": 36208
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/baseball-student/frames/baseball_attack_03.png",
+        "sha256": "6a38fd4f3ab77b1e9b6fd9098b268ea2ee26d3828fc2caee19e3a2db3d3e726f",
+        "size": 36179
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/baseball-student/frames/baseball_attack_04.png",
+        "sha256": "f0667f61d236f2fba161f0d06351745527e067025076aa08a04909789b8523f6",
+        "size": 36622
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/baseball-student/frames/baseball_attack_05.png",
+        "sha256": "eb1dc3460b54c5f5cd38d2c14fa1e451c55fec01aa9c8cf2c9f07c06ddc77f93",
+        "size": 37330
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/baseball-student/frames/baseball_attack_06.png",
+        "sha256": "ad5c10381022a707da0d5936018cb1f227da37e10628a2c903a5d0d7bf49f3a3",
+        "size": 37761
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/baseball-student/frames/baseball_attack_07.png",
+        "sha256": "95be7ca23dbc3506d75666dcb6df5148c0a3f50e2b8f740bc5b0a828d47e1b38",
+        "size": 37491
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/baseball-student/frames/baseball_attack_08.png",
+        "sha256": "37badaca2139a480832f7140999a10336ad0324a06f7cc6b5f3c4dd3aeea3d48",
+        "size": 37899
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/baseball-student/frames/baseball_attack_09.png",
+        "sha256": "4232e9dd44868a9038d98ba2e32941718dccb8318826f70a1e8c04f0cb04b860",
+        "size": 37374
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/chef/actor-layers/far.png",
+        "sha256": "0b0d4d9465f54bcaee53661095f2f855c7138a5d30f9b5790a18e8677400147a",
+        "size": 83182
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/chef/actor-layers/leg-far.png",
+        "sha256": "dcd7efceb0491e7acb31385b08e8b24ec88dd8a139faa9955324a7721c6476fb",
+        "size": 36300
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/chef/actor-layers/leg-near.png",
+        "sha256": "f57ed96e12632da0728797ad2f170d85a1de87ce0e51ca6260193e8637d215bb",
+        "size": 37612
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/chef/actor-layers/near.png",
+        "sha256": "7c80db400189fa53f7e42220556b0c737471770a4f6f9946fc3f6e43b866296f",
+        "size": 152113
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/chef/actor-layers/signature.png",
+        "sha256": "f0b4d6776f278f22823574c4a0aab093754825b7a3cba2bf7b3a2394c79345a8",
+        "size": 90209
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/chef/actor-layers/torso.png",
+        "sha256": "6c8e1d818645305e4dcd567eb453d52dbb68fbc288e3c863df3bfb254912fd20",
+        "size": 365309
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/chef/chef_attack_atlas.json",
+        "sha256": "61ae446aaf3ceae0c07a30aef7b7c632dcb8960db7de077a4f3521bdde284ce9",
+        "size": 5436
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/chef/chef_attack_atlas.png",
+        "sha256": "c5497dd0df4563befb36d7e5b334ae65dadb4b0d1d14d6c2ce1a123afd590795",
+        "size": 351306
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/chef/chef_attack_contact.png",
+        "sha256": "31fe8138fe7142b0cb9b81ca40bcf1bc47f87e5559e78d1193efbce7443970c8",
+        "size": 315491
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/chef/chef_attack_motion.json",
+        "sha256": "382eea9bf7f0e3bc8bea0c5c285dcfcdc430c4795e3cd2fe6c15f5f97ba9f8ce",
+        "size": 3205
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/chef/frames/chef_attack_00.png",
+        "sha256": "04dc8931e30ee516e14dbae83198d7f9894bf7fcbd5eaabc943ee51c1e38d208",
+        "size": 34091
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/chef/frames/chef_attack_01.png",
+        "sha256": "6d535c527462343179804c49ae2154f5bd30398db8169b93f3374fe208812611",
+        "size": 33612
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/chef/frames/chef_attack_02.png",
+        "sha256": "609a2dc8c85ee9ec8156f207131a0c9b26c5f318f022a7c34edb955b6ba8092a",
+        "size": 33422
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/chef/frames/chef_attack_03.png",
+        "sha256": "b98564e3eff92b3a39553de72ba9c9a7bd4a81f953a48224259a3b09a1090a11",
+        "size": 33042
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/chef/frames/chef_attack_04.png",
+        "sha256": "a9a05d742d926c5520eaa199d8d4aff6e72e9f0d1170c02b3b2bd8ae0f4a833f",
+        "size": 33067
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/chef/frames/chef_attack_05.png",
+        "sha256": "7bf24b416a0662152446c64f38863c6b83ff4b820cf7482b651f3bf49f4f09fa",
+        "size": 33592
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/chef/frames/chef_attack_06.png",
+        "sha256": "309c11c96243d57f31259a8e444344bc6e9c0b0dd566b4ca6acf196d368bf0df",
+        "size": 32899
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/chef/frames/chef_attack_07.png",
+        "sha256": "81578f672995a92599c0250bb99235239e19ca4f69ec3b20f9d15dd132cc2a8e",
+        "size": 32657
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/chef/frames/chef_attack_08.png",
+        "sha256": "a7fb0f520cdda4875260ee7f8056fcb710fb1e537dc993ea6d60b23ab9c1d3f3",
+        "size": 33299
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/chef/frames/chef_attack_09.png",
+        "sha256": "935e90e0718de72fe7b44b63a7cdc5ba3eca6ecfa4f710f992c4b783eeeeca8d",
+        "size": 33518
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/chef/frames/chef_attack_10.png",
+        "sha256": "b2a008c85ebca674809b4c6c485cf3a3c8d6a23e26f072615dfdeb67795a2c2b",
+        "size": 33881
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/attack/chef/frames/chef_attack_11.png",
+        "sha256": "04dc8931e30ee516e14dbae83198d7f9894bf7fcbd5eaabc943ee51c1e38d208",
+        "size": 34091
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/music/battle_a.m4a",
+        "sha256": "e6b0321adb258f744e7c99ec9b488bbc445e3901937240d2dc135eb6a51ffcf2",
+        "size": 1073088
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/music/battle_b.m4a",
+        "sha256": "27d13b3daa2c2360febcf365012424f75047c06d4c7f6db724516a7264bcee82",
+        "size": 1114830
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/music/theme_a.m4a",
+        "sha256": "13c03d525c5b28af97da324778d6b25b0d9f6828d837ac93acfbbf566fa76264",
+        "size": 1414991
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/music/theme_b.m4a",
+        "sha256": "20545af7c117dd9f78c948e82d971466f21a0755111c3c968fb27066b83f49f7",
+        "size": 1432373
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/rescue/manifest.json",
+        "sha256": "fab28833de8abdc5563e8b3ce9f63b1865cba2677c73c58ab3c8959aa0cb5ffc",
+        "size": 1337
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/rescue/parts/alien-medic.png",
+        "sha256": "4aaa25199fd67d9ea006c499d33e63fdd16b189db5324cd7b4d6f542d1fc7b48",
+        "size": 300071
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/rescue/parts/isolation-dome.png",
+        "sha256": "f4a633dbfd5ecd375244eef0dca056cd019167e629bf03c185c5d08ecea8b50a",
+        "size": 510694
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/rescue/parts/rescue-alert-marks.png",
+        "sha256": "c4603188aaf7fb372325b8d2d88b1b407da0cf95bd3e20ec722c5ebb5de51a6d",
+        "size": 15323
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/sfx/crash.m4a",
+        "sha256": "30329bee1e386e3def0f828010533a7f43da0a0505c57b47350ba05992bee7c1",
+        "size": 8733
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/sfx/cry.m4a",
+        "sha256": "98777015410b0f75b33d67453cbb7253e5eafb95bcce5e8fbb705eb2e334a3bd",
+        "size": 6810
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/sfx/cutin.m4a",
+        "sha256": "31efe6d6e0c4e45b73dd38b36b21a3de0030146f004f32624c12545618476291",
+        "size": 6317
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/sfx/dodge.m4a",
+        "sha256": "0b771edac538b299b411ae21760470030680855b00e6b68c3b80b9164847ac98",
+        "size": 3510
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/sfx/heal.m4a",
+        "sha256": "bb639dc30d7d1d92d02a892fae85802bd1055c460b4f015d3a6252ea2cbc3b59",
+        "size": 14459
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/sfx/hit_bat.m4a",
+        "sha256": "0c970211497e8fe4f2de27afbe8c26412e8cde9e93f991a41836202a0dd43e2e",
+        "size": 6359
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/sfx/hit_chop.m4a",
+        "sha256": "52452491bddce628c2d2a99f508bbe9ffab08dd088bf715c8b9d158f3ddbc3bc",
+        "size": 4289
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/sfx/hit_stab.m4a",
+        "sha256": "cc494a5413beff937a5e52c446bebdecdbbecc466d1f35d6dec3e346710942c4",
+        "size": 8707
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/sfx/hurt.m4a",
+        "sha256": "39f689465b64091c1cba06a76a92fd9bb086e5ec3f51e80cca87e2472bae3c7f",
+        "size": 7103
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/sfx/pin.m4a",
+        "sha256": "218c7b179820b33d3e918a568e64f9406646b8877cce99c45e79c9ebfae49bf4",
+        "size": 4598
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/sfx/swing.m4a",
+        "sha256": "7210af1fbbd5f4c6e80f06ce0fc834fc64a48a293363379faf5fea90700d8c46",
+        "size": 3420
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/sfx/wave_clear.m4a",
+        "sha256": "b878112636669c6cfedf4ac7a6f473f625f66ea2985f0ea9f2b1c764e6c72424",
+        "size": 7269
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/sfx/wave_start.m4a",
+        "sha256": "de553c784132eb14629024e0ea400c630131d5702c88cadbb8b562aaf58d79f7",
+        "size": 13058
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/sfx/zombie_groan.m4a",
+        "sha256": "6fdd46163333b82ef1c132256a1741dab20529f0693521aeab436792b8d6425c",
+        "size": 21691
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/sfx/zombie_swipe.m4a",
+        "sha256": "a7a3645d143360bb8075e1016736525f4acc092b3de7b47ce5ed49ec50d4b52e",
+        "size": 5769
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/skillfx/r4-skill-fx.atlas.json",
+        "sha256": "9103f75882f84a71806927d91128c4778fecaa91c91150fa2a1eb678fbc15e47",
+        "size": 12643
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/skillfx/r4-skill-fx.manifest.json",
+        "sha256": "ed66306a55e2fbbea2e23b1b1721ba3acbb05808cebfce9476c22993d03201c6",
+        "size": 1711
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/skillfx/r4-skill-fx.png",
+        "sha256": "3a22141764cabbd5183661976b76fd8e1eb5ac5d7a832f5572fbc0e5d3824ec4",
+        "size": 23661
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/stationery/eraser.png",
+        "sha256": "b8584eff2ecd46a666a6fa223d504f671f08f33a7e069c6ce3392e91d04c22ef",
+        "size": 86239
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/stationery/landing-dust-ring.png",
+        "sha256": "61acfb03c5bb019b40eb98369210a001b1fe3d209158aca2bf7451a7d3866faa",
+        "size": 2930
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/stationery/landing-star-fragments.png",
+        "sha256": "f6ccdd93ac548f2fad3a4511b6d183f3482b893d0390ae57c8d12b26d72c2627",
+        "size": 3296
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/stationery/pencil.png",
+        "sha256": "d210929332e0e892d48e8835625f0575f4c569a436c0fa2f0c81bc9b21669049",
+        "size": 126089
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/stationery/textbook.png",
+        "sha256": "8020312c8ac73eecf6a9608823f4ccc9f19849da3dd26f6e64b0f2022148ce2c",
+        "size": 91977
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/stationery/triangle.png",
+        "sha256": "0d6c6597f7f7ef7a537177ba0a494e3c9659c777304254f17396427314ce59e8",
+        "size": 113203
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/community-gardener/actor.atlas.json",
+        "sha256": "f3fed6b63b2202c46304e3da11a565dd5ed8443442dcd90c2a1a4a9d4e8d0bc6",
+        "size": 8287
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/community-gardener/actor.motion.json",
+        "sha256": "c6052fc338eef322578303a4b4836251e4e69884e81e8ec11613b39aa17ad0fd",
+        "size": 15484
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/community-gardener/actor.png",
+        "sha256": "690a15b00ff7cba6ec223e0a69001d1bce3b8484e4c92a7191edf6b1a47cbf7b",
+        "size": 2973062
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/community-gardener/attack-icon.png",
+        "sha256": "b429173841afc25c77262927f928cacd7950768b648a7d6fce8cf25545a1610f",
+        "size": 12708
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/community-gardener/canopy-planter.png",
+        "sha256": "047f98db2c717e5c08f9378d713aa193c8e57fb15bbabd1883445dc84febf3b3",
+        "size": 368971
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/community-gardener/ground-guard.png",
+        "sha256": "7f1ab5614edc5906b04a9f92f70ae340e7bbecd87bc3ddf3fc0bdfff690b849a",
+        "size": 145930
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/community-gardener/portrait.png",
+        "sha256": "57657ab136159148dad95aa9eed9ce4fc1f5b0835d49e3d7acf77d4f90450ee4",
+        "size": 1391067
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/community-gardener/seed.png",
+        "sha256": "7f93ef104ff48b0f1bd324fb62ba43ec56bccd7258185f8bb7a9b02f7d313004",
+        "size": 91656
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/community-gardener/skill-icon.png",
+        "sha256": "11232f4f529f4544a94a6cd0e35d2914fad04c3dfaf1e3f35a20f0466c7d909a",
+        "size": 25138
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/convenience-clerk/actor.atlas.json",
+        "sha256": "fd7ad01ac73a70ad3a49978eebbf52f5bd3fbe5f167b545786696bba742583a5",
+        "size": 19072
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/convenience-clerk/actor.motion.json",
+        "sha256": "f30d0e863b50e62398e7f93911e0c03c9a7c31e6f02fd4e9083b77b5aeed54e3",
+        "size": 7547
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/convenience-clerk/actor.png",
+        "sha256": "d27fd1b7283297693ab52c1c1b0fa917b37a917f8a765daf70639a5a7fad5402",
+        "size": 3523424
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/convenience-clerk/gate.atlas.json",
+        "sha256": "5b6c778c34adc24da35c2685ffa32a23192b7c41b49428210294cb2812b1dc35",
+        "size": 7292
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/convenience-clerk/gate.png",
+        "sha256": "c1c5dc27d1f041ef5595f6a8f03d7100a336378860f1328d596346782c08ec45",
+        "size": 422604
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/convenience-clerk/pack.png",
+        "sha256": "19775cd468ddd75f34a98b4af3f14852b643a971e829606c3988a955505f2ec2",
+        "size": 216620
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/convenience-clerk/portrait.png",
+        "sha256": "94f3ac7194b50d7a3227e4e0bfd3ee6d53b3d99112f716bf32bcb0fcfe849c03",
+        "size": 194668
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/convenience-clerk/pulse.png",
+        "sha256": "e2cc79a69d9fe2e59fcedf0fbae3f0b19ff189091260d8a9a06ac20b4ff5682b",
+        "size": 2893
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/convenience-clerk/readback.png",
+        "sha256": "171bf9de82164f1a8e08d501a88f448147a68c4b1c68e53fa1bc957cc0465190",
+        "size": 736
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/convenience-clerk/reveal.png",
+        "sha256": "a9afdf396cd9d067c3f5195c45037d3f2888a4b8ab8ccb824189d7316f4aab6e",
+        "size": 648
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/courier/actor.atlas.json",
+        "sha256": "7206b9003caee81fc42cae9a6d8d7bb969d199279c42b89b790c5560d06c1f1b",
+        "size": 18542
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/courier/actor.motion.json",
+        "sha256": "3db960c59e7e336a400163f1df057f7bb3875d5df470c73677ddbeaf5a2718ea",
+        "size": 4785
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/courier/actor.png",
+        "sha256": "02b1007d1328f7d09e2f5ffcdc84210c16ae074c19a0037da199a2918592b4ee",
+        "size": 3493494
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/courier/express-bag.png",
+        "sha256": "28e04bf0e4a8595b8440bb6f398bc2ed48e2963cbef76fca8f7bbabcd4c46492",
+        "size": 368768
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/courier/paper-seal.png",
+        "sha256": "087df076d96f0c56195e5b51c382b41418cd43e8d3b042c975467506b1d1441c",
+        "size": 172193
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/courier/portrait.png",
+        "sha256": "b992a747ddcc69b6682e451069c75adf7b5dd017a5ff2796d7a0034b86ec03a4",
+        "size": 77069
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/courier/sealed-parcel.png",
+        "sha256": "d38b532c54856dca81ee261fe3d7ee4e89b23e267a204adcd4cb2fb6e8475fc9",
+        "size": 161331
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/courier/supply-parcel.png",
+        "sha256": "175bd47b88881d8532511a954ae4b62a73b47a3c9b954827edb411fd078e3398",
+        "size": 188860
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/courier/supply-receive.png",
+        "sha256": "9e05a44d61cc646245231a8ed28efde9058f28b11a9f0aa6053ae788306117e5",
+        "size": 686
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/courier/world.atlas.json",
+        "sha256": "e87d18f735ceafcef03ae60796e6a3dca5b9972a4cec69e74ccd55c3141a913d",
+        "size": 6089
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/courier/world.png",
+        "sha256": "ca92c542723483b2c365e07c895d0d05eb4889bc424e056422f76d810de583f0",
+        "size": 253812
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/florist/actor.atlas.json",
+        "sha256": "12470d53d45e0e698f9ec6369b789f2021642bdf6bd0e053e7b5f1107501289a",
+        "size": 18542
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/florist/actor.motion.json",
+        "sha256": "c4fc90b0046146379173f1b27f02fcd421d53b7958b48b25d0509d47628b365d",
+        "size": 4789
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/florist/actor.png",
+        "sha256": "23f24e6c6a0f85a44bbaf5ac2bb53b17f55bb1d079b3b1d5be33e0e156a10a81",
+        "size": 2818918
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/florist/attention-ring.png",
+        "sha256": "cb32bea59911cc5b9039edb9dffb660f66678f2af1ad3ac41d24bb69dabfca50",
+        "size": 785
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/florist/portrait.png",
+        "sha256": "5f2bedde8d190335c6d4a73f2a84aa3b6ef88229765d3c1c322eac2aff06cb5a",
+        "size": 58325
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/florist/potted-flower.png",
+        "sha256": "71a08764a225d9261694a7274d1c72ac7f3a67b8d25a82005d81145ada0c09cf",
+        "size": 62485
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/florist/sunflower-leaves.png",
+        "sha256": "e69b0eb8e992e968877ea19ce969c0f455386db7964a5a3d40b376ec1ad49d5d",
+        "size": 109738
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/florist/sunflower-petals.png",
+        "sha256": "30ce9ed4e52ef152564e7346dab8e7eb8422534531190e8737c2bb3e82e9a150",
+        "size": 280262
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/florist/sunflower-pot.png",
+        "sha256": "3a2cb64310a3e07ac2fa8ce3ed37e66dde0ddc60bfc82cc835c1080c3c85c919",
+        "size": 169495
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/florist/sunflower-stem.png",
+        "sha256": "7bb7775f28387e81d2c865ea64c07c6a486f035284ce32fe003ce54f6dd4ed9b",
+        "size": 67646
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/florist/world.atlas.json",
+        "sha256": "86bdaa9ad49c4f8a077d1693563f09f3089116d4a47807a4826750b51077a5bc",
+        "size": 6089
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/florist/world.png",
+        "sha256": "ea3a33807860ed3c9e930483a5b439e8e475f5a62daedeafc3451b9ddb47ab9a",
+        "size": 356930
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/herbalist/actor.atlas.json",
+        "sha256": "32df25fed731fa03fa424ae0538488e81c48f5ac6684494b68256adb24b95620",
+        "size": 17944
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/herbalist/actor.motion.json",
+        "sha256": "7ac5cdd7d13873db041b6af7a8c33863b854567f3f539db5878633b3b544a5ba",
+        "size": 5428
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/herbalist/actor.png",
+        "sha256": "8857090fec16240267c016d14332211a2878697cdd0d9c02ec4c363677791333",
+        "size": 4093090
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/herbalist/cleanse.png",
+        "sha256": "fd51535c23b86fe4d02b3ca15dd9edc78c13e87793a10c0f2e496d53f17117e5",
+        "size": 188849
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/herbalist/icon.png",
+        "sha256": "92896eef42c0fd5c7fd799e719d08ab29da93df5edc69d014ed9141e08e3189c",
+        "size": 22477
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/herbalist/leaf.png",
+        "sha256": "4ccb8389a28e29f3a5ba5f755d3bde22b9ddbadeb23cf5d506f5bd3b9a44e709",
+        "size": 5299
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/herbalist/mortar.png",
+        "sha256": "662297659dc18783ee2ecee4ad696f999489d1053bf471e42489f46ece010f0e",
+        "size": 326568
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/herbalist/pestle.png",
+        "sha256": "a33652d4935c4bcc9993b5a01d2130d7edad61f3d263c2ee335281ce9c38f672",
+        "size": 226771
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/herbalist/portrait.png",
+        "sha256": "e6576643706973e0850deef75ee256f3f646099df38c1a1c51a40dda845ad704",
+        "size": 104397
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/herbalist/zone.png",
+        "sha256": "19b80102be2c7b038a7599b707303f36340c16b74a161dcf9d6fa0f15abfc371",
+        "size": 137227
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/ice-shop-owner/card.png",
+        "sha256": "b5ded7c7ef66fd99e49d245d6d4875621d05b403640a7efdf5d972242bf9c46b",
+        "size": 355761
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/ice-shop-owner/close.atlas.json",
+        "sha256": "73e55a38625974f4f5129aafa6525123b5f5e9a53b1bc7adc39cf935fd4d5ff7",
+        "size": 1379
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/ice-shop-owner/close.png",
+        "sha256": "2c7a7a6164dac89d743dbbb84fddaec43823904590b9d3e64918790f77f370fc",
+        "size": 646902
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/ice-shop-owner/frost.png",
+        "sha256": "4b0cd671c92125e86d3bd60dd8941518e30559956c030134ae680d032b4298f0",
+        "size": 154645
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/ice-shop-owner/ice.atlas.json",
+        "sha256": "6b135b591f0c3549d39b0ff652b92cf2cf296be5f282c67b58269281d1c6fdba",
+        "size": 19424
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/ice-shop-owner/ice.motion.json",
+        "sha256": "e847ebbdaa8c6b85e423ff74268f0f790a378a08df38eaf3c429b5d8edb2254a",
+        "size": 175688
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/ice-shop-owner/ice.png",
+        "sha256": "dee794fa3877fa03c4fa9b4c224e63dbfbf028a912f0b02f42b9d77d08a46724",
+        "size": 2587524
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/ice-shop-owner/icon.png",
+        "sha256": "219833cbfee4d5981d2db46a1359040b9af5730aad647ee7e5e8d3ec802d1b40",
+        "size": 19838
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/ice-shop-owner/mist.png",
+        "sha256": "65ebb47cca715037fe514db233ebc23e167aa60d392ea4ef4df30178c34b5e97",
+        "size": 195524
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/ice-shop-owner/open.atlas.json",
+        "sha256": "e39eacb119cc37e17a44c913df265c15f1f5ddd3eed5903c2901cbfc603873c3",
+        "size": 2025
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/ice-shop-owner/open.png",
+        "sha256": "380feeb744080db16e28ae08f10e17a36dff48cd218c613808e528b43d08fdc1",
+        "size": 984932
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/ice-shop-owner/portrait.png",
+        "sha256": "b5ded7c7ef66fd99e49d245d6d4875621d05b403640a7efdf5d972242bf9c46b",
+        "size": 355761
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/ice-shop-owner/scoop.png",
+        "sha256": "0fc00160231905c5d698768430d0c776b52da86dd1669edc51e858702b311129",
+        "size": 2225
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/lion-dancer/actor.atlas.json",
+        "sha256": "42525bacedd28a1f3751d90ec2b9b11cd92dd1933ecc108177cf7804d8f3b6f3",
+        "size": 18754
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/lion-dancer/actor.motion.json",
+        "sha256": "62b5f2b5c24a9f43b1cccbe5dfe45302390db8b6a0bbc1a6ad8a6baf84ff9e5b",
+        "size": 3055
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/lion-dancer/actor.png",
+        "sha256": "57e3a2e792af067a69cae6bcdbec61bee6487420407e614c9a1233618f816512",
+        "size": 5258417
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/lion-dancer/attention.png",
+        "sha256": "521f724c15fd8b30ae0bed8375a7c20638474722a0d3a958817526baa5d270e1",
+        "size": 649
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/lion-dancer/drum.png",
+        "sha256": "6f8b0b97dbb0352d01e81503a39860d7278ec95d8e24332c7b64c85b28635d99",
+        "size": 780
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/lion-dancer/lion-world.atlas.json",
+        "sha256": "bb50958aaa30aab10cefd92535ea6353cf10253f57751ad18cf476223f76d19f",
+        "size": 4730
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/lion-dancer/lion-world.png",
+        "sha256": "5e1977456f245317c997d96c4ea4f44027cde15ea8e021f238826e0e116109b8",
+        "size": 1442822
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/lion-dancer/portrait.png",
+        "sha256": "a20ef0c0b764cacda45d5cf4b1f57013c0eff3dd86944ced3b5c473f4f88ceb1",
+        "size": 188558
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/market-fruit-vendor/actor.atlas.json",
+        "sha256": "013dc7e45b1dd417f96d48413052bd80f9ab6cc9658eb9ac65f1f4b9b350f840",
+        "size": 16788
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/market-fruit-vendor/actor.motion.json",
+        "sha256": "7cf23ad0062289948b647bce700d0037a8a7ac99fee98ea8329cd4f17d0f1740",
+        "size": 12834
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/market-fruit-vendor/actor.png",
+        "sha256": "bbc2765f7a7de16a54e8b23459da6d17cf33f83524d7cc13c11b6b7e44be08b9",
+        "size": 3089054
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/market-fruit-vendor/attack-icon.png",
+        "sha256": "b99d79685605579a6703c25bb18eeef4c6b26591fd1570f70d18b14e465a0caa",
+        "size": 13983
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/market-fruit-vendor/melon-fx.png",
+        "sha256": "59f38883cef884a23b74046e919458f27763a58d860fbb7a7a85898be7bc15af",
+        "size": 2872
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/market-fruit-vendor/melon.png",
+        "sha256": "c696fee29fbd0096d994f580b76988fbff32504f397e921935e02c8be78201c7",
+        "size": 302873
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/market-fruit-vendor/orange-fx.png",
+        "sha256": "f170076bdc30bff4e6f589b7526f0aaf2f68eaacc7545380414ba677d6fc2d54",
+        "size": 2790
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/market-fruit-vendor/orange.png",
+        "sha256": "fc5cf9e370dd3018e80c273dea4b0ea7ae4be5ded6547f51890247294ee2c3b8",
+        "size": 6441
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/market-fruit-vendor/portrait.png",
+        "sha256": "7ec0f8d4ae97ed13b854ec8c6ebb210b190c00e05044a1a852d72066a3433ff3",
+        "size": 426496
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/market-fruit-vendor/skill-icon.png",
+        "sha256": "bfe7c7bb0c348010e330a4af84af5e4a979192c1909b6954bc930558d1419d63",
+        "size": 29445
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/metro-technician/actor.atlas.json",
+        "sha256": "0361d9aef6f39b00f15b0a3b25c526f821c6020ab61061bf7dadebe7e7942d43",
+        "size": 19019
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/metro-technician/actor.motion.json",
+        "sha256": "235c5d701473516b7b59fd8cd91ae3601c676af7d15ee6bdd675cde55495d363",
+        "size": 5245
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/metro-technician/actor.png",
+        "sha256": "425a60a48d72da19c32a827fc23b492f2381624139b02717509ad8308daa4c4b",
+        "size": 4116368
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/metro-technician/exit-layer.png",
+        "sha256": "837f1773805ffcddac099d58eb3c931b078134da14d285a52c9aaaafaeab8076",
+        "size": 83902
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/metro-technician/inspection-cart.png",
+        "sha256": "7baa20d3efbe1d0402f862e2c5c3f4852c5c8aab3ea31c91d70914bc0db65d59",
+        "size": 100252
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/metro-technician/portrait.png",
+        "sha256": "bd791e0609e74da8671046d1b5b2b66b127ad5b5c0ef6546ce63782315f50b61",
+        "size": 93899
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/metro-technician/short-track.png",
+        "sha256": "7b90a549900730bc1048e219caa9271e38eaa3af31f83f7442b8f3a895d1851e",
+        "size": 110636
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/metro-technician/side-track-cue.png",
+        "sha256": "d57d012f6032ef4469297cd4a0ecc0509711a198b5aa217f69fe477623aa964b",
+        "size": 605
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/metro-technician/train-car.png",
+        "sha256": "e80c4630dbbc390fddb6ee139b3ce27faeccb484cda27e0d896a624c631fbce9",
+        "size": 222736
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/metro-technician/train-engine.png",
+        "sha256": "03602ccd394488b0deb99782043c2fffa568fa9d6c60e52cc769324f844e0d58",
+        "size": 222114
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/metro-technician/world.atlas.json",
+        "sha256": "ceb3de8191369200fa1af2884d93615e87f79f22901f2bc1289a1670bdba9742",
+        "size": 6242
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/metro-technician/world.png",
+        "sha256": "5f269d8ed69c9d28b7cbef04164b9379ffbbbdcfe11ff84576477ffa25c6874d",
+        "size": 307463
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/plumber/actor.atlas.json",
+        "sha256": "f3fed6b63b2202c46304e3da11a565dd5ed8443442dcd90c2a1a4a9d4e8d0bc6",
+        "size": 8287
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/plumber/actor.motion.json",
+        "sha256": "ec83c44906d9ef202523be44dd9eae476e126d7fccf886ee19ec52ddc78c2292",
+        "size": 10686
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/plumber/actor.png",
+        "sha256": "f776a0a601cb3dab980f8a1681ec640dd7a5fcf3226e286b0d14dc5d16de0a54",
+        "size": 4451852
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/plumber/attack-icon.png",
+        "sha256": "9f9639fa9532c57e9576664384efea87bd0a6561c35442caf61082f57e96a39a",
+        "size": 14142
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/plumber/burst.png",
+        "sha256": "94374caca92662db7845dfaf6c1ed42b70485555a9dfb27ffa8e0e5ed3259c54",
+        "size": 189814
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/plumber/portrait.png",
+        "sha256": "c56ec98da0e0476c5b0db621c2dae798f86b48feb79c20c31e3f04cad0b3e51e",
+        "size": 495403
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/plumber/skill-icon.png",
+        "sha256": "3eeed693e4d62ac975b79474de278f4562936668f9fd68e68524137765bdd0b6",
+        "size": 23651
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/plumber/valve.png",
+        "sha256": "1248b0548967187df8455823e6cfefb9640e334a60de3508c2201420dd9d7413",
+        "size": 363634
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/plumber/water.png",
+        "sha256": "02e295f3d37340804a5036a5ccdf2d151e6c72e7f12b061ba831024dbec736ac",
+        "size": 108657
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/postal-clerk/actor.atlas.json",
+        "sha256": "d5b3ff69d943e6c79fc10c42dcb3f48ef554cd849d55c7d7fa243796f76d6a5b",
+        "size": 18807
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/postal-clerk/actor.motion.json",
+        "sha256": "62ef2d10873a63f24200a1bf5665caa8c90bd03a09c9b75377ee126e3efd48cd",
+        "size": 6102
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/postal-clerk/actor.png",
+        "sha256": "e364c3179a5a425148cb7d39004c9423e855441b016ede555923b13bb2f98376",
+        "size": 3095532
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/postal-clerk/center-marker.png",
+        "sha256": "50791fadfee65c6030da020bc8f3b6ae7e140a860c179e8b01a7bf37f43b915f",
+        "size": 2379
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/postal-clerk/center-path.png",
+        "sha256": "6d03686d58f75d8e31100162cf59211848f0ed3208e29ad3519145bda531b020",
+        "size": 1048
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/postal-clerk/lower-marker.png",
+        "sha256": "2a8c5d57be5e0332cd10414e0dc97815d26baa486cbbb97d21789cc16c6c70fe",
+        "size": 2376
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/postal-clerk/lower-path.png",
+        "sha256": "f93d2d96bb4b762387eb097ebed2eb740c62463ee5731b403d6ff164dcfbfd0b",
+        "size": 1718
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/postal-clerk/mailbox.atlas.json",
+        "sha256": "70698058e6a7d6918e6d7c7dabc249a1762124efed85bce07b297d3597cce37b",
+        "size": 6141
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/postal-clerk/mailbox.png",
+        "sha256": "990c820594f5575384325a2f655265f044c2c081259e3cd82ad10cd806a45a09",
+        "size": 316905
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/postal-clerk/parcel.png",
+        "sha256": "db9d7b290189c9e86f7d055c0adb976959c3efb50b185059e3c2acb431f77394",
+        "size": 330762
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/postal-clerk/portrait.png",
+        "sha256": "f3b7e28fe1b3666484a0f53ed2168f47fdccc65889f4cc0e2bed8f3843483cbc",
+        "size": 183173
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/postal-clerk/stamp.png",
+        "sha256": "2e2b34e224bec61d038037e2b7d2f88df61633beedc77cdff9781af336fa0e18",
+        "size": 709
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/postal-clerk/upper-marker.png",
+        "sha256": "80d35037bf1b1664c0caad3ce6bc04bbf85e189a80ea36434449ccb2802402d3",
+        "size": 2382
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/postal-clerk/upper-path.png",
+        "sha256": "ab15e83f43f8b451e2228a0340997f96f1cc365b0d04507ed5e855d0bca8ae49",
+        "size": 1637
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/rescue-medic/actor.atlas.json",
+        "sha256": "67921b35114689455750d4d61e4e98a0921cfbe76842f7d3c0a1827c7dc3397e",
+        "size": 18097
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/rescue-medic/actor.motion.json",
+        "sha256": "c6a5c464f6d885141e96c6ed277c0e04f489dfab19688371c0f946b0fca3ca55",
+        "size": 5586
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/rescue-medic/actor.png",
+        "sha256": "4cc74e8d45c8d5c4850018c0253e6bc91b602991421a7956a6acc523160c3026",
+        "size": 2526021
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/rescue-medic/body.png",
+        "sha256": "5fc714c832fedad81694681d3f0f564870bc7a898a25662923cb25358b99c02c",
+        "size": 324136
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/rescue-medic/burst.png",
+        "sha256": "a4863d4f0becd3d32e80032e596c2f43f423e34230c53a9c2960e789848988aa",
+        "size": 144742
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/rescue-medic/icon.png",
+        "sha256": "f5de7c3fa5249db169773799c3916b2736c000b77737a492a38f6bf2f1af0e92",
+        "size": 18181
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/rescue-medic/lid.png",
+        "sha256": "6487ed7cb899a1f4c8050dc7515f90defe35df0bef2a3645d451b6cb2a9ec3f0",
+        "size": 205767
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/rescue-medic/portrait.png",
+        "sha256": "b5f81531819351cab05e1fdae866c3cd27240d84fc51e7e93502f7137395d728",
+        "size": 63915
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/rescue-medic/ribbon.png",
+        "sha256": "4ad5870a4507d1cfd856f857727079995fff1a995f2f2316b1870d41dd2791e0",
+        "size": 177588
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/sanitation/actor.atlas.json",
+        "sha256": "63e8a33ffe95438b07e8a043e431665155c75b5992e5496eddfff4b450619fdd",
+        "size": 18701
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/sanitation/actor.motion.json",
+        "sha256": "9357dbdc7341ca8106a079261dce8177a5f0b399d1b427533adebd6662c37404",
+        "size": 7135
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/sanitation/actor.png",
+        "sha256": "7f035271e597bcdc6e0ba67d9acbd79bfa9c0303de5f5c379d03bb8c68f577e8",
+        "size": 3507548
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/sanitation/brush-still.png",
+        "sha256": "e9c92b6798e490511e54f1715da15768cf80a4719d0f822e472634988c37e836",
+        "size": 21996
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/sanitation/brush.atlas.json",
+        "sha256": "be0ae498db85a5f5dab3c634b570a4bab4ea82641d3eabe3fb56165b067d8158",
+        "size": 2959
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/sanitation/brush.png",
+        "sha256": "05055fd077e097f7b88f841d3ee621ce87e427f4521d979135c87afeae137839",
+        "size": 86400
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/sanitation/chassis.png",
+        "sha256": "61c1a70a06a43168e3ce4f698bf9eb05c24fe99fa2a4c8e1710bf8e52f956857",
+        "size": 94868
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/sanitation/flecks.png",
+        "sha256": "491465809f8b30ca8e3264c68739d38af99517c463e430a2670c1082b73614ce",
+        "size": 878
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/sanitation/lane.png",
+        "sha256": "c7ad59872ff0908954f4c25c2f6cca5aa4b498914765d01ac0e8b89333f2c931",
+        "size": 980
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/sanitation/portrait.png",
+        "sha256": "ec51d62d84d567f5a465e8906fb122b5fa024c96286d3b68f3fc6f1eeb0e9c45",
+        "size": 195146
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/sound-dj/actor.atlas.json",
+        "sha256": "21aff7a32a0f22a676b8c3f486cda8eec16173ad599008d2aae6ed7d3221e8ec",
+        "size": 18595
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/sound-dj/actor.motion.json",
+        "sha256": "b6527943bb3a88d28e8be5314906f533f288ca15e7910665c5b902efd43f158b",
+        "size": 4829
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/sound-dj/actor.png",
+        "sha256": "983e3fea2dd4fd419342adadbe16223e214d827b8bb9c5b2b22af5ad02088590",
+        "size": 3532453
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/sound-dj/beat-mark.png",
+        "sha256": "08b128e463924d462d272e1a3cde7e5acb89dbdeb509193829381aa3a6a727a0",
+        "size": 84126
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/sound-dj/diaphragm.png",
+        "sha256": "7336b273ca1097e5fe50ee6a75905123c6266cfa3c2f9dc9929eb586bbd87201",
+        "size": 210780
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/sound-dj/portrait.png",
+        "sha256": "70361849828698ea21ad695e86c2c90e4683ada03fe30aeadafb0c0bd4d1fc86",
+        "size": 75656
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/sound-dj/speaker-left.png",
+        "sha256": "550601bca3bdc1692157649ced875fa2f0b75c76787655a94efd700daf12bd59",
+        "size": 266318
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/sound-dj/speaker-right.png",
+        "sha256": "a8d3a6a508cdc2613468cc31cfb9a665ca098e287101fef23017cd78ef347bb8",
+        "size": 267537
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/sound-dj/three-beat-cue.png",
+        "sha256": "0130db78a52929112f43e4dacaf8aee2eae9f9ad23b654eba9b93020fef51052",
+        "size": 1006
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/sound-dj/world.atlas.json",
+        "sha256": "40f2f75daa07f4b586df3f0f88c9834579814871cfb0029d42e7f3335358b9f2",
+        "size": 6106
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/sound-dj/world.png",
+        "sha256": "bdba463ab5eb30047ef574c8e38c0424e11b2a174c37cd458292b687c31f2917",
+        "size": 585599
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/stage-lighting-technician/beam.png",
+        "sha256": "ff47e298268ef38882986af1789ff1651e72a02b05cc0968528b7b1fc51e33b4",
+        "size": 9400
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/stage-lighting-technician/card.png",
+        "sha256": "1957600c0474af5520334588ecf041c4636f9eaffd6ac4f1a513bba54df31fb1",
+        "size": 281282
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/stage-lighting-technician/hand-occlusion.atlas.json",
+        "sha256": "cfc0a4b8d04d7153e9a4d4deff372be2c706092c4cc6595c54af2c0071ec349a",
+        "size": 16866
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/stage-lighting-technician/hand-occlusion.png",
+        "sha256": "2bea6642b6bfedabba578f1e7966a1262625436891eb1048115fc8f850c52282",
+        "size": 142084
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/stage-lighting-technician/lamp-hand.png",
+        "sha256": "1405789d4a361e31afddcd1c9fc2636a398f2be0c307337271ce2a4c40e330d4",
+        "size": 138166
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/stage-lighting-technician/lamp-skill.png",
+        "sha256": "2e0dade7e7cf5d7a7a329c8d4f2c6f1338c0ffd4fff8c7292ca8ca209210d9f0",
+        "size": 135880
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/stage-lighting-technician/lighting-lab.atlas.json",
+        "sha256": "67f79f7df61790209d50589c0f9affd6be3a7548ff61fd1b51c067461d02517d",
+        "size": 16860
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/stage-lighting-technician/lighting-lab.motion.json",
+        "sha256": "8b587a1ce8cf6658c921df734534b853542a49b478bae098d684b3b66f0eced8",
+        "size": 115907
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/stage-lighting-technician/lighting-lab.png",
+        "sha256": "cb3469a9a21a0f1403e0a986112cbba1209c608d1540f69f5c8377088c8ef815",
+        "size": 2095096
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/stage-lighting-technician/lighting.atlas.json",
+        "sha256": "67f79f7df61790209d50589c0f9affd6be3a7548ff61fd1b51c067461d02517d",
+        "size": 16860
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/stage-lighting-technician/lighting.motion.json",
+        "sha256": "85f8d4cee75bc586920e910758061589897a2ed1673719a326f60fcf9bdb9242",
+        "size": 115912
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/stage-lighting-technician/lighting.png",
+        "sha256": "5810f6deb4846aecb5e0bcfad02f635ddad47ce10c5e76044097d3152f9e2b26",
+        "size": 2094448
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/stage-lighting-technician/portrait.png",
+        "sha256": "23cf78bbeab45eb07c8fe0ac1507977c3f92cd426dcefe3ca2cb34ed49e7c43c",
+        "size": 644223
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/toy-repairer/card.png",
+        "sha256": "15ff5a07f803bb0bf69b9e6b9034362dcf752968b73f428be9faa0532a93b66e",
+        "size": 323217
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/toy-repairer/equipment/duck-toy.png",
+        "sha256": "8b97ebf52048fd49c38e3c01712473dc766e69648fbad73c87cade61671f0130",
+        "size": 26339
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/toy-repairer/equipment/robot.atlas.json",
+        "sha256": "7ee354fd807cb65135f8a32c830228a02d8295efb6ccc1cea09ef83a22f05e25",
+        "size": 5748
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/toy-repairer/equipment/robot.png",
+        "sha256": "f1284c9db18d83f410e2908b1ec8e2da4ef707044f52b013dc3dce11f04e5e63",
+        "size": 545346
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/toy-repairer/portrait.png",
+        "sha256": "15ff5a07f803bb0bf69b9e6b9034362dcf752968b73f428be9faa0532a93b66e",
+        "size": 323217
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/toy-repairer/toy-repairer.atlas.json",
+        "sha256": "a64a5ebd76120936002c68f2b88be91f5598d0014e15839da8b72eaf35fe7646",
+        "size": 19526
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/toy-repairer/toy-repairer.motion.json",
+        "sha256": "d2083cd7e25aa21bd0c40911f24ef9b06486c58d784046313c7238d5d7c4b77e",
+        "size": 162831
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/toy-repairer/toy-repairer.png",
+        "sha256": "c06583fc2a47e9eace2b9889b73519cb86ef5c920aa66dbdb44f0c79238edc6d",
+        "size": 2671330
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/traffic-officer/actor.atlas.json",
+        "sha256": "1a012bb2eaed28f0d03400055406a36a0ba253fb2643c0119c309897976d4937",
+        "size": 8281
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/traffic-officer/actor.motion.json",
+        "sha256": "3b215adefd2bb3cfc38177b2faf13f7ae5de0f4a9cfe1e1e8baff7ab62d06f13",
+        "size": 12164
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/traffic-officer/actor.png",
+        "sha256": "462667ae918982307342a099794e411865c916de489ad5684da1a94e4bf649b5",
+        "size": 2842078
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/traffic-officer/festival-cannon-barrel.png",
+        "sha256": "471bc01fc5df2f0cbb09508529c2f8c82d0c8e7217a5e145abd1d043f70b6fc8",
+        "size": 115806
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/traffic-officer/festival-cannon-base.png",
+        "sha256": "79ac7659a4e057d6c17c3a9d3f7b3329b2e1e193a2e6de62088cfc7063fc22e0",
+        "size": 292135
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/traffic-officer/firework-cream.png",
+        "sha256": "c6507733407432b2cffb2b85ba899f9194a91eb23050dc2cc9897011e9ece12a",
+        "size": 19648
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/traffic-officer/firework-red.png",
+        "sha256": "10b2e0d244003a52cada14bcfa7eebce3ace6ca5519f62088c6d3c3523373e51",
+        "size": 55902
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/traffic-officer/firework-teal.png",
+        "sha256": "03bd325a25584fce006e1cc7c7e6273aefc61e65eef052cdf1e86418dadcacb8",
+        "size": 60059
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/traffic-officer/fireworks-hit.png",
+        "sha256": "156b53b6964fce50b193ac0d381cd54295ebc667a1bde6c8e162de59a5cdda29",
+        "size": 2844
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/traffic-officer/icon-attack.png",
+        "sha256": "c5f8fa79ced1e54f5b950ff9b116427989dd82db7f13d0ec214196f71ff84da1",
+        "size": 17026
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/traffic-officer/icon-skill.png",
+        "sha256": "8f8a3bce11a9e88e04ba936567e7d56f846fc08fdec81e3b144e66bf3f8297b7",
+        "size": 29823
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/traffic-officer/portrait.png",
+        "sha256": "2d83d929fd364109831517a49376f35b1d58aedd2efbfa536d4e19f029b308d9",
+        "size": 449708
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/traffic-officer/shot-flash.png",
+        "sha256": "aee4bb7ae3eccb01af6fef513c2a7003521b580336d9432f4d79e395b8d953f5",
+        "size": 2420
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/weather-observer/actor.atlas.json",
+        "sha256": "d286f7c1c8658968b2e516eb67cd1c998efe55f99d410c4b66aaca40aebd99eb",
+        "size": 19019
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/weather-observer/actor.motion.json",
+        "sha256": "8af834c51b4c19fff4417b69f4f04165e45bfafecd31138d58bc413c5400b41f",
+        "size": 5285
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/weather-observer/actor.png",
+        "sha256": "2b25fe3b9ba6f9e25a0e1286bca6b5cb3950ba7e9d7dcc6873816ec29319a36b",
+        "size": 3958734
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/weather-observer/bottle-stopper.png",
+        "sha256": "4e19b50392d373f68e6772eeb48d2e592595b60d496f9f4c7d0c0a9f8ed9748c",
+        "size": 115019
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/weather-observer/ice-crystal.png",
+        "sha256": "8e66b26dd498182f59650f21f5a2c0b0b0425bc8ea2b57d5f6f87ad0f907819e",
+        "size": 190820
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/weather-observer/ice-landing-zone.png",
+        "sha256": "5755dc85203de1b454a85149737eaa1c24a79aaf0fe9b2ce8ba2d1c5a740d94b",
+        "size": 1269
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/weather-observer/portrait.png",
+        "sha256": "935d56a5003b0b0ceee4ff55580c6e1375a1f0a65b3d4910da541dc62edbb8fe",
+        "size": 82805
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/weather-observer/throw-vial.png",
+        "sha256": "d5dad047fccdce1b5066e4d0d1b15c0c454e4e87c5a77233d77b093799bde364",
+        "size": 216238
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/weather-observer/weather-bottle.png",
+        "sha256": "634f76eb11daf1ef27fe0039ee049dc3fa6c76556ce4ad404a7a6eeacbaaedc9",
+        "size": 258853
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/weather-observer/world.atlas.json",
+        "sha256": "66da34c86df6aa8d6519043253abc1512b3157b9e3f964dbf4eafb6eba073a07",
+        "size": 6242
+      },
+      {
+        "path": "assets/candidates/a-1206-roles/weather-observer/world.png",
+        "sha256": "0961d0f0a1b94196664279494eb330b74600e8724403a78649dc999164f8625e",
+        "size": 464188
+      },
+      {
+        "path": "assets/candidates/a-1206/enemies/assets/commuter.png",
+        "sha256": "d9e30ab7044b6a28ba607e7ba3e7f1e33d24c98732565b970160cf57f3aadaee",
+        "size": 341036
+      },
+      {
+        "path": "assets/candidates/a-1206/enemies/assets/roadworker.png",
+        "sha256": "9a92e87f588941b2d159e0d2b0d35edb455cf6aa6bc71caa91153d21f573dddf",
+        "size": 376762
+      },
+      {
+        "path": "assets/candidates/a-1206/enemies/assets/salaryman.png",
+        "sha256": "7893827782464d835d06198592ce70d9c41f1c66ce1443318efc55edeabbaa52",
+        "size": 338441
+      },
+      {
+        "path": "assets/candidates/a-1206/enemies/assets/ticket_gate.png",
+        "sha256": "e9b3bb2efe1ecc79f06f3ea3cd6aa2544baff59e3ccea9af57d26fa1a3b93594",
+        "size": 493856
+      },
+      {
+        "path": "assets/candidates/a-1206/enemies/manifest.json",
+        "sha256": "6404dcab925a93260f47884a46623e00ba7ceff23f9df04cbddc2b26bad135dc",
+        "size": 2222
+      },
+      {
+        "path": "assets/candidates/a-1206/items/alien-crystal.png",
+        "sha256": "5faa0077eb189b084d4e0a786cd2c64b50b406973ca505b3669a7f3781600f50",
+        "size": 77021
+      },
+      {
+        "path": "assets/candidates/a-1206/items/canned-ration.png",
+        "sha256": "cc70322bc2720aeaef0f1a42b806d96ca035a51d2bdb24b792bc9a566fcecba5",
+        "size": 94212
+      },
+      {
+        "path": "assets/candidates/a-1206/items/gatekeeper-seal.png",
+        "sha256": "93a8673ab4dd0cf0cfc31e53ba9234647aca7d2038e20a17d4977eefee476619",
+        "size": 68976
+      },
+      {
+        "path": "assets/candidates/a-1206/items/medkit.png",
+        "sha256": "ad21060d5ef7c6bcfa0b4699428abde9090ee44488f5a4d41b1f85b4c92d3a33",
+        "size": 69646
+      },
+      {
+        "path": "assets/candidates/a-1206/items/recovery-capsule.png",
+        "sha256": "d04b6afa0123a1ca7625a12ff8340657b29b4dd3f9b0332c5fd782643047c867",
+        "size": 70495
+      },
+      {
+        "path": "assets/candidates/a-1206/items/salvage-gear.png",
+        "sha256": "a5e7d0ea208421b2f3de11cd6bd6130bddac2f98982c0965ecfd2ca12bd83f30",
+        "size": 82048
+      },
+      {
+        "path": "assets/candidates/a-1206/items/spare-battery.png",
+        "sha256": "0330bac2c64870113041b955c55773fa905114c1ea141ae0d5efe96562679324",
+        "size": 83220
+      },
+      {
+        "path": "assets/candidates/a-1206/items/tokyo-charm.png",
+        "sha256": "26e74ca26f2c89df5d33ad93d129fe744645b523b075573b1733f5900ce1337b",
+        "size": 80594
+      },
+      {
+        "path": "assets/candidates/a-1206/items/tokyo-ticket.png",
+        "sha256": "1484a3357b31af8dc765c187bebe86611c9c5d084faf539e12cf7380808014a2",
+        "size": 58578
+      },
+      {
+        "path": "assets/candidates/a-1206/map/tokyo-600m-lantern.png",
+        "sha256": "a39775619352abe51f3655fa8453893f6c1e1f004ea00d85b5882e134c93a034",
+        "size": 860194
+      },
+      {
+        "path": "assets/candidates/a-1206/map/tokyo-lit-arcade.png",
+        "sha256": "6f17f3a9cac1332bc162b29651920219508e68c7362a1dcb55ff27a7e9eaa704",
+        "size": 797045
+      },
+      {
+        "path": "assets/candidates/a-1206/map/tokyo-overpass.png",
+        "sha256": "a285e912778b66477ad07f049fcfa0e9ed082553f35ec1f2b19a270baeb44d62",
+        "size": 813494
+      },
+      {
+        "path": "assets/candidates/a-1206/slot/fx-camp-heavy.png",
+        "sha256": "79f670361e54063b691f53585849ed056a45432f21cd8a6932d385689a1122e5",
+        "size": 120450
+      },
+      {
+        "path": "assets/candidates/a-1206/slot/fx-multi_line-heavy.png",
+        "sha256": "c5213d608a6a583931dd078b822bd476ba82f11dc9375e5e4b1b3e5edc9747d8",
+        "size": 93076
+      },
+      {
+        "path": "assets/candidates/a-1206/slot/fx-turbo-heavy.png",
+        "sha256": "2fc434d72948978c59ead2f25070527be53480c1f319a9af1382ab34ea224f45",
+        "size": 158256
+      },
+      {
+        "path": "assets/candidates/a-1206/slot/manifest.json",
+        "sha256": "930fb1fb7af3b299a8662fc532f335e1c11e7228426539fe3a321829fb23be30",
+        "size": 2180
+      },
+      {
+        "path": "assets/candidates/a-1206/slot/slot-a-multiline-heavy.png",
+        "sha256": "cb07ab281da7f7a2d6bcd7e63b643d6525d90da529025119474012667d94d695",
+        "size": 239134
+      },
+      {
+        "path": "assets/candidates/a-1206/slot/slot-a-single-heavy.png",
+        "sha256": "854ee2ca19f41ecbd69cd4ee3ea9013c581ad10b94cc2a9678c7ba82df0d8a96",
+        "size": 247820
+      },
+      {
+        "path": "assets/candidates/a-1206/weather/rain-cool-light.png",
+        "sha256": "46a5ee9f009152360ba8ff03088a5665d82364da97b590c767230cd025238782",
+        "size": 37781
+      },
+      {
+        "path": "assets/candidates/a-1206/weather/rain-cool-light.svg",
+        "sha256": "d0542ec181632c104db6dfa739c66cf9c64f512127cbe83f8b8b2e53d344d157",
+        "size": 495
+      },
+      {
+        "path": "assets/candidates/a-1206/weather/rain-streaks.png",
+        "sha256": "cf086dd77689815f4a9f2f4329be803e7d0a2e9b2d47b87173c3ca489faeb119",
+        "size": 10976
+      },
+      {
+        "path": "assets/candidates/a-1206/weather/rain-streaks.svg",
+        "sha256": "8e2aa3fed7b7833fd9b90f907f4f248231732392d81b13fdeca938554bfb1a68",
+        "size": 957
+      },
+      {
+        "path": "assets/candidates/a-1206/weather/sun-warm-light.png",
+        "sha256": "8df6ea5f4564319725fe8e6f7eddb0e21064d7d46733dadd8d031095d34523b9",
+        "size": 171156
+      },
+      {
+        "path": "assets/candidates/a-1206/weather/sun-warm-light.svg",
+        "sha256": "6772d0cb2c60a46be74ec8477b641798e5ef29e20e4ba1a9b55cf872fba1b39d",
+        "size": 486
+      },
+      {
+        "path": "assets/candidates/a-1206/weather/wet-ground-reflections.png",
+        "sha256": "298f79df3a402e99b5e6f7fccca1fc414289215f3bd4ac5537c425385af398a8",
+        "size": 2737
+      },
+      {
+        "path": "assets/candidates/a-1206/weather/wet-ground-reflections.svg",
+        "sha256": "47918caf5dfab4a5518d96c774d617ed48fc8d7050aefe442d3c68b83832b2ee",
+        "size": 754
+      },
+      {
+        "path": "assets/candidates/a-1207-reel-sfx/energy_full.m4a",
+        "sha256": "59db3077249c21493c304b448de81fb7b572508e62c401ad0f8d920d5be9e81e",
+        "size": 8046
+      },
+      {
+        "path": "assets/candidates/a-1207-reel-sfx/energy_pickup.m4a",
+        "sha256": "a014db94777928f91588b331b81931fdacd3ade71a54cc3b4773f4239f0d0c2b",
+        "size": 1818
+      },
+      {
+        "path": "assets/candidates/a-1207-reel-sfx/item_pickup.m4a",
+        "sha256": "82d83583633ead17058db2d4dca9f59b9ed6b7148ce511c340602c023c1092c9",
+        "size": 4857
+      },
+      {
+        "path": "assets/candidates/a-1207-reel-sfx/reel_result.m4a",
+        "sha256": "7c39d83d86d03eac272fbc2a4e48cd0e83d2e66c5f636125cb398bbb160d6974",
+        "size": 5065
+      },
+      {
+        "path": "assets/candidates/a-1207-reel-sfx/reel_stop.m4a",
+        "sha256": "35c0de2ac474694969ac8b8af3282775cad138702cb7432e0602ce2675c600c8",
+        "size": 5514
+      },
+      {
+        "path": "assets/candidates/a-1207-story/a01.png",
+        "sha256": "8bd09b37286231108b47ef1301cdb6dc907af3fc36cbaa25bb3c60ea78515f68",
+        "size": 1666098
+      },
+      {
+        "path": "assets/candidates/a-1207-story/a02.png",
+        "sha256": "3b877529f8031fd701010629b5f8809ca58cc50eae9a3d8651e9af206da65da3",
+        "size": 1809832
+      },
+      {
+        "path": "assets/candidates/a-1207-story/a03.png",
+        "sha256": "9ffd4ac2425e4b605b0627fa3a2ae3892dd162e4f5faf0e82d5fb49598410186",
+        "size": 1659051
+      },
+      {
+        "path": "assets/candidates/a-1207-story/arrow.png",
+        "sha256": "d2ec89a5e411f6024572475afabe1a3676d09183b46334ee86631f8819a472fd",
+        "size": 4602
+      },
+      {
+        "path": "assets/candidates/a-1207-story/b01.png",
+        "sha256": "2ddabe57af12b5c3aac115a66f257a269e44e6c0425694a5191d4aa63c9e2217",
+        "size": 1544738
+      },
+      {
+        "path": "assets/candidates/a-1207-story/b02.png",
+        "sha256": "927bc4ba618a495a9e097df1b55f7053306764b11eb82496007875fdb3537be4",
+        "size": 1605787
+      },
+      {
+        "path": "assets/candidates/a-1207-story/b03.png",
+        "sha256": "e1ead599b5665674e186b9a5689325b8224ea3a0ffe16022295a4649d0f7ebd2",
+        "size": 1657682
+      },
+      {
+        "path": "assets/candidates/a-1207-story/panels.json",
+        "sha256": "fa8e6ee5f6355c643245cd461715a1eced4be341af50a1abf0cf252cf3c1e634",
+        "size": 277
+      },
+      {
+        "path": "assets/candidates/a-1207-story/reel-focus.png",
+        "sha256": "4682d16dd63833cbd1a93607accfc8f352e70a468df5e2752445072f03fc9c51",
+        "size": 4709
+      },
+      {
+        "path": "assets/candidates/a-1207-story/skill-focus.png",
+        "sha256": "b7b92e3d795532edad58cb6008951e701cdedecba7d4558be56c43d2fd2cc2fa",
+        "size": 24047
+      },
+      {
+        "path": "assets/candidates/a-1207-story/tap-hand.png",
+        "sha256": "14e3648571f782c03e3bb1d5619395321aadcf222c81189d4681ff5b68db3701",
+        "size": 13421
+      },
+      {
+        "path": "assets/candidates/a-1207-story/tap-ring.png",
+        "sha256": "3fbf4e471f325ea9d4598d63122d891b36708902b5db77f6247d94c40aab67c8",
+        "size": 19375
+      },
+      {
+        "path": "assets/candidates/a-1207-story/team-hint.png",
+        "sha256": "b0d053b80134707f3d258f8dd4c36c95b87c2bc9500a5deb67a3a948e2b7b1a3",
+        "size": 5723
+      },
+      {
+        "path": "assets/candidates/a-chibi-comic/chef-atlas.png",
+        "sha256": "3103d46b97cfcab5e07832018de9b4a63fb505031870ebf8c63206e921cbc0f3",
+        "size": 1683714
+      },
+      {
+        "path": "assets/candidates/a-chibi-comic/manifest.json",
+        "sha256": "d86006ba7519c2cc97aa1cf4c06ea158e74278811d08fecedd8668a4caa7c8f7",
+        "size": 8946
+      },
+      {
+        "path": "assets/candidates/a-chibi-comic/officer-atlas.png",
+        "sha256": "078bbd3d40d29e4b3a4c6e36abc035667936a2d28d9f71e82e461b725f013f68",
+        "size": 1809399
+      },
+      {
+        "path": "assets/candidates/a-chibi-comic/orange-slot-truck.png",
+        "sha256": "488cd627daae8142d22ac0609d5595a9374eb9690de328dd3c83c4a6a76149ac",
+        "size": 618968
+      },
+      {
+        "path": "assets/candidates/a-chibi-comic/tokyo-highway-loop.png",
+        "sha256": "5e1981add3c83a7ae1e1c80d7a7be76de3758a0d0b6890b1b7d2f340d14e678b",
+        "size": 2095131
+      },
+      {
+        "path": "assets/candidates/a-chibi-comic/zombie-atlas.png",
+        "sha256": "75c54d06eaf6a1db3207905b404e8b61831fbbd8c7fad39ffe68d2e446d6ec9a",
+        "size": 1634005
+      },
+      {
+        "path": "assets/candidates/team-ui-1207/team-lamp.png",
+        "sha256": "ad1a3d5c75baf4cd2da9ff4e68c7911b4b1f59ccb34c0b733be1ae6bd2bcd2a2",
+        "size": 2793
+      },
+      {
+        "path": "assets/candidates/team-ui-1207/team-rail.png",
+        "sha256": "8a003bd371772350ed499683b6836795b60c311514fe6a5ed0c4050926b32e2e",
+        "size": 1324
+      },
+      {
+        "path": "assets/candidates/team-ui-1207/team-tab-trim.png",
+        "sha256": "98dbd6d5f9fc981af1c4a7321cf276806ff09c20b3951fd26dff7a753fb04e05",
+        "size": 631
+      },
+      {
+        "path": "assets/index-DZuzjbHE.js",
+        "sha256": "6a5147096306a8748ca30a3ef9b07a9115d1cffb2a273074e6e7cc10bde69315",
+        "size": 9959
+      },
+      {
+        "path": "assets/ui/slot_frame.png",
+        "sha256": "2c95d33784a16c991b8b444fbf784013249193f1f0e51e0727c1b86e80394465",
+        "size": 1399732
+      },
+      {
+        "path": "assets/vfx/vfx_burst.png",
+        "sha256": "cac3c56ae256b0e0e8256f13ce440f92c86c9e6d7c43fa6a3f8160e9495aa1d1",
+        "size": 1614922
+      },
+      {
+        "path": "index.html",
+        "sha256": "27e74d69e8132e68f9b5a2ef3fd757e694402dd47cc8cf36a0ab30930c260ec6",
+        "size": 596
+      }
+    ]
   },
   "source": {
     "path": "../source",
