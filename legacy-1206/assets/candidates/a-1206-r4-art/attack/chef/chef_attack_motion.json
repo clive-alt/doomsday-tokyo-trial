@@ -1,0 +1,200 @@
+{
+  "characterId": "chef",
+  "clip": "attack",
+  "weapon": "cleaver",
+  "direction": "right",
+  "scaleOriginal": 1,
+  "contactFrame": "chef_attack_06",
+  "damagePolicy": "gameplay owns damage, no duplicate callback if still active",
+  "loop": false,
+  "anchorPx": [
+    83.0,
+    163.0
+  ],
+  "defaultSuggestedDisplay": {
+    "scale": 0.64
+  },
+  "frames": {
+    "chef_attack_00": {
+      "frameIndex": 0,
+      "phase": "guard",
+      "durationMs": 65,
+      "gripPx": [
+        84.165,
+        99.435
+      ],
+      "bbox": [
+        29,
+        8,
+        146,
+        164
+      ]
+    },
+    "chef_attack_01": {
+      "frameIndex": 1,
+      "phase": "load",
+      "durationMs": 55,
+      "gripPx": [
+        85.206,
+        89.918
+      ],
+      "bbox": [
+        26,
+        9,
+        141,
+        164
+      ]
+    },
+    "chef_attack_02": {
+      "frameIndex": 2,
+      "phase": "raise-1",
+      "durationMs": 45,
+      "gripPx": [
+        80.276,
+        75.015
+      ],
+      "bbox": [
+        24,
+        9,
+        136,
+        164
+      ]
+    },
+    "chef_attack_03": {
+      "frameIndex": 3,
+      "phase": "raise-2",
+      "durationMs": 50,
+      "gripPx": [
+        70.581,
+        65.776
+      ],
+      "bbox": [
+        22,
+        9,
+        134,
+        164
+      ]
+    },
+    "chef_attack_04": {
+      "frameIndex": 4,
+      "phase": "windup",
+      "durationMs": 73,
+      "gripPx": [
+        60.73,
+        62.184
+      ],
+      "bbox": [
+        21,
+        10,
+        134,
+        164
+      ]
+    },
+    "chef_attack_05": {
+      "frameIndex": 5,
+      "phase": "drop",
+      "durationMs": 36,
+      "gripPx": [
+        90.548,
+        82.432
+      ],
+      "bbox": [
+        29,
+        11,
+        148,
+        164
+      ]
+    },
+    "chef_attack_06": {
+      "frameIndex": 6,
+      "phase": "contact",
+      "durationMs": 51,
+      "gripPx": [
+        103.472,
+        97.401
+      ],
+      "bbox": [
+        34,
+        14,
+        143,
+        164
+      ]
+    },
+    "chef_attack_07": {
+      "frameIndex": 7,
+      "phase": "follow",
+      "durationMs": 67,
+      "gripPx": [
+        90.208,
+        112.773
+      ],
+      "bbox": [
+        34,
+        15,
+        138,
+        164
+      ]
+    },
+    "chef_attack_08": {
+      "frameIndex": 8,
+      "phase": "rebound",
+      "durationMs": 47,
+      "gripPx": [
+        82.604,
+        112.146
+      ],
+      "bbox": [
+        34,
+        13,
+        143,
+        164
+      ]
+    },
+    "chef_attack_09": {
+      "frameIndex": 9,
+      "phase": "recover-1",
+      "durationMs": 53,
+      "gripPx": [
+        81.671,
+        107.59
+      ],
+      "bbox": [
+        32,
+        12,
+        152,
+        164
+      ]
+    },
+    "chef_attack_10": {
+      "frameIndex": 10,
+      "phase": "recover-2",
+      "durationMs": 56,
+      "gripPx": [
+        83.228,
+        103.872
+      ],
+      "bbox": [
+        31,
+        10,
+        149,
+        164
+      ]
+    },
+    "chef_attack_11": {
+      "frameIndex": 11,
+      "phase": "guard-end",
+      "durationMs": 71,
+      "gripPx": [
+        84.165,
+        99.435
+      ],
+      "bbox": [
+        29,
+        8,
+        146,
+        164
+      ]
+    }
+  },
+  "totalDurationMs": 669
+}

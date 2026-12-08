@@ -1,0 +1,554 @@
+{
+  "version": 1,
+  "style": "a-chibi-comic",
+  "reference": {
+    "path": "public/assets/art/styles/style_a_chibi_comic.png",
+    "sha256": "f02f305624ff0605a4d90013535d2c1115b16e9c6c58deb0f6e31caeb9c49796"
+  },
+  "coordinate_system": {
+    "origin": "top-left",
+    "unit": "px",
+    "rect_format": [
+      "x",
+      "y",
+      "width",
+      "height"
+    ],
+    "frame_indices_start_at": 0
+  },
+  "design_viewport_px": [
+    720,
+    1280
+  ],
+  "characters": {
+    "officer": {
+      "label": "巡警",
+      "image": "officer-atlas.png",
+      "atlas_size_px": [
+        1392,
+        1344
+      ],
+      "alpha": "straight",
+      "facing": "right",
+      "cell_size_px": [
+        464,
+        448
+      ],
+      "pivot_px": [
+        240,
+        424
+      ],
+      "pivot_normalized_from_top_left": [
+        0.5172413793103449,
+        0.9464285714285714
+      ],
+      "recommended_display": {
+        "idle_visible_height_px": 152,
+        "scale": 0.388747,
+        "frame_size_px": [
+          180,
+          174
+        ]
+      },
+      "frames": [
+        {
+          "index": 0,
+          "rect_px": [
+            0,
+            0,
+            464,
+            448
+          ]
+        },
+        {
+          "index": 1,
+          "rect_px": [
+            464,
+            0,
+            464,
+            448
+          ]
+        },
+        {
+          "index": 2,
+          "rect_px": [
+            928,
+            0,
+            464,
+            448
+          ]
+        },
+        {
+          "index": 3,
+          "rect_px": [
+            0,
+            448,
+            464,
+            448
+          ]
+        },
+        {
+          "index": 4,
+          "rect_px": [
+            464,
+            448,
+            464,
+            448
+          ]
+        },
+        {
+          "index": 5,
+          "rect_px": [
+            928,
+            448,
+            464,
+            448
+          ]
+        },
+        {
+          "index": 6,
+          "rect_px": [
+            0,
+            896,
+            464,
+            448
+          ]
+        },
+        {
+          "index": 7,
+          "rect_px": [
+            464,
+            896,
+            464,
+            448
+          ]
+        },
+        {
+          "index": 8,
+          "rect_px": [
+            928,
+            896,
+            464,
+            448
+          ]
+        }
+      ],
+      "animations": {
+        "idle": {
+          "frames": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "frame_duration_ms": [
+            700,
+            300,
+            160,
+            300
+          ],
+          "loop": true
+        },
+        "walk": {
+          "frames": [
+            3,
+            4,
+            5,
+            4
+          ],
+          "frame_duration_ms": [
+            135,
+            135,
+            135,
+            135
+          ],
+          "loop": true
+        },
+        "action": {
+          "frames": [
+            6,
+            7,
+            8
+          ],
+          "frame_duration_ms": [
+            160,
+            230,
+            210
+          ],
+          "loop": false,
+          "next": "idle"
+        }
+      }
+    },
+    "chef": {
+      "label": "炸雞主廚",
+      "image": "chef-atlas.png",
+      "atlas_size_px": [
+        1392,
+        1344
+      ],
+      "alpha": "straight",
+      "facing": "right",
+      "cell_size_px": [
+        464,
+        448
+      ],
+      "pivot_px": [
+        240,
+        424
+      ],
+      "pivot_normalized_from_top_left": [
+        0.5172413793103449,
+        0.9464285714285714
+      ],
+      "recommended_display": {
+        "idle_visible_height_px": 152,
+        "scale": 0.394805,
+        "frame_size_px": [
+          183,
+          177
+        ]
+      },
+      "frames": [
+        {
+          "index": 0,
+          "rect_px": [
+            0,
+            0,
+            464,
+            448
+          ]
+        },
+        {
+          "index": 1,
+          "rect_px": [
+            464,
+            0,
+            464,
+            448
+          ]
+        },
+        {
+          "index": 2,
+          "rect_px": [
+            928,
+            0,
+            464,
+            448
+          ]
+        },
+        {
+          "index": 3,
+          "rect_px": [
+            0,
+            448,
+            464,
+            448
+          ]
+        },
+        {
+          "index": 4,
+          "rect_px": [
+            464,
+            448,
+            464,
+            448
+          ]
+        },
+        {
+          "index": 5,
+          "rect_px": [
+            928,
+            448,
+            464,
+            448
+          ]
+        },
+        {
+          "index": 6,
+          "rect_px": [
+            0,
+            896,
+            464,
+            448
+          ]
+        },
+        {
+          "index": 7,
+          "rect_px": [
+            464,
+            896,
+            464,
+            448
+          ]
+        },
+        {
+          "index": 8,
+          "rect_px": [
+            928,
+            896,
+            464,
+            448
+          ]
+        }
+      ],
+      "animations": {
+        "idle": {
+          "frames": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "frame_duration_ms": [
+            700,
+            300,
+            160,
+            300
+          ],
+          "loop": true
+        },
+        "walk": {
+          "frames": [
+            3,
+            4,
+            5,
+            4
+          ],
+          "frame_duration_ms": [
+            135,
+            135,
+            135,
+            135
+          ],
+          "loop": true
+        },
+        "action": {
+          "frames": [
+            6,
+            7,
+            8
+          ],
+          "frame_duration_ms": [
+            160,
+            230,
+            210
+          ],
+          "loop": false,
+          "next": "idle"
+        }
+      }
+    },
+    "zombie": {
+      "label": "遊蕩屍",
+      "image": "zombie-atlas.png",
+      "atlas_size_px": [
+        1392,
+        1344
+      ],
+      "alpha": "straight",
+      "facing": "left",
+      "cell_size_px": [
+        464,
+        448
+      ],
+      "pivot_px": [
+        240,
+        424
+      ],
+      "pivot_normalized_from_top_left": [
+        0.5172413793103449,
+        0.9464285714285714
+      ],
+      "recommended_display": {
+        "idle_visible_height_px": 146,
+        "scale": 0.370558,
+        "frame_size_px": [
+          172,
+          166
+        ]
+      },
+      "frames": [
+        {
+          "index": 0,
+          "rect_px": [
+            0,
+            0,
+            464,
+            448
+          ]
+        },
+        {
+          "index": 1,
+          "rect_px": [
+            464,
+            0,
+            464,
+            448
+          ]
+        },
+        {
+          "index": 2,
+          "rect_px": [
+            928,
+            0,
+            464,
+            448
+          ]
+        },
+        {
+          "index": 3,
+          "rect_px": [
+            0,
+            448,
+            464,
+            448
+          ]
+        },
+        {
+          "index": 4,
+          "rect_px": [
+            464,
+            448,
+            464,
+            448
+          ]
+        },
+        {
+          "index": 5,
+          "rect_px": [
+            928,
+            448,
+            464,
+            448
+          ]
+        },
+        {
+          "index": 6,
+          "rect_px": [
+            0,
+            896,
+            464,
+            448
+          ]
+        },
+        {
+          "index": 7,
+          "rect_px": [
+            464,
+            896,
+            464,
+            448
+          ]
+        },
+        {
+          "index": 8,
+          "rect_px": [
+            928,
+            896,
+            464,
+            448
+          ]
+        }
+      ],
+      "animations": {
+        "idle": {
+          "frames": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "frame_duration_ms": [
+            700,
+            300,
+            160,
+            300
+          ],
+          "loop": true
+        },
+        "walk": {
+          "frames": [
+            3,
+            4,
+            5,
+            4
+          ],
+          "frame_duration_ms": [
+            135,
+            135,
+            135,
+            135
+          ],
+          "loop": true
+        },
+        "action": {
+          "frames": [
+            6,
+            7,
+            8
+          ],
+          "frame_duration_ms": [
+            160,
+            230,
+            210
+          ],
+          "loop": false,
+          "next": "idle"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "built-in ImageGen",
+    "style_reference": "public/assets/art/styles/style_a_chibi_comic.png",
+    "prompts": {
+      "officer": "Use the attached style_a_chibi_comic.png strictly as a visual style reference. Generate a new production 2D game sprite atlas of one chibi post-apocalyptic patrol officer facing RIGHT throughout, full body, 3/4 side view, at the same size and costume across all poses. Chunky U.S. designer toy comic look, thick rough black outlines, compact body with huge expressive face, vivid cyan navy uniform, citrus accents, chunky boots and comical determined expression. Hands empty. True transparent alpha, no floor, no shadow, no scenery, no lettering, no drawn grid. Square canvas, strictly 3 columns by 3 rows equally spaced. Exactly one full-body figure in each cell, strictly contained within it with large transparent gutters, never overlaps another cell. Same foot baseline relative to each cell, consistent camera and silhouette scale. Order left to right: row 1 three idle frames (neutral, breath, slight blink); row 2 three walk frames (forward contact, passing, opposite contact); row 3 three action frames (crouch anticipation, emphatic forward hand signal, return). Crisp highly readable silhouettes. No extra subjects; production sprite sheet, not a poster.",
+      "chef": "Use the local image strictly as visual style reference, generate a new square production 2D game sprite atlas, 3x3 exactly one full-body figure per equal cell, with wide alpha-safe gutters, true transparent background. One recognizable fried-chicken chef facing RIGHT in every frame, full body in consistent 3/4 side view; big white patched chef hat, warm orange apron, red neckerchief, chunky brown boots, comic grin. Chunky American designer toy comic, rough thick black lines, bold high-contrast blue, orange, lime accent, worn halftone texture. Keep character size, details and camera uniform, align feet. Top row 3 idle poses (neutral, puff cheeks, blink), middle row 3 walk phases (contact, passing, opposite contact with convincing arm and foot changes), bottom row 3 action poses (holds a fried drumstick close, presents that golden fried drumstick to the right in hand, lowers it), left to right. Free transparent padding beyond all silhouettes, no props outside the character's grip, no cast shadows, no ground, no typography or grid. Production sprites only.",
+      "zombie": "Use the local image strictly as the visual style reference. Generate a new square production 2D game sprite atlas, 3x3 exactly one full-body same character per equal cell, wide alpha-safe gutters, true transparent background. One cute comic wandering zombie facing LEFT in every frame, consistent 3/4 side view, oversized lime green face with huge bulging ivory eyes, violet mohawk, ripped violet jacket, chunky mismatched boots, pink lolling tongue, goofy and harmless-looking, no gore. American designer toy comic, bold rough black contours, vivid clashing neon colors, worn halftone accents. Same size, face, wardrobe, camera, foot line throughout. Top row 3 idle poses (droopy, twitch, blink), middle row 3 walk phases (leftward contact, passing, opposite contact), bottom row 3 comic action poses (draws back, leans and reaches both hands LEFT in a goofy startle, relaxes). Left to right. Entire limbs inside the cell, transparent margin on all edges, no shadows, background, typography or grid. Production sprites only.",
+      "truck": "Use local reference solely for style and the truck design. Generate a single isolated transparent game sprite of the orange modified pickup truck with giant hot-pink and lime slot machine mounted upright on the bed, exactly this art direction, iconic yellow lamps and chunky tires, cyan panels and neon paint splashes. Three-quarter view, nose points LEFT, occupies center, entire silhouette and tires contained in the frame with generous margin. Clean thick rough black comic outlines, chunky toy shapes, punchy hues, local halftone and distressed texture. True transparent alpha, no scenery, no terrain or shadow outside silhouette, no people, no text or UI. Portrait 9:16 canvas, truck wide silhouette centered in middle third of vertical canvas. Production game art only.",
+      "road": "Use local reference strictly for comic art style. Generate a new portrait aspect 9:16 game background texture for seamless VERTICAL looping in a Tokyo post-apocalypse arcade game. This is an ORTHOGRAPHIC overhead near straight-down view, flat constant width road running vertically and centered the whole image, parallel curbs, no vanishing point or horizon, no sky. Cracked mauve-gray asphalt, a pair of uninterrupted thin yellow road lines along center, curb and sidewalk with decayed Tokyo details at sides only, blue steel railing, sparse neon accents and patches of grass, weathered high contrast bold black comic outlines and halftone accents. The center three quarters is quiet road for gameplay. Top and bottom 12% are identical positions, colors and textures of asphalt, parallel road paint and curbs, with no distinctive debris, curb segmentation or irregular elements within these two seam bands. Side decoration only within middle 76%. Opposite edges at y=0 and y=end should join seamlessly. No words or letters, no people, no vehicles, no animals, no UI. Fill entire 9:16 canvas. An environment tile, no poster."
+    }
+  },
+  "vehicle": {
+    "image": "orange-slot-truck.png",
+    "size_px": [
+      720,
+      1280
+    ],
+    "facing": "left",
+    "alpha": "straight",
+    "solid_bounds_px": [
+      49,
+      320,
+      645,
+      599
+    ],
+    "pivot_px": [
+      360,
+      919
+    ],
+    "recommended_display": {
+      "visible_width_px": 470,
+      "scale": 0.728682
+    }
+  },
+  "background": {
+    "image": "tokyo-highway-loop.png",
+    "size_px": [
+      720,
+      1280
+    ],
+    "repeat": "y",
+    "repeat_step_px": 1280,
+    "recommended_display_px": [
+      720,
+      1280
+    ],
+    "edge_overlap_processed_px": 72
+  },
+  "previews": {
+    "characters": "preview-characters.gif",
+    "road_and_truck": "preview-road-and-truck.png"
+  }
+}

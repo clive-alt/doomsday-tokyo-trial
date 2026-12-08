@@ -1,0 +1,678 @@
+{
+  "version": 1,
+  "canvasPx": [
+    720,
+    1280
+  ],
+  "coordinates": {
+    "origin": "top-left",
+    "axes": "x right, y down",
+    "rect": "x,y,width,height",
+    "pivot": "relative to PNG top-left"
+  },
+  "ui": {
+    "headerRectPx": [
+      24,
+      34,
+      672,
+      118
+    ],
+    "navRectPx": [
+      24,
+      1124,
+      672,
+      124
+    ],
+    "depth": 2000
+  },
+  "walkablePolygonPx": [
+    [
+      31,
+      750
+    ],
+    [
+      226,
+      750
+    ],
+    [
+      258,
+      775
+    ],
+    [
+      457,
+      775
+    ],
+    [
+      488,
+      750
+    ],
+    [
+      689,
+      750
+    ],
+    [
+      689,
+      879
+    ],
+    [
+      631,
+      938
+    ],
+    [
+      626,
+      1034
+    ],
+    [
+      94,
+      1034
+    ],
+    [
+      89,
+      938
+    ],
+    [
+      31,
+      879
+    ]
+  ],
+  "spawnPx": [
+    360,
+    1015
+  ],
+  "navigationHubPx": [
+    360,
+    939
+  ],
+  "layers": {
+    "skyline": {
+      "png": "parts/skyline.png",
+      "sizePx": [
+        720,
+        589
+      ],
+      "positionPx": [
+        0,
+        0
+      ],
+      "pivotPx": [
+        0,
+        0
+      ],
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "depth": 0
+    },
+    "floor": {
+      "png": "parts/floor.png",
+      "sizePx": [
+        720,
+        691
+      ],
+      "positionPx": [
+        0,
+        589
+      ],
+      "pivotPx": [
+        0,
+        0
+      ],
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "depth": 1
+    },
+    "gate": {
+      "png": "parts/gate.png",
+      "sizePx": [
+        221,
+        217
+      ],
+      "positionPx": [
+        119,
+        666
+      ],
+      "pivotPx": [
+        110,
+        207
+      ],
+      "origin": [
+        0.4977376,
+        0.9539171
+      ],
+      "depth": 666
+    },
+    "gate-selected": {
+      "png": "parts/gate-selected.png",
+      "sizePx": [
+        221,
+        217
+      ],
+      "positionPx": [
+        119,
+        666
+      ],
+      "pivotPx": [
+        110,
+        207
+      ],
+      "origin": [
+        0.4977376,
+        0.9539171
+      ],
+      "depth": 666
+    },
+    "gate-dock": {
+      "png": "parts/gate-dock.png",
+      "sizePx": [
+        114,
+        48
+      ],
+      "positionPx": [
+        119,
+        789
+      ],
+      "pivotPx": [
+        57,
+        24
+      ],
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "depth": 20
+    },
+    "gate-dock-selected": {
+      "png": "parts/gate-dock-selected.png",
+      "sizePx": [
+        114,
+        48
+      ],
+      "positionPx": [
+        119,
+        789
+      ],
+      "pivotPx": [
+        57,
+        24
+      ],
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "depth": 20
+    },
+    "garage": {
+      "png": "parts/garage.png",
+      "sizePx": [
+        290,
+        192
+      ],
+      "positionPx": [
+        359,
+        705
+      ],
+      "pivotPx": [
+        145,
+        182
+      ],
+      "origin": [
+        0.5,
+        0.9479167
+      ],
+      "depth": 705
+    },
+    "garage-selected": {
+      "png": "parts/garage-selected.png",
+      "sizePx": [
+        290,
+        192
+      ],
+      "positionPx": [
+        359,
+        705
+      ],
+      "pivotPx": [
+        145,
+        182
+      ],
+      "origin": [
+        0.5,
+        0.9479167
+      ],
+      "depth": 705
+    },
+    "garage-dock": {
+      "png": "parts/garage-dock.png",
+      "sizePx": [
+        114,
+        48
+      ],
+      "positionPx": [
+        359,
+        816
+      ],
+      "pivotPx": [
+        57,
+        24
+      ],
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "depth": 20
+    },
+    "garage-dock-selected": {
+      "png": "parts/garage-dock-selected.png",
+      "sizePx": [
+        114,
+        48
+      ],
+      "positionPx": [
+        359,
+        816
+      ],
+      "pivotPx": [
+        57,
+        24
+      ],
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "depth": 20
+    },
+    "radio": {
+      "png": "parts/radio.png",
+      "sizePx": [
+        197,
+        246
+      ],
+      "positionPx": [
+        601,
+        667
+      ],
+      "pivotPx": [
+        98,
+        236
+      ],
+      "origin": [
+        0.4974619,
+        0.9593496
+      ],
+      "depth": 667
+    },
+    "radio-selected": {
+      "png": "parts/radio-selected.png",
+      "sizePx": [
+        197,
+        246
+      ],
+      "positionPx": [
+        601,
+        667
+      ],
+      "pivotPx": [
+        98,
+        236
+      ],
+      "origin": [
+        0.4974619,
+        0.9593496
+      ],
+      "depth": 667
+    },
+    "radio-dock": {
+      "png": "parts/radio-dock.png",
+      "sizePx": [
+        114,
+        48
+      ],
+      "positionPx": [
+        601,
+        790
+      ],
+      "pivotPx": [
+        57,
+        24
+      ],
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "depth": 20
+    },
+    "radio-dock-selected": {
+      "png": "parts/radio-dock-selected.png",
+      "sizePx": [
+        114,
+        48
+      ],
+      "positionPx": [
+        601,
+        790
+      ],
+      "pivotPx": [
+        57,
+        24
+      ],
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "depth": 20
+    },
+    "ground-marks": {
+      "png": "parts/ground-marks.png",
+      "sizePx": [
+        720,
+        1280
+      ],
+      "positionPx": [
+        0,
+        0
+      ],
+      "pivotPx": [
+        0,
+        0
+      ],
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "depth": 10
+    },
+    "foreground-left": {
+      "png": "parts/foreground-left.png",
+      "sizePx": [
+        219,
+        94
+      ],
+      "positionPx": [
+        67,
+        1076
+      ],
+      "pivotPx": [
+        109,
+        90
+      ],
+      "origin": [
+        0.4977169,
+        0.9574468
+      ],
+      "depth": 1076
+    },
+    "foreground-right": {
+      "png": "parts/foreground-right.png",
+      "sizePx": [
+        173,
+        74
+      ],
+      "positionPx": [
+        678,
+        1103
+      ],
+      "pivotPx": [
+        86,
+        71
+      ],
+      "origin": [
+        0.4971098,
+        0.9594595
+      ],
+      "depth": 1103
+    },
+    "crate-left": {
+      "png": "parts/crate-left.png",
+      "sizePx": [
+        78,
+        68
+      ],
+      "positionPx": [
+        35,
+        946
+      ],
+      "pivotPx": [
+        39,
+        64
+      ],
+      "origin": [
+        0.5,
+        0.9411765
+      ],
+      "depth": 946
+    },
+    "crate-right": {
+      "png": "parts/crate-right.png",
+      "sizePx": [
+        78,
+        68
+      ],
+      "positionPx": [
+        690,
+        962
+      ],
+      "pivotPx": [
+        39,
+        64
+      ],
+      "origin": [
+        0.5,
+        0.9411765
+      ],
+      "depth": 962
+    }
+  },
+  "facilities": {
+    "gate": {
+      "label": "東京出征",
+      "navLabel": "關卡",
+      "labelPositionPx": [
+        119,
+        417
+      ],
+      "normalLayer": "gate",
+      "selectedLayer": "gate-selected",
+      "dockNormalLayer": "gate-dock",
+      "dockSelectedLayer": "gate-dock-selected",
+      "hitRectPx": [
+        17,
+        467,
+        205,
+        201
+      ],
+      "navHitRectPx": [
+        24,
+        1133,
+        216,
+        104
+      ],
+      "footprintRectPx": [
+        20,
+        611,
+        199,
+        55
+      ],
+      "approachPathPx": [
+        [
+          360,
+          939
+        ],
+        [
+          119,
+          939
+        ],
+        [
+          119,
+          814
+        ]
+      ],
+      "partyFeetPx": {
+        "chef": [
+          65,
+          822
+        ],
+        "baseball-student": [
+          118,
+          856
+        ],
+        "arcade-geek": [
+          172,
+          828
+        ]
+      }
+    },
+    "garage": {
+      "label": "隊伍整備",
+      "navLabel": "隊伍",
+      "labelPositionPx": [
+        359,
+        484
+      ],
+      "normalLayer": "garage",
+      "selectedLayer": "garage-selected",
+      "dockNormalLayer": "garage-dock",
+      "dockSelectedLayer": "garage-dock-selected",
+      "hitRectPx": [
+        222,
+        531,
+        274,
+        176
+      ],
+      "navHitRectPx": [
+        252,
+        1133,
+        216,
+        104
+      ],
+      "footprintRectPx": [
+        231,
+        633,
+        257,
+        72
+      ],
+      "approachPathPx": [
+        [
+          360,
+          939
+        ],
+        [
+          359,
+          844
+        ]
+      ],
+      "partyFeetPx": {
+        "chef": [
+          305,
+          843
+        ],
+        "baseball-student": [
+          360,
+          877
+        ],
+        "arcade-geek": [
+          414,
+          849
+        ]
+      }
+    },
+    "radio": {
+      "label": "無線電招募",
+      "navLabel": "抽卡",
+      "labelPositionPx": [
+        601,
+        395
+      ],
+      "normalLayer": "radio",
+      "selectedLayer": "radio-selected",
+      "dockNormalLayer": "radio-dock",
+      "dockSelectedLayer": "radio-dock-selected",
+      "hitRectPx": [
+        511,
+        439,
+        181,
+        230
+      ],
+      "navHitRectPx": [
+        480,
+        1133,
+        216,
+        104
+      ],
+      "footprintRectPx": [
+        519,
+        603,
+        164,
+        64
+      ],
+      "approachPathPx": [
+        [
+          360,
+          939
+        ],
+        [
+          601,
+          939
+        ],
+        [
+          601,
+          816
+        ]
+      ],
+      "partyFeetPx": {
+        "chef": [
+          548,
+          824
+        ],
+        "baseball-student": [
+          603,
+          858
+        ],
+        "arcade-geek": [
+          656,
+          830
+        ]
+      }
+    }
+  },
+  "characters": {
+    "chef": {
+      "previewAntPath": "assets/candidates/a-1206-r4-art/attack/chef/frames/chef_attack_00.png",
+      "r4SourceAnchorPx": [
+        83,
+        163
+      ],
+      "staticPortraitAntPath": "assets/candidates/a-1206-r3/roles/starter/chef-pose-a.png",
+      "approvedCampWalkAntPath": null,
+      "referenceVisibleHeightPx": 102,
+      "previewScale": 0.6580645,
+      "sourceFacing": "right"
+    },
+    "baseball-student": {
+      "previewAntPath": "assets/candidates/a-1206-r4-art/attack/baseball-student/frames/baseball_attack_00.png",
+      "r4SourceAnchorPx": [
+        92,
+        163
+      ],
+      "staticPortraitAntPath": "assets/candidates/a-1206-r3/roles/starter/baseball-student-pose-a.png",
+      "approvedCampWalkAntPath": null,
+      "referenceVisibleHeightPx": 99,
+      "previewScale": 0.6387097,
+      "sourceFacing": "right"
+    },
+    "arcade-geek": {
+      "previewAntPath": "assets/candidates/a-1206-r4-art/attack/arcade-geek/frames/student_attack_00.png",
+      "r4SourceAnchorPx": [
+        92,
+        163
+      ],
+      "staticPortraitAntPath": "assets/candidates/a-1206-r3/roles/starter/arcade-geek-pose-a.png",
+      "approvedCampWalkAntPath": null,
+      "referenceVisibleHeightPx": 95,
+      "previewScale": 0.6129032,
+      "sourceFacing": "right"
+    }
+  }
+}

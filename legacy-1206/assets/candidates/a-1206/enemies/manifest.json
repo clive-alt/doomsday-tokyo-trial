@@ -1,0 +1,109 @@
+{
+  "project": "末日轉輪",
+  "art_direction": "A｜潮玩漫畫",
+  "locale_context": "Tokyo",
+  "sheet_file": "末日轉輪_A_東京敵人小Boss.png",
+  "sheet_canvas_px": [
+    1536,
+    1024
+  ],
+  "anchor_note": "Estimated from opaque pixels around shoe soles; re-evaluate on engine integration.",
+  "assets": [
+    {
+      "id": "salaryman",
+      "name_zh_TW": "打瞌睡上班族",
+      "file": "assets/salaryman.png",
+      "category": "enemy",
+      "faces": "left",
+      "canvas_px": [
+        474,
+        473
+      ],
+      "source_crop_xywh": [
+        140,
+        10,
+        474,
+        473
+      ],
+      "static_ground_anchor_xy_px": [
+        239,
+        464
+      ],
+      "status": "whole_silhouette_static_only",
+      "bones": null,
+      "animation": null
+    },
+    {
+      "id": "commuter",
+      "name_zh_TW": "飛奔通勤客",
+      "file": "assets/commuter.png",
+      "category": "enemy",
+      "faces": "left",
+      "canvas_px": [
+        433,
+        481
+      ],
+      "source_crop_xywh": [
+        907,
+        0,
+        433,
+        481
+      ],
+      "static_ground_anchor_xy_px": [
+        215,
+        472
+      ],
+      "status": "whole_silhouette_static_only",
+      "bones": null,
+      "animation": null
+    },
+    {
+      "id": "roadworker",
+      "name_zh_TW": "三角錐工人",
+      "file": "assets/roadworker.png",
+      "category": "enemy",
+      "faces": "left",
+      "canvas_px": [
+        493,
+        524
+      ],
+      "source_crop_xywh": [
+        108,
+        498,
+        493,
+        524
+      ],
+      "static_ground_anchor_xy_px": [
+        275,
+        515
+      ],
+      "status": "whole_silhouette_static_only",
+      "bones": null,
+      "animation": null
+    },
+    {
+      "id": "ticket_gate",
+      "name_zh_TW": "驗票閘王",
+      "file": "assets/ticket_gate.png",
+      "category": "miniboss",
+      "faces": "left",
+      "canvas_px": [
+        635,
+        509
+      ],
+      "source_crop_xywh": [
+        799,
+        513,
+        635,
+        509
+      ],
+      "static_ground_anchor_xy_px": [
+        326,
+        500
+      ],
+      "status": "whole_silhouette_static_only",
+      "bones": null,
+      "animation": null
+    }
+  ]
+}

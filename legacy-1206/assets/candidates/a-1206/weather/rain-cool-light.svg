@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 384" width="768" height="384">
+<title>Rain blue violet light, transparent background-only weather overlay</title>
+<defs><linearGradient id="cool" x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0" stop-color="#375fb5" stop-opacity=".26"/>
+ <stop offset=".65" stop-color="#5d51bc" stop-opacity=".12"/>
+ <stop offset="1" stop-color="#2b426b" stop-opacity="0"/>
+</linearGradient></defs>
+<rect width="768" height="384" fill="url(#cool)"/>
+</svg>

@@ -1,0 +1,302 @@
+{
+  "frames": {
+    "chef_attack_00": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "anchor": {
+        "x": 0.4322916666666667,
+        "y": 0.9261363636363636
+      }
+    },
+    "chef_attack_01": {
+      "frame": {
+        "x": 192,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "anchor": {
+        "x": 0.4322916666666667,
+        "y": 0.9261363636363636
+      }
+    },
+    "chef_attack_02": {
+      "frame": {
+        "x": 384,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "anchor": {
+        "x": 0.4322916666666667,
+        "y": 0.9261363636363636
+      }
+    },
+    "chef_attack_03": {
+      "frame": {
+        "x": 576,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "anchor": {
+        "x": 0.4322916666666667,
+        "y": 0.9261363636363636
+      }
+    },
+    "chef_attack_04": {
+      "frame": {
+        "x": 0,
+        "y": 176,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "anchor": {
+        "x": 0.4322916666666667,
+        "y": 0.9261363636363636
+      }
+    },
+    "chef_attack_05": {
+      "frame": {
+        "x": 192,
+        "y": 176,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "anchor": {
+        "x": 0.4322916666666667,
+        "y": 0.9261363636363636
+      }
+    },
+    "chef_attack_06": {
+      "frame": {
+        "x": 384,
+        "y": 176,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "anchor": {
+        "x": 0.4322916666666667,
+        "y": 0.9261363636363636
+      }
+    },
+    "chef_attack_07": {
+      "frame": {
+        "x": 576,
+        "y": 176,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "anchor": {
+        "x": 0.4322916666666667,
+        "y": 0.9261363636363636
+      }
+    },
+    "chef_attack_08": {
+      "frame": {
+        "x": 0,
+        "y": 352,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "anchor": {
+        "x": 0.4322916666666667,
+        "y": 0.9261363636363636
+      }
+    },
+    "chef_attack_09": {
+      "frame": {
+        "x": 192,
+        "y": 352,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "anchor": {
+        "x": 0.4322916666666667,
+        "y": 0.9261363636363636
+      }
+    },
+    "chef_attack_10": {
+      "frame": {
+        "x": 384,
+        "y": 352,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "anchor": {
+        "x": 0.4322916666666667,
+        "y": 0.9261363636363636
+      }
+    },
+    "chef_attack_11": {
+      "frame": {
+        "x": 576,
+        "y": 352,
+        "w": 192,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 176
+      },
+      "anchor": {
+        "x": 0.4322916666666667,
+        "y": 0.9261363636363636
+      }
+    }
+  },
+  "meta": {
+    "app": "manual layer assembly",
+    "image": "chef_attack_atlas.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 768,
+      "h": 528
+    },
+    "scale": "1"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "characterId": "baseball-student",
+  "clip": "attack",
+  "weapon": "baseball-bat",
+  "direction": "right",
+  "scaleOriginal": 1,
+  "contactFrame": "baseball_attack_05",
+  "damagePolicy": "gameplay owns damage, no duplicate callback if still active",
+  "loop": false,
+  "anchorPx": [
+    92.0,
+    163.0
+  ],
+  "defaultSuggestedDisplay": {
+    "scale": 0.64
+  },
+  "frames": {
+    "baseball_attack_00": {
+      "frameIndex": 0,
+      "phase": "ready",
+      "durationMs": 42,
+      "gripPx": [
+        102.319,
+        95.884
+      ],
+      "bbox": [
+        17,
+        8,
+        152,
+        164
+      ]
+    },
+    "baseball_attack_01": {
+      "frameIndex": 1,
+      "phase": "hip-turn",
+      "durationMs": 58,
+      "gripPx": [
+        102.001,
+        88.432
+      ],
+      "bbox": [
+        14,
+        9,
+        152,
+        164
+      ]
+    },
+    "baseball_attack_02": {
+      "frameIndex": 2,
+      "phase": "coil-side",
+      "durationMs": 61,
+      "gripPx": [
+        98.976,
+        79.783
+      ],
+      "bbox": [
+        10,
+        11,
+        145,
+        164
+      ]
+    },
+    "baseball_attack_03": {
+      "frameIndex": 3,
+      "phase": "coil-hold",
+      "durationMs": 48,
+      "gripPx": [
+        97.536,
+        77.015
+      ],
+      "bbox": [
+        9,
+        12,
+        143,
+        164
+      ]
+    },
+    "baseball_attack_04": {
+      "frameIndex": 4,
+      "phase": "throw-hip",
+      "durationMs": 31,
+      "gripPx": [
+        108.623,
+        81.295
+      ],
+      "bbox": [
+        20,
+        9,
+        148,
+        164
+      ]
+    },
+    "baseball_attack_05": {
+      "frameIndex": 5,
+      "phase": "side-sweep-contact",
+      "durationMs": 43,
+      "gripPx": [
+        114.192,
+        92.431
+      ],
+      "bbox": [
+        24,
+        12,
+        165,
+        164
+      ]
+    },
+    "baseball_attack_06": {
+      "frameIndex": 6,
+      "phase": "across-follow",
+      "durationMs": 55,
+      "gripPx": [
+        108.468,
+        105.218
+      ],
+      "bbox": [
+        25,
+        12,
+        155,
+        164
+      ]
+    },
+    "baseball_attack_07": {
+      "frameIndex": 7,
+      "phase": "settle",
+      "durationMs": 55,
+      "gripPx": [
+        103.176,
+        104.66
+      ],
+      "bbox": [
+        22,
+        10,
+        151,
+        164
+      ]
+    },
+    "baseball_attack_08": {
+      "frameIndex": 8,
+      "phase": "return-guard",
+      "durationMs": 70,
+      "gripPx": [
+        102.609,
+        97.962
+      ],
+      "bbox": [
+        18,
+        9,
+        153,
+        164
+      ]
+    },
+    "baseball_attack_09": {
+      "frameIndex": 9,
+      "phase": "ready-end",
+      "durationMs": 53,
+      "gripPx": [
+        102.319,
+        95.884
+      ],
+      "bbox": [
+        17,
+        8,
+        152,
+        164
+      ]
+    }
+  },
+  "totalDurationMs": 516
+}

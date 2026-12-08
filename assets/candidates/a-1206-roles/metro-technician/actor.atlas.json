@@ -1,0 +1,1072 @@
+{
+  "frames": {
+    "metro-technician-idle-00": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-idle-01": {
+      "frame": {
+        "x": 480,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-idle-02": {
+      "frame": {
+        "x": 960,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-idle-03": {
+      "frame": {
+        "x": 1440,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-camp-00": {
+      "frame": {
+        "x": 1920,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-camp-01": {
+      "frame": {
+        "x": 2400,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-camp-02": {
+      "frame": {
+        "x": 0,
+        "y": 368,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-camp-03": {
+      "frame": {
+        "x": 480,
+        "y": 368,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-camp-04": {
+      "frame": {
+        "x": 960,
+        "y": 368,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-camp-05": {
+      "frame": {
+        "x": 1440,
+        "y": 368,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-camp-06": {
+      "frame": {
+        "x": 1920,
+        "y": 368,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-camp-07": {
+      "frame": {
+        "x": 2400,
+        "y": 368,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-walk-00": {
+      "frame": {
+        "x": 0,
+        "y": 736,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-walk-01": {
+      "frame": {
+        "x": 480,
+        "y": 736,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-walk-02": {
+      "frame": {
+        "x": 960,
+        "y": 736,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-walk-03": {
+      "frame": {
+        "x": 1440,
+        "y": 736,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-walk-04": {
+      "frame": {
+        "x": 1920,
+        "y": 736,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-walk-05": {
+      "frame": {
+        "x": 2400,
+        "y": 736,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-walk-06": {
+      "frame": {
+        "x": 0,
+        "y": 1104,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-walk-07": {
+      "frame": {
+        "x": 480,
+        "y": 1104,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-attack-00": {
+      "frame": {
+        "x": 960,
+        "y": 1104,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-attack-01": {
+      "frame": {
+        "x": 1440,
+        "y": 1104,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-attack-02": {
+      "frame": {
+        "x": 1920,
+        "y": 1104,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-attack-03": {
+      "frame": {
+        "x": 2400,
+        "y": 1104,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-attack-04": {
+      "frame": {
+        "x": 0,
+        "y": 1472,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-attack-05": {
+      "frame": {
+        "x": 480,
+        "y": 1472,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-attack-06": {
+      "frame": {
+        "x": 960,
+        "y": 1472,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-attack-07": {
+      "frame": {
+        "x": 1440,
+        "y": 1472,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-attack-08": {
+      "frame": {
+        "x": 1920,
+        "y": 1472,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-attack-09": {
+      "frame": {
+        "x": 2400,
+        "y": 1472,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-hit-00": {
+      "frame": {
+        "x": 0,
+        "y": 1840,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-hit-01": {
+      "frame": {
+        "x": 480,
+        "y": 1840,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-hit-02": {
+      "frame": {
+        "x": 960,
+        "y": 1840,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-hit-03": {
+      "frame": {
+        "x": 1440,
+        "y": 1840,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-down-00": {
+      "frame": {
+        "x": 1920,
+        "y": 1840,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-down-01": {
+      "frame": {
+        "x": 2400,
+        "y": 1840,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-down-02": {
+      "frame": {
+        "x": 0,
+        "y": 2208,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-down-03": {
+      "frame": {
+        "x": 480,
+        "y": 2208,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-down-04": {
+      "frame": {
+        "x": 960,
+        "y": 2208,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-down-05": {
+      "frame": {
+        "x": 1440,
+        "y": 2208,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-down-06": {
+      "frame": {
+        "x": 1920,
+        "y": 2208,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-skill-00": {
+      "frame": {
+        "x": 2400,
+        "y": 2208,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-skill-01": {
+      "frame": {
+        "x": 0,
+        "y": 2576,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-skill-02": {
+      "frame": {
+        "x": 480,
+        "y": 2576,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-skill-03": {
+      "frame": {
+        "x": 960,
+        "y": 2576,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-skill-04": {
+      "frame": {
+        "x": 1440,
+        "y": 2576,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-skill-05": {
+      "frame": {
+        "x": 1920,
+        "y": 2576,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-skill-06": {
+      "frame": {
+        "x": 2400,
+        "y": 2576,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-skill-07": {
+      "frame": {
+        "x": 0,
+        "y": 2944,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-skill-08": {
+      "frame": {
+        "x": 480,
+        "y": 2944,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-skill-09": {
+      "frame": {
+        "x": 960,
+        "y": 2944,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-skill-10": {
+      "frame": {
+        "x": 1440,
+        "y": 2944,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "metro-technician-skill-11": {
+      "frame": {
+        "x": 1920,
+        "y": 2944,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    }
+  },
+  "meta": {
+    "image": "character.atlas.png",
+    "size": {
+      "w": 2880,
+      "h": 3312
+    },
+    "scale": "1"
+  }
+}

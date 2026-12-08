@@ -1,0 +1,312 @@
+{
+  "id": "chef",
+  "facing": "right",
+  "cellSizePx": [
+    224,
+    192
+  ],
+  "anchorPx": [
+    112,
+    173
+  ],
+  "phaserOrigin": [
+    0.5,
+    0.9010416666666666
+  ],
+  "campDisplayScale": 0.6755,
+  "soleLineY": 172,
+  "flipXForLeft": true,
+  "clips": {
+    "walk": {
+      "loop": true,
+      "repeat": -1,
+      "durationMs": 880,
+      "frameDurationMs": [
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110
+      ],
+      "frames": [
+        {
+          "name": "walk_01",
+          "durationMs": 110,
+          "feet": {
+            "far": {
+              "solePx": [
+                107,
+                172
+              ],
+              "planted": true
+            },
+            "near": {
+              "solePx": [
+                117,
+                172
+              ],
+              "planted": true
+            }
+          },
+          "phase": "near-contact"
+        },
+        {
+          "name": "walk_02",
+          "durationMs": 110,
+          "feet": {
+            "far": {
+              "solePx": [
+                112,
+                167
+              ],
+              "planted": false
+            },
+            "near": {
+              "solePx": [
+                111,
+                172
+              ],
+              "planted": true
+            }
+          },
+          "phase": "near-down"
+        },
+        {
+          "name": "walk_03",
+          "durationMs": 110,
+          "feet": {
+            "far": {
+              "solePx": [
+                119,
+                163
+              ],
+              "planted": false
+            },
+            "near": {
+              "solePx": [
+                105,
+                172
+              ],
+              "planted": true
+            }
+          },
+          "phase": "near-passing"
+        },
+        {
+          "name": "walk_04",
+          "durationMs": 110,
+          "feet": {
+            "far": {
+              "solePx": [
+                126,
+                167
+              ],
+              "planted": false
+            },
+            "near": {
+              "solePx": [
+                99,
+                172
+              ],
+              "planted": true
+            }
+          },
+          "phase": "near-up"
+        },
+        {
+          "name": "walk_05",
+          "durationMs": 110,
+          "feet": {
+            "far": {
+              "solePx": [
+                131,
+                172
+              ],
+              "planted": true
+            },
+            "near": {
+              "solePx": [
+                93,
+                172
+              ],
+              "planted": true
+            }
+          },
+          "phase": "far-contact"
+        },
+        {
+          "name": "walk_06",
+          "durationMs": 110,
+          "feet": {
+            "far": {
+              "solePx": [
+                125,
+                172
+              ],
+              "planted": true
+            },
+            "near": {
+              "solePx": [
+                98,
+                167
+              ],
+              "planted": false
+            }
+          },
+          "phase": "far-down"
+        },
+        {
+          "name": "walk_07",
+          "durationMs": 110,
+          "feet": {
+            "far": {
+              "solePx": [
+                119,
+                172
+              ],
+              "planted": true
+            },
+            "near": {
+              "solePx": [
+                105,
+                163
+              ],
+              "planted": false
+            }
+          },
+          "phase": "far-passing"
+        },
+        {
+          "name": "walk_08",
+          "durationMs": 110,
+          "feet": {
+            "far": {
+              "solePx": [
+                113,
+                172
+              ],
+              "planted": true
+            },
+            "near": {
+              "solePx": [
+                112,
+                167
+              ],
+              "planted": false
+            }
+          },
+          "phase": "far-up"
+        }
+      ],
+      "rootDxPx": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "recommendedTravelSpeedPxPerSec": 54.5455,
+      "rootMotionMode": "advance per frame, scale by sprite uniform scale"
+    },
+    "idle": {
+      "loop": true,
+      "repeat": -1,
+      "durationMs": 970,
+      "frameDurationMs": [
+        250,
+        190,
+        240,
+        290
+      ],
+      "frames": [
+        {
+          "name": "idle_01",
+          "durationMs": 250,
+          "feet": {
+            "far": {
+              "solePx": [
+                127,
+                172
+              ],
+              "planted": true
+            },
+            "near": {
+              "solePx": [
+                97,
+                172
+              ],
+              "planted": true
+            }
+          }
+        },
+        {
+          "name": "idle_02",
+          "durationMs": 190,
+          "feet": {
+            "far": {
+              "solePx": [
+                127,
+                172
+              ],
+              "planted": true
+            },
+            "near": {
+              "solePx": [
+                97,
+                172
+              ],
+              "planted": true
+            }
+          }
+        },
+        {
+          "name": "idle_03",
+          "durationMs": 240,
+          "feet": {
+            "far": {
+              "solePx": [
+                127,
+                172
+              ],
+              "planted": true
+            },
+            "near": {
+              "solePx": [
+                97,
+                172
+              ],
+              "planted": true
+            }
+          }
+        },
+        {
+          "name": "idle_04",
+          "durationMs": 290,
+          "feet": {
+            "far": {
+              "solePx": [
+                127,
+                172
+              ],
+              "planted": true
+            },
+            "near": {
+              "solePx": [
+                97,
+                172
+              ],
+              "planted": true
+            }
+          }
+        }
+      ]
+    }
+  },
+  "sourcePartsAntPath": "assets/candidates/a-1206-r4-art/attack/chef/actor-layers/"
+}

@@ -1,0 +1,1072 @@
+{
+  "frames": {
+    "sanitation-idle-00": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-idle-01": {
+      "frame": {
+        "x": 480,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-idle-02": {
+      "frame": {
+        "x": 960,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-idle-03": {
+      "frame": {
+        "x": 1440,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-camp-00": {
+      "frame": {
+        "x": 1920,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-camp-01": {
+      "frame": {
+        "x": 2400,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-camp-02": {
+      "frame": {
+        "x": 0,
+        "y": 368,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-camp-03": {
+      "frame": {
+        "x": 480,
+        "y": 368,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-camp-04": {
+      "frame": {
+        "x": 960,
+        "y": 368,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-camp-05": {
+      "frame": {
+        "x": 1440,
+        "y": 368,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-camp-06": {
+      "frame": {
+        "x": 1920,
+        "y": 368,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-camp-07": {
+      "frame": {
+        "x": 2400,
+        "y": 368,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-walk-00": {
+      "frame": {
+        "x": 0,
+        "y": 736,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-walk-01": {
+      "frame": {
+        "x": 480,
+        "y": 736,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-walk-02": {
+      "frame": {
+        "x": 960,
+        "y": 736,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-walk-03": {
+      "frame": {
+        "x": 1440,
+        "y": 736,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-walk-04": {
+      "frame": {
+        "x": 1920,
+        "y": 736,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-walk-05": {
+      "frame": {
+        "x": 2400,
+        "y": 736,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-walk-06": {
+      "frame": {
+        "x": 0,
+        "y": 1104,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-walk-07": {
+      "frame": {
+        "x": 480,
+        "y": 1104,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-attack-00": {
+      "frame": {
+        "x": 960,
+        "y": 1104,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-attack-01": {
+      "frame": {
+        "x": 1440,
+        "y": 1104,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-attack-02": {
+      "frame": {
+        "x": 1920,
+        "y": 1104,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-attack-03": {
+      "frame": {
+        "x": 2400,
+        "y": 1104,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-attack-04": {
+      "frame": {
+        "x": 0,
+        "y": 1472,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-attack-05": {
+      "frame": {
+        "x": 480,
+        "y": 1472,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-attack-06": {
+      "frame": {
+        "x": 960,
+        "y": 1472,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-attack-07": {
+      "frame": {
+        "x": 1440,
+        "y": 1472,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-attack-08": {
+      "frame": {
+        "x": 1920,
+        "y": 1472,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-attack-09": {
+      "frame": {
+        "x": 2400,
+        "y": 1472,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-hit-00": {
+      "frame": {
+        "x": 0,
+        "y": 1840,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-hit-01": {
+      "frame": {
+        "x": 480,
+        "y": 1840,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-hit-02": {
+      "frame": {
+        "x": 960,
+        "y": 1840,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-hit-03": {
+      "frame": {
+        "x": 1440,
+        "y": 1840,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-down-00": {
+      "frame": {
+        "x": 1920,
+        "y": 1840,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-down-01": {
+      "frame": {
+        "x": 2400,
+        "y": 1840,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-down-02": {
+      "frame": {
+        "x": 0,
+        "y": 2208,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-down-03": {
+      "frame": {
+        "x": 480,
+        "y": 2208,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-down-04": {
+      "frame": {
+        "x": 960,
+        "y": 2208,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-down-05": {
+      "frame": {
+        "x": 1440,
+        "y": 2208,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-down-06": {
+      "frame": {
+        "x": 1920,
+        "y": 2208,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-skill-00": {
+      "frame": {
+        "x": 2400,
+        "y": 2208,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-skill-01": {
+      "frame": {
+        "x": 0,
+        "y": 2576,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-skill-02": {
+      "frame": {
+        "x": 480,
+        "y": 2576,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-skill-03": {
+      "frame": {
+        "x": 960,
+        "y": 2576,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-skill-04": {
+      "frame": {
+        "x": 1440,
+        "y": 2576,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-skill-05": {
+      "frame": {
+        "x": 1920,
+        "y": 2576,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-skill-06": {
+      "frame": {
+        "x": 2400,
+        "y": 2576,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-skill-07": {
+      "frame": {
+        "x": 0,
+        "y": 2944,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-skill-08": {
+      "frame": {
+        "x": 480,
+        "y": 2944,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-skill-09": {
+      "frame": {
+        "x": 960,
+        "y": 2944,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-skill-10": {
+      "frame": {
+        "x": 1440,
+        "y": 2944,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    },
+    "sanitation-skill-11": {
+      "frame": {
+        "x": 1920,
+        "y": 2944,
+        "w": 480,
+        "h": 368
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 368
+      }
+    }
+  },
+  "meta": {
+    "image": "character.atlas.png",
+    "size": {
+      "w": 2880,
+      "h": 3312
+    },
+    "scale": "1"
+  }
+}

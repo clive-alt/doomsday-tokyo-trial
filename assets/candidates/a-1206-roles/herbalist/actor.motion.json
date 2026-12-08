@@ -1,0 +1,266 @@
+{
+  "id": "herbalist",
+  "footAnchorPx": [
+    133,
+    306
+  ],
+  "phaserOrigin": [
+    0.27708333,
+    0.83152174
+  ],
+  "clips": {
+    "idle": {
+      "frames": [
+        {
+          "name": "herbalist-idle-00",
+          "durationMs": 165
+        },
+        {
+          "name": "herbalist-idle-01",
+          "durationMs": 150
+        },
+        {
+          "name": "herbalist-idle-02",
+          "durationMs": 155
+        },
+        {
+          "name": "herbalist-idle-03",
+          "durationMs": 170
+        }
+      ],
+      "durationMs": 640,
+      "loop": true
+    },
+    "camp": {
+      "frames": [
+        {
+          "name": "herbalist-camp-00",
+          "durationMs": 106
+        },
+        {
+          "name": "herbalist-camp-01",
+          "durationMs": 112
+        },
+        {
+          "name": "herbalist-camp-02",
+          "durationMs": 112
+        },
+        {
+          "name": "herbalist-camp-03",
+          "durationMs": 107
+        },
+        {
+          "name": "herbalist-camp-04",
+          "durationMs": 103
+        },
+        {
+          "name": "herbalist-camp-05",
+          "durationMs": 105
+        },
+        {
+          "name": "herbalist-camp-06",
+          "durationMs": 112
+        },
+        {
+          "name": "herbalist-camp-07",
+          "durationMs": 107
+        }
+      ],
+      "durationMs": 864,
+      "loop": true
+    },
+    "walk": {
+      "frames": [
+        {
+          "name": "herbalist-walk-00",
+          "durationMs": 82
+        },
+        {
+          "name": "herbalist-walk-01",
+          "durationMs": 85
+        },
+        {
+          "name": "herbalist-walk-02",
+          "durationMs": 84
+        },
+        {
+          "name": "herbalist-walk-03",
+          "durationMs": 87
+        },
+        {
+          "name": "herbalist-walk-04",
+          "durationMs": 80
+        },
+        {
+          "name": "herbalist-walk-05",
+          "durationMs": 82
+        },
+        {
+          "name": "herbalist-walk-06",
+          "durationMs": 88
+        },
+        {
+          "name": "herbalist-walk-07",
+          "durationMs": 85
+        }
+      ],
+      "durationMs": 673,
+      "loop": true
+    },
+    "attack": {
+      "frames": [
+        {
+          "name": "herbalist-attack-00",
+          "durationMs": 83
+        },
+        {
+          "name": "herbalist-attack-01",
+          "durationMs": 95
+        },
+        {
+          "name": "herbalist-attack-02",
+          "durationMs": 90
+        },
+        {
+          "name": "herbalist-attack-03",
+          "durationMs": 72,
+          "attachments": {
+            "projectile": [
+              151.73,
+              184.27
+            ]
+          }
+        },
+        {
+          "name": "herbalist-attack-04",
+          "durationMs": 81
+        },
+        {
+          "name": "herbalist-attack-05",
+          "durationMs": 92
+        },
+        {
+          "name": "herbalist-attack-06",
+          "durationMs": 103
+        },
+        {
+          "name": "herbalist-attack-07",
+          "durationMs": 114
+        }
+      ],
+      "durationMs": 730,
+      "loop": false,
+      "cueFrame": "herbalist-attack-03"
+    },
+    "hit": {
+      "frames": [
+        {
+          "name": "herbalist-hit-00",
+          "durationMs": 69
+        },
+        {
+          "name": "herbalist-hit-01",
+          "durationMs": 72
+        },
+        {
+          "name": "herbalist-hit-02",
+          "durationMs": 93
+        },
+        {
+          "name": "herbalist-hit-03",
+          "durationMs": 129
+        }
+      ],
+      "durationMs": 363,
+      "loop": false
+    },
+    "down": {
+      "frames": [
+        {
+          "name": "herbalist-down-00",
+          "durationMs": 75
+        },
+        {
+          "name": "herbalist-down-01",
+          "durationMs": 88
+        },
+        {
+          "name": "herbalist-down-02",
+          "durationMs": 98
+        },
+        {
+          "name": "herbalist-down-03",
+          "durationMs": 108
+        },
+        {
+          "name": "herbalist-down-04",
+          "durationMs": 120
+        },
+        {
+          "name": "herbalist-down-05",
+          "durationMs": 150
+        },
+        {
+          "name": "herbalist-down-06",
+          "durationMs": 200
+        }
+      ],
+      "durationMs": 839,
+      "loop": false
+    },
+    "skill": {
+      "frames": [
+        {
+          "name": "herbalist-skill-00",
+          "durationMs": 60
+        },
+        {
+          "name": "herbalist-skill-01",
+          "durationMs": 60
+        },
+        {
+          "name": "herbalist-skill-02",
+          "durationMs": 60
+        },
+        {
+          "name": "herbalist-skill-03",
+          "durationMs": 60
+        },
+        {
+          "name": "herbalist-skill-04",
+          "durationMs": 60
+        },
+        {
+          "name": "herbalist-skill-05",
+          "durationMs": 60
+        },
+        {
+          "name": "herbalist-skill-06",
+          "durationMs": 60
+        },
+        {
+          "name": "herbalist-skill-07",
+          "durationMs": 60
+        },
+        {
+          "name": "herbalist-skill-08",
+          "durationMs": 60
+        },
+        {
+          "name": "herbalist-skill-09",
+          "durationMs": 60
+        },
+        {
+          "name": "herbalist-skill-10",
+          "durationMs": 60
+        },
+        {
+          "name": "herbalist-skill-11",
+          "durationMs": 60
+        }
+      ],
+      "durationMs": 720,
+      "loop": false
+    }
+  }
+}

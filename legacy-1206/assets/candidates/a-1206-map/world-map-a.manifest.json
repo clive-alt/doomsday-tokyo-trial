@@ -1,0 +1,81 @@
+{
+  "sourceArt": {
+    "width": 1014,
+    "height": 694,
+    "axes": "x right, y down, normalized markers"
+  },
+  "candidate": [
+    "jp_tokyo",
+    "jp_osaka",
+    "jp_sendai"
+  ],
+  "markers": [
+    {
+      "id": "jp_tokyo",
+      "u": 0.633,
+      "v": 0.622,
+      "texture": "selected-city",
+      "label": "東京",
+      "unlocked": true
+    },
+    {
+      "id": "jp_osaka",
+      "u": 0.383,
+      "v": 0.693,
+      "texture": "locked-city",
+      "label": "大阪",
+      "unlocked": false
+    },
+    {
+      "id": "jp_sendai",
+      "u": 0.679,
+      "v": 0.378,
+      "texture": "locked-city",
+      "label": "仙台",
+      "unlocked": false
+    }
+  ],
+  "routes": [
+    [
+      "jp_tokyo",
+      "jp_osaka"
+    ],
+    [
+      "jp_tokyo",
+      "jp_sendai"
+    ]
+  ],
+  "tokens": {
+    "woodOrange": "#ffa438",
+    "ink": "#10163f",
+    "touchMinCssPx": 44
+  },
+  "tokyoNodes": [
+    {
+      "id": "supply",
+      "name": "600m 補給站",
+      "thumb": "thumb-supply"
+    },
+    {
+      "id": "arcade",
+      "name": "點亮商店街",
+      "thumb": "thumb-arcade"
+    },
+    {
+      "id": "overpass",
+      "name": "高架橋小王場",
+      "thumb": "thumb-overpass"
+    }
+  ],
+  "drops": [
+    "tokyo-ticket",
+    "tokyo-charm",
+    "gatekeeper-seal"
+  ],
+  "rules": [
+    "all node labels and locked/unlocked state live from Phaser data",
+    "Japan map only under jp_tokyo, no replacement of worldwide country list",
+    "routes are rendered with independent route-dot texture",
+    "node ids illustrative, map to actual project ids without save reset"
+  ]
+}

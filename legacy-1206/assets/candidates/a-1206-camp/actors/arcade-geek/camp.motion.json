@@ -1,0 +1,312 @@
+{
+  "id": "arcade-geek",
+  "facing": "right",
+  "cellSizePx": [
+    224,
+    192
+  ],
+  "anchorPx": [
+    112,
+    173
+  ],
+  "phaserOrigin": [
+    0.5,
+    0.9010416666666666
+  ],
+  "campDisplayScale": 0.6129,
+  "soleLineY": 172,
+  "flipXForLeft": true,
+  "clips": {
+    "walk": {
+      "loop": true,
+      "repeat": -1,
+      "durationMs": 784,
+      "frameDurationMs": [
+        98,
+        98,
+        98,
+        98,
+        98,
+        98,
+        98,
+        98
+      ],
+      "frames": [
+        {
+          "name": "walk_01",
+          "durationMs": 98,
+          "feet": {
+            "far": {
+              "solePx": [
+                110,
+                172
+              ],
+              "planted": true
+            },
+            "near": {
+              "solePx": [
+                115,
+                172
+              ],
+              "planted": true
+            }
+          },
+          "phase": "near-contact"
+        },
+        {
+          "name": "walk_02",
+          "durationMs": 98,
+          "feet": {
+            "far": {
+              "solePx": [
+                114,
+                168
+              ],
+              "planted": false
+            },
+            "near": {
+              "solePx": [
+                110,
+                172
+              ],
+              "planted": true
+            }
+          },
+          "phase": "near-down"
+        },
+        {
+          "name": "walk_03",
+          "durationMs": 98,
+          "feet": {
+            "far": {
+              "solePx": [
+                120,
+                165
+              ],
+              "planted": false
+            },
+            "near": {
+              "solePx": [
+                105,
+                172
+              ],
+              "planted": true
+            }
+          },
+          "phase": "near-passing"
+        },
+        {
+          "name": "walk_04",
+          "durationMs": 98,
+          "feet": {
+            "far": {
+              "solePx": [
+                126,
+                168
+              ],
+              "planted": false
+            },
+            "near": {
+              "solePx": [
+                100,
+                172
+              ],
+              "planted": true
+            }
+          },
+          "phase": "near-up"
+        },
+        {
+          "name": "walk_05",
+          "durationMs": 98,
+          "feet": {
+            "far": {
+              "solePx": [
+                130,
+                172
+              ],
+              "planted": true
+            },
+            "near": {
+              "solePx": [
+                95,
+                172
+              ],
+              "planted": true
+            }
+          },
+          "phase": "far-contact"
+        },
+        {
+          "name": "walk_06",
+          "durationMs": 98,
+          "feet": {
+            "far": {
+              "solePx": [
+                125,
+                172
+              ],
+              "planted": true
+            },
+            "near": {
+              "solePx": [
+                99,
+                168
+              ],
+              "planted": false
+            }
+          },
+          "phase": "far-down"
+        },
+        {
+          "name": "walk_07",
+          "durationMs": 98,
+          "feet": {
+            "far": {
+              "solePx": [
+                120,
+                172
+              ],
+              "planted": true
+            },
+            "near": {
+              "solePx": [
+                105,
+                165
+              ],
+              "planted": false
+            }
+          },
+          "phase": "far-passing"
+        },
+        {
+          "name": "walk_08",
+          "durationMs": 98,
+          "feet": {
+            "far": {
+              "solePx": [
+                115,
+                172
+              ],
+              "planted": true
+            },
+            "near": {
+              "solePx": [
+                111,
+                168
+              ],
+              "planted": false
+            }
+          },
+          "phase": "far-up"
+        }
+      ],
+      "rootDxPx": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "recommendedTravelSpeedPxPerSec": 51.0204,
+      "rootMotionMode": "advance per frame, scale by sprite uniform scale"
+    },
+    "idle": {
+      "loop": true,
+      "repeat": -1,
+      "durationMs": 990,
+      "frameDurationMs": [
+        290,
+        210,
+        230,
+        260
+      ],
+      "frames": [
+        {
+          "name": "idle_01",
+          "durationMs": 290,
+          "feet": {
+            "far": {
+              "solePx": [
+                128,
+                172
+              ],
+              "planted": true
+            },
+            "near": {
+              "solePx": [
+                97,
+                172
+              ],
+              "planted": true
+            }
+          }
+        },
+        {
+          "name": "idle_02",
+          "durationMs": 210,
+          "feet": {
+            "far": {
+              "solePx": [
+                128,
+                172
+              ],
+              "planted": true
+            },
+            "near": {
+              "solePx": [
+                97,
+                172
+              ],
+              "planted": true
+            }
+          }
+        },
+        {
+          "name": "idle_03",
+          "durationMs": 230,
+          "feet": {
+            "far": {
+              "solePx": [
+                128,
+                172
+              ],
+              "planted": true
+            },
+            "near": {
+              "solePx": [
+                97,
+                172
+              ],
+              "planted": true
+            }
+          }
+        },
+        {
+          "name": "idle_04",
+          "durationMs": 260,
+          "feet": {
+            "far": {
+              "solePx": [
+                128,
+                172
+              ],
+              "planted": true
+            },
+            "near": {
+              "solePx": [
+                97,
+                172
+              ],
+              "planted": true
+            }
+          }
+        }
+      ]
+    }
+  },
+  "sourcePartsAntPath": "assets/candidates/a-1206-r4-art/attack/arcade-geek/actor-layers/"
+}

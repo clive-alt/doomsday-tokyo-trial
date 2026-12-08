@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 384" width="768" height="384">
+<title>Rain streaks, transparent gameplay weather overlay</title>
+<g fill="none" stroke="#c2ecff" stroke-linecap="round" stroke-width="2" stroke-opacity=".65">
+<path d="M28 23l-10 19M73 60l-11 23M120 13l-11 20M167 37l-10 21M219 66l-7 13M291 25l-12 22M360 61l-7 13M420 17l-9 16M472 27l-10 20M551 70l-9 18M617 34l-11 21M677 18l-7 14M744 46l-12 24"/>
+<path d="M54 133l-10 20M107 106l-8 16M138 194l-8 17M194 137l-10 20M251 109l-6 12M326 162l-8 16M388 114l-9 18M455 146l-7 14M514 102l-10 18M598 148l-7 15M657 103l-8 15M716 177l-8 15M745 105l-10 20"/>
+</g>
+<g fill="none" stroke="#b8ddff" stroke-linecap="round" stroke-width="1.5" stroke-opacity=".42">
+<path d="M30 210l-10 20M85 234l-9 17M115 285l-8 15M170 263l-8 16M222 216l-7 14M280 252l-8 15M346 209l-7 13M428 209l-7 12M487 238l-7 13M550 208l-8 13M620 248l-9 16M673 218l-8 15M732 254l-10 18M752 303l-10 18"/>
+</g>
+</svg>
