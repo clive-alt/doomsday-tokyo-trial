@@ -1,8 +1,8 @@
 {
   "schema": "omnigate.provenance/1",
-  "builtAt": "2026-12-09T21:22:50.504Z",
+  "builtAt": "2026-12-09T21:26:35.163Z",
   "build": {
-    "fingerprint": "e7bc1034922855905fdb8f28713db9bc9ef590969767b1df382a560b95d6e7ab",
+    "fingerprint": "2cc31352a36142fdbb8575d12f9ffe7a8ee8fbe75ff831e60957a0d1f3932fed",
     "fileCount": 1014,
     "files": [
       {
@@ -11,13 +11,13 @@
         "size": 75434
       },
       {
-        "path": "assets/a1206-GCnscCMA.js",
-        "sha256": "59a29336eedec6a91e243be7ff96fb60a6867d2a04cf53a9b24b1ddcc78b4732",
+        "path": "assets/a1206-C_buvtll.js",
+        "sha256": "2568782afaf33d58f8a6012731e84fcf3bcc7c5219824117ff091a58e9e1bd47",
         "size": 1258399
       },
       {
-        "path": "assets/a1207GameBoot-D4yVbJg-.js",
-        "sha256": "2f2c4e690e16c3fe07e6135258169c153fc49d51cb749b3ee23e0f5c2eb2a036",
+        "path": "assets/a1207GameBoot-Djkx6-SH.js",
+        "sha256": "22945d74c2052fe47ef2b36fa27596f7909d2a173af9cdebdef61c6ce5ad9e54",
         "size": 439641
       },
       {
@@ -4901,9 +4901,9 @@
         "size": 6599
       },
       {
-        "path": "assets/index-C4Ohbhi2.js",
-        "sha256": "a23dc2d5f2f80d7baaf6a1043c3c48a90efa8e02c5da238e8de9b9a7a770fbda",
-        "size": 14056
+        "path": "assets/index-BsO-qS1x.js",
+        "sha256": "8f743923603d84fb5831f3604eb75cc22d4c0d3f1ea4c39eba70d0b2914e6e98",
+        "size": 14071
       },
       {
         "path": "assets/rolldown-runtime-BLXQ4ufn.js",
@@ -4911,8 +4911,8 @@
         "size": 779
       },
       {
-        "path": "assets/serverLink-wkwlEX87.js",
-        "sha256": "622e0562f47ca2c584babd6c5bbb9c2058571a924e2ddd738a157ab13be5ca76",
+        "path": "assets/serverLink-BLTUXKZA.js",
+        "sha256": "a654aaf694fb8999fefeee47422af6233ec495e0cb30788d4b3c45e9e04747d5",
         "size": 11302
       },
       {
@@ -5067,7 +5067,7 @@
       },
       {
         "path": "index.html",
-        "sha256": "24340c749b1d75fac82089bba3b3f057dc5bd2bb5c2d35967dffa801288214bc",
+        "sha256": "1f641bce55d223741d56b5544a38f7c5019145bb76e6ece5573a98b918a5b013",
         "size": 1548
       },
       {
@@ -5109,5 +5109,7 @@
     "phaser": "3.90.0"
   },
   "buildCommand": "npm run build -- --outDir <dist> --emptyOutDir",
-  "env": {}
+  "env": {
+    "VITE_DOOM_PUBLIC_RELEASE_HOST": "clive-alt.github.io"
+  }
 }
