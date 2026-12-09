@@ -24,7 +24,7 @@
   {
    "id": "turbo_dash",
    "pool": "wheel_event",
-   "name": "渦輪衝刺",
+   "name": "渦輪過載",
    "weight": 14,
    "roll_count": 1,
    "allow_duplicate": true
@@ -32,7 +32,7 @@
   {
    "id": "nitro_kick",
    "pool": "wheel_event",
-   "name": "氮氣小噴",
+   "name": "氮氣護盾",
    "weight": 10,
    "roll_count": 1,
    "allow_duplicate": true

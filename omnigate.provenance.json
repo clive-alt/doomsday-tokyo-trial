@@ -1,8 +1,8 @@
 {
   "schema": "omnigate.provenance/1",
-  "builtAt": "2026-12-09T21:26:35.163Z",
+  "builtAt": "2026-12-09T21:38:57.967Z",
   "build": {
-    "fingerprint": "2cc31352a36142fdbb8575d12f9ffe7a8ee8fbe75ff831e60957a0d1f3932fed",
+    "fingerprint": "c9edda57d41046bee91e1cc4a44e6cc48e6ec4daa173c1df1a3b7c9bec1ab500",
     "fileCount": 1014,
     "files": [
       {
@@ -11,14 +11,14 @@
         "size": 75434
       },
       {
-        "path": "assets/a1206-C_buvtll.js",
-        "sha256": "2568782afaf33d58f8a6012731e84fcf3bcc7c5219824117ff091a58e9e1bd47",
+        "path": "assets/a1206-rCb9NMB8.js",
+        "sha256": "0354266bc4d6e95004ba57d777cb666a16e1e3dddfeccfbd89e4ead363279fe5",
         "size": 1258399
       },
       {
-        "path": "assets/a1207GameBoot-Djkx6-SH.js",
-        "sha256": "22945d74c2052fe47ef2b36fa27596f7909d2a173af9cdebdef61c6ce5ad9e54",
-        "size": 439641
+        "path": "assets/a1207GameBoot-BQM1dr-z.js",
+        "sha256": "6e2b484be19f46fa41ced062bdee7c9f4218f9abdfbc4cef18371285180531df",
+        "size": 439783
       },
       {
         "path": "assets/art/bg_road.png",
@@ -4901,8 +4901,8 @@
         "size": 6599
       },
       {
-        "path": "assets/index-BsO-qS1x.js",
-        "sha256": "8f743923603d84fb5831f3604eb75cc22d4c0d3f1ea4c39eba70d0b2914e6e98",
+        "path": "assets/index-C8hRyWak.js",
+        "sha256": "f9c79a8e08879e01576b87f9d955e622ec0073c7ed9f6a58e8208933f092c989",
         "size": 14071
       },
       {
@@ -4911,8 +4911,8 @@
         "size": 779
       },
       {
-        "path": "assets/serverLink-BLTUXKZA.js",
-        "sha256": "a654aaf694fb8999fefeee47422af6233ec495e0cb30788d4b3c45e9e04747d5",
+        "path": "assets/serverLink-4GPMKoId.js",
+        "sha256": "827edfa0883af05650a4b3da23260ae7154cb7fa3feaa714e2743f0533aff9e8",
         "size": 11302
       },
       {
@@ -4952,7 +4952,7 @@
       },
       {
         "path": "data/tables/std13-bosses.json",
-        "sha256": "bb0553560089a98c21678b7b0f84cd34c365955e545aed3a603889d77c94c20e",
+        "sha256": "9bca6edcb7fc1ad09ab4be24410397d5a1099742c7c876e65da14ed01fbe97b1",
         "size": 1534
       },
       {
@@ -4972,7 +4972,7 @@
       },
       {
         "path": "data/tables/std20-wheel.json",
-        "sha256": "a8dee791fc221e377b543a19e95e8452c8494a2da7d3b80bc559853e861480a8",
+        "sha256": "a34470e2950005b22d07ed5f8f7e52ef8a98cb5be51e868578f15aed9435b7c9",
         "size": 2717
       },
       {
@@ -5067,7 +5067,7 @@
       },
       {
         "path": "index.html",
-        "sha256": "1f641bce55d223741d56b5544a38f7c5019145bb76e6ece5573a98b918a5b013",
+        "sha256": "6b35a2280a3ece2ffc814d85ec8fab482ad0a6ad9ee11cd6223a68602b184393",
         "size": 1548
       },
       {
@@ -5079,8 +5079,8 @@
   },
   "source": {
     "path": "../source",
-    "fingerprint": "1e6162f9283b3e1e79ae96c888934357ee81206ce32a1574500f1c5a7567e5d9",
-    "fileCount": 1215,
+    "fingerprint": "4682f7b820f175fa3fee805b717a8505a8ddb58986b1947fd13fef1c1721013d",
+    "fileCount": 1216,
     "copiedFrom": ".",
     "items": [
       "index.html",
