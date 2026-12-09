@@ -1,0 +1,327 @@
+{
+ "shibuya": {
+  "w": 398,
+  "h": 480,
+  "src": "末日轉輪_東京01澀谷決戰_待審/boss/red-light-warden-stand-left.png"
+ },
+ "shinjuku": {
+  "w": 452,
+  "h": 480,
+  "src": "末日轉輪_東京02新宿決戰_待審/boss/neon-sign-ghoul-left.png"
+ },
+ "akihabara": {
+  "w": 515,
+  "h": 480,
+  "src": "末日轉輪_ART-TOKYO-MINIBOSS-PARTS-R3_街機暴走怪核准拆件/核准透明原畫.png"
+ },
+ "asakusa": {
+  "w": 522,
+  "h": 480,
+  "src": "末日轉輪_ART-TOKYO-MINIBOSS-PARTS-R3_燈籠巨怪核准拆件/核准透明原畫.png"
+ },
+ "skytree": {
+  "canvas": [
+   320,
+   232
+  ],
+  "root": [
+   160,
+   203
+  ],
+  "clips": {
+   "entrance": {
+    "repeat": false,
+    "frames": [
+     [
+      "signal-left-entrance-00",
+      86
+     ],
+     [
+      "signal-left-entrance-01",
+      91
+     ],
+     [
+      "signal-left-entrance-02",
+      89
+     ],
+     [
+      "signal-left-entrance-03",
+      93
+     ],
+     [
+      "signal-left-entrance-04",
+      96
+     ],
+     [
+      "signal-left-entrance-05",
+      84
+     ],
+     [
+      "signal-left-entrance-06",
+      111
+     ],
+     [
+      "signal-left-entrance-07",
+      122
+     ],
+     [
+      "signal-left-entrance-08",
+      137
+     ]
+    ]
+   },
+   "idle": {
+    "repeat": true,
+    "frames": [
+     [
+      "signal-left-idle-00",
+      130
+     ],
+     [
+      "signal-left-idle-01",
+      133
+     ],
+     [
+      "signal-left-idle-02",
+      146
+     ],
+     [
+      "signal-left-idle-03",
+      154
+     ],
+     [
+      "signal-left-idle-04",
+      156
+     ],
+     [
+      "signal-left-idle-05",
+      148
+     ]
+    ]
+   },
+   "telegraph": {
+    "repeat": false,
+    "frames": [
+     [
+      "signal-left-telegraph-00",
+      83
+     ],
+     [
+      "signal-left-telegraph-01",
+      79
+     ],
+     [
+      "signal-left-telegraph-02",
+      91
+     ],
+     [
+      "signal-left-telegraph-03",
+      100
+     ],
+     [
+      "signal-left-telegraph-04",
+      110
+     ],
+     [
+      "signal-left-telegraph-05",
+      115
+     ],
+     [
+      "signal-left-telegraph-06",
+      126
+     ]
+    ]
+   },
+   "attack": {
+    "repeat": false,
+    "frames": [
+     [
+      "signal-left-attack-00",
+      78
+     ],
+     [
+      "signal-left-attack-01",
+      84
+     ],
+     [
+      "signal-left-attack-02",
+      76
+     ],
+     [
+      "signal-left-attack-03",
+      63
+     ],
+     [
+      "signal-left-attack-04",
+      70
+     ],
+     [
+      "signal-left-attack-05",
+      81
+     ],
+     [
+      "signal-left-attack-06",
+      93
+     ],
+     [
+      "signal-left-attack-07",
+      102
+     ],
+     [
+      "signal-left-attack-08",
+      106
+     ]
+    ]
+   },
+   "hit": {
+    "repeat": false,
+    "frames": [
+     [
+      "signal-left-hit-00",
+      63
+     ],
+     [
+      "signal-left-hit-01",
+      68
+     ],
+     [
+      "signal-left-hit-02",
+      74
+     ],
+     [
+      "signal-left-hit-03",
+      93
+     ],
+     [
+      "signal-left-hit-04",
+      102
+     ],
+     [
+      "signal-left-hit-05",
+      118
+     ]
+    ]
+   },
+   "down": {
+    "repeat": false,
+    "frames": [
+     [
+      "signal-left-down-00",
+      69
+     ],
+     [
+      "signal-left-down-01",
+      71
+     ],
+     [
+      "signal-left-down-02",
+      81
+     ],
+     [
+      "signal-left-down-03",
+      89
+     ],
+     [
+      "signal-left-down-04",
+      86
+     ],
+     [
+      "signal-left-down-05",
+      96
+     ],
+     [
+      "signal-left-down-06",
+      100
+     ],
+     [
+      "signal-left-down-07",
+      112
+     ],
+     [
+      "signal-left-down-08",
+      131
+     ],
+     [
+      "signal-left-down-09",
+      160
+     ],
+     [
+      "signal-left-down-10",
+      220
+     ]
+    ]
+   },
+   "charge": {
+    "repeat": false,
+    "frames": [
+     [
+      "signal-left-charge-00",
+      85
+     ],
+     [
+      "signal-left-charge-01",
+      91
+     ],
+     [
+      "signal-left-charge-02",
+      83
+     ],
+     [
+      "signal-left-charge-03",
+      81
+     ],
+     [
+      "signal-left-charge-04",
+      78
+     ],
+     [
+      "signal-left-charge-05",
+      94
+     ],
+     [
+      "signal-left-charge-06",
+      102
+     ],
+     [
+      "signal-left-charge-07",
+      111
+     ]
+    ]
+   },
+   "recover": {
+    "repeat": false,
+    "frames": [
+     [
+      "signal-left-recover-00",
+      89
+     ],
+     [
+      "signal-left-recover-01",
+      91
+     ],
+     [
+      "signal-left-recover-02",
+      99
+     ],
+     [
+      "signal-left-recover-03",
+      115
+     ],
+     [
+      "signal-left-recover-04",
+      107
+     ],
+     [
+      "signal-left-recover-05",
+      108
+     ],
+     [
+      "signal-left-recover-06",
+      126
+     ]
+    ]
+   }
+  },
+  "src": "末日轉輪_ART-TOKYO-BOSSES-R2_訊號霸主連續動畫待審"
+ }
+}

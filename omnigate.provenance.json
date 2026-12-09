@@ -1,14 +1,14 @@
 {
   "schema": "omnigate.provenance/1",
-  "builtAt": "2026-12-09T07:14:54.263Z",
+  "builtAt": "2026-12-09T09:19:30.681Z",
   "build": {
-    "fingerprint": "9c08dcf5191ee1259b23393853b61d93225ab3cd653fc13f405f3af4312d35db",
-    "fileCount": 475,
+    "fingerprint": "0e545b77f15bb5106a8a1e980f0ec726fd61bd9c2aba83182c04488416966c53",
+    "fileCount": 482,
     "files": [
       {
-        "path": "assets/a1207GameBoot-DXqTaugp.js",
-        "sha256": "fcce9e5602edb7fd73ae7ce6097487631759b31f71176c7e9820537053e3752c",
-        "size": 1665711
+        "path": "assets/a1207GameBoot-BGXkF0V_.js",
+        "sha256": "12532fd55241a0906f0325693b437d1b2f476d9876c7393983eecd44e029751d",
+        "size": 1667807
       },
       {
         "path": "assets/art/bg_road.png",
@@ -2101,6 +2101,41 @@
         "size": 5723
       },
       {
+        "path": "assets/candidates/a-1209-bosses/akihabara.png",
+        "sha256": "17ee2d8d9a817a31db0c9a2d76f208834414de239dd26af7562e3d0326d0b2ee",
+        "size": 383524
+      },
+      {
+        "path": "assets/candidates/a-1209-bosses/asakusa.png",
+        "sha256": "6f9cf115997c0a2e0865314bc90d6423c3fe2483282d61b528e54cf472d1a66b",
+        "size": 379486
+      },
+      {
+        "path": "assets/candidates/a-1209-bosses/bosses.json",
+        "sha256": "44f7824e17e94c8fc04851c97c828656855781c47eb3eb9575ee39e2b9c16a26",
+        "size": 4712
+      },
+      {
+        "path": "assets/candidates/a-1209-bosses/shibuya.png",
+        "sha256": "e51d92898d6575474830fc4d822fe411e01428c5557e547cbfe6e52881218028",
+        "size": 296988
+      },
+      {
+        "path": "assets/candidates/a-1209-bosses/shinjuku.png",
+        "sha256": "b0f535b721d0a7a1dc467f903aa0b956ebe6bab7ab2313474d24cb6e324441b9",
+        "size": 265876
+      },
+      {
+        "path": "assets/candidates/a-1209-bosses/skytree.json",
+        "sha256": "0c4d509f0452365804171b34d1655c6196245c51abb3be72a2fd432e39820a01",
+        "size": 13209
+      },
+      {
+        "path": "assets/candidates/a-1209-bosses/skytree.png",
+        "sha256": "b0bafb362846c9c5b0f0ad28007b926ab2654bdcbf36390c5ab5e053b1b99e42",
+        "size": 3351684
+      },
+      {
         "path": "assets/candidates/a-1209-wipe/beam.png",
         "sha256": "d4d807860feb1b3d13e9bd2654fb83af8bd690e611bbd65b42843ce329ad1bc3",
         "size": 109449
@@ -2361,8 +2396,8 @@
         "size": 477588
       },
       {
-        "path": "assets/index-Bz4p7p8B.js",
-        "sha256": "1e65342748572e435e42f433616da31d85856653d0ecdaad9cb0046d8aa9a389",
+        "path": "assets/index-Dx_16G4B.js",
+        "sha256": "932b9abe31109e68710df67c3d0041861fb19a2ab3a751d2b3aa3f8111aeab0d",
         "size": 9966
       },
       {
@@ -2377,15 +2412,15 @@
       },
       {
         "path": "index.html",
-        "sha256": "929d05b3f0731ad4d1adc570399e666c3f2e965b80823268b84e55b6e5632d55",
+        "sha256": "934915c01fb97f9693e1c356f9860c0a015f0e8a96d41fe0c1f649187459a2af",
         "size": 490
       }
     ]
   },
   "source": {
     "path": "../source",
-    "fingerprint": "26d85a4d2903d4d185c254fcf189bcf89b59138fb3067a60a991190efbff2146",
-    "fileCount": 679,
+    "fingerprint": "2581811b60138a9cb171a0533edf890573c98fc223c7a8ccaecb3700a7546f4b",
+    "fileCount": 687,
     "copiedFrom": ".",
     "items": [
       "index.html",
