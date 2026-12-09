@@ -1,0 +1,69 @@
+{
+  "displaySize": [
+    720,
+    420
+  ],
+  "displayCenter": {
+    "x": 360,
+    "y": 975
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "durationMs": 800,
+  "fps": 12.5,
+  "loop": false,
+  "frames": [
+    {
+      "filename": "03_frame_01.png",
+      "durationMs": 80
+    },
+    {
+      "filename": "03_frame_02.png",
+      "durationMs": 80
+    },
+    {
+      "filename": "03_frame_03.png",
+      "durationMs": 80
+    },
+    {
+      "filename": "03_frame_04.png",
+      "durationMs": 80
+    },
+    {
+      "filename": "03_frame_05.png",
+      "durationMs": 80
+    },
+    {
+      "filename": "03_frame_06.png",
+      "durationMs": 80
+    },
+    {
+      "filename": "03_frame_07.png",
+      "durationMs": 80
+    },
+    {
+      "filename": "03_frame_08.png",
+      "durationMs": 80
+    },
+    {
+      "filename": "03_frame_09.png",
+      "durationMs": 80
+    },
+    {
+      "filename": "03_frame_10.png",
+      "durationMs": 80
+    }
+  ],
+  "diagonalVariants": [
+    {
+      "line": 4,
+      "flipX": false
+    },
+    {
+      "line": 5,
+      "flipX": true
+    }
+  ]
+}

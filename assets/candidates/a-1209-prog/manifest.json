@@ -1,0 +1,728 @@
+{
+  "workOrder": "ART-1209-PROG",
+  "assetCount": 58,
+  "format": "PNG RGBA",
+  "generation": {
+    "tool": "image_gen（內建）",
+    "styleBrief": "比照 Ant 的道具與卡面參考。使用粗黑漫畫輪廓、塊面陰影、銳利反光與末日小隊配色，所有圖面無文字，主體輪廓外使用透明 alpha。裝備由破舊、修補、強化、精製至傳說。手持姿勢比照立繪，材質與顏色比照各階背包圖示。",
+    "styleReferences": [
+      "public/assets/candidates/a-1206/items/canned-ration.png",
+      "public/assets/candidates/a-1206/items/salvage-gear.png",
+      "public/assets/candidates/a-1206/items/medkit.png",
+      "public/assets/candidates/ui-1208/ssr-card.webp",
+      "public/assets/candidates/ui-1208/draw-card-back.webp",
+      "public/assets/candidates/a-1207-story/a01.png",
+      "public/assets/candidates/a-1207-story/a02.png",
+      "public/assets/candidates/a-1207-story/a03.png"
+    ]
+  },
+  "anchorConvention": "像素座標左上為 (0, 0)，x 向右、y 向下。疊圖 anchor 為握柄上與手心對齊的位置。characterReferences.palm 為參考立繪中的手心估計點。素材原尺寸下，疊圖左上點為 palm 減 anchor。",
+  "characterReferences": {
+    "chef": {
+      "rosterId": "chef",
+      "path": "public/assets/candidates/a-1206-r3/roles/starter/chef-pose-a.png",
+      "width": 736,
+      "height": 724,
+      "palm": {
+        "x": 568,
+        "y": 506
+      }
+    },
+    "schoolgirl": {
+      "rosterId": "baseball-student",
+      "path": "public/assets/candidates/a-1206-r3/roles/starter/baseball-student-pose-a.png",
+      "width": 754,
+      "height": 724,
+      "palm": {
+        "x": 501,
+        "y": 469
+      }
+    }
+  },
+  "notes": [
+    "工單第一表共交付 58 張，通用 8 張、裝備 40 張、手持疊圖 10 張。",
+    "依工單排除通用碎片與 12/09 追加圖。",
+    "所有 PNG 均已檢查尺寸及 RGBA 透明度，並目視檢查畫面與文字。",
+    "參考立繪含原武器。錨點以靜態立繪量測，遊戲內套疊與逐幀對位未驗證。"
+  ],
+  "assets": [
+    {
+      "filename": "ticket_supply.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "物資券，背包、升級資源列、結算入袋格",
+      "anchor": null,
+      "notes": [
+        "琥珀色票券，以木箱圖案識別。"
+      ]
+    },
+    {
+      "filename": "manual_training.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "訓練手冊，背包、升級資源列、結算入袋格與抽卡道具卡",
+      "anchor": null,
+      "notes": [
+        "青綠便攜手冊，封面為向上箭紋。"
+      ]
+    },
+    {
+      "filename": "badge_bronze.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "銅突破徽章，角色突破、裝備換階與結算",
+      "anchor": null,
+      "notes": [
+        "古銅橘；盾牌、立體四角星、雙箭紋。"
+      ]
+    },
+    {
+      "filename": "badge_silver.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "銀突破徽章，角色突破、裝備換階與結算",
+      "anchor": null,
+      "notes": [
+        "冷灰銀；盾牌、立體四角星、雙箭紋。"
+      ]
+    },
+    {
+      "filename": "badge_gold.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "金突破徽章，角色突破、裝備換階與結算",
+      "anchor": null,
+      "notes": [
+        "琥珀金；盾牌、立體四角星、雙箭紋。"
+      ]
+    },
+    {
+      "filename": "badge_platinum.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "白金突破徽章，角色突破、裝備換階與結算",
+      "anchor": null,
+      "notes": [
+        "冰青與淡紫白金；盾牌、立體四角星、雙箭紋。"
+      ]
+    },
+    {
+      "filename": "ticket_pick.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "指定招募券，商城道具、指定池按鈕與背包",
+      "anchor": null,
+      "notes": [
+        "洋紅票券，以定位框及人物剪影識別。"
+      ]
+    },
+    {
+      "filename": "item_card_frame.png",
+      "width": 124,
+      "height": 300,
+      "transparent": true,
+      "purpose": "抽卡結果道具卡底框，十抽結果道具格",
+      "anchor": null,
+      "notes": [
+        "工業鉚釘護角、警示條與深青卡面。卡輪廓以外透明，中央保留實底供疊放道具圖。"
+      ]
+    },
+    {
+      "filename": "equip_chef_weapon_1.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "廚師第 1 階武器裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "worn rectangular kitchen cleaver with a dark plum wrapped grip, gray pitted blade and chipped corner"
+      ]
+    },
+    {
+      "filename": "equip_chef_weapon_2.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "廚師第 2 階武器裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "repaired cleaver, burnt orange grip, ground steel and copper pins"
+      ]
+    },
+    {
+      "filename": "equip_chef_weapon_3.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "廚師第 3 階武器裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "reinforced cleaver, teal wrap, stainless steel and compact orange bolster"
+      ]
+    },
+    {
+      "filename": "equip_chef_weapon_4.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "廚師第 4 階武器裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "masterwork cleaver, rich red grip, cobalt steel, brass spine guard"
+      ]
+    },
+    {
+      "filename": "equip_chef_weapon_5.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "廚師第 5 階武器裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "legendary still-rectangular cleaver, obsidian grip, bright amber-gold forged edge and one small teal inset"
+      ]
+    },
+    {
+      "filename": "equip_chef_head_1.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "廚師第 1 階頭部裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "weathered mustard backwards baseball cap with worn fabric and pink snap strap"
+      ]
+    },
+    {
+      "filename": "equip_chef_head_2.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "廚師第 2 階頭部裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "patched burnt orange backwards cap with cream stitching"
+      ]
+    },
+    {
+      "filename": "equip_chef_head_3.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "廚師第 3 階頭部裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "reinforced mustard backwards cap with teal brim and brass fasteners"
+      ]
+    },
+    {
+      "filename": "equip_chef_head_4.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "廚師第 4 階頭部裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "rigid ruby patterned backwards survival cap, segmented charcoal brim"
+      ]
+    },
+    {
+      "filename": "equip_chef_head_5.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "廚師第 5 階頭部裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "amber gold legendary backwards cap with dark teal panels, pink strap, metallic piping"
+      ]
+    },
+    {
+      "filename": "equip_chef_body_1.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "廚師第 1 階身體裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "worn orange short chef apron over a cream rolled-sleeve cook shirt, small grease scuffs"
+      ]
+    },
+    {
+      "filename": "equip_chef_body_2.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "廚師第 2 階身體裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "repaired russet chef apron with cream striped towel and stitched patch pocket"
+      ]
+    },
+    {
+      "filename": "equip_chef_body_3.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "廚師第 3 階身體裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "reinforced vivid orange canvas cook apron with teal edging and sturdy hardware over cream sleeves"
+      ]
+    },
+    {
+      "filename": "equip_chef_body_4.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "廚師第 4 階身體裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "masterwork coral-orange chef apron with dark teal shoulder webbing and brass clasps"
+      ]
+    },
+    {
+      "filename": "equip_chef_body_5.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "廚師第 5 階身體裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "legendary vivid amber chef apron with terracotta lower panel, black collar trim and gold hardware"
+      ]
+    },
+    {
+      "filename": "equip_chef_shoes_1.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "廚師第 1 階鞋裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "worn chunky hot pink and ivory chef work sneakers with dingy lime soles"
+      ]
+    },
+    {
+      "filename": "equip_chef_shoes_2.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "廚師第 2 階鞋裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "patched terracotta and cream kitchen sneakers with stitched lime tread"
+      ]
+    },
+    {
+      "filename": "equip_chef_shoes_3.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "廚師第 3 階鞋裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "reinforced orange-teal kitchen sneakers with thick lime soles"
+      ]
+    },
+    {
+      "filename": "equip_chef_shoes_4.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "廚師第 4 階鞋裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "masterwork orange-magenta work trainers with ridged dark teal panels and lime soles"
+      ]
+    },
+    {
+      "filename": "equip_chef_shoes_5.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "廚師第 5 階鞋裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "legendary thick-soled chef work trainers, vivid orange and bright gold piping on dark teal with lime outsoles"
+      ]
+    },
+    {
+      "filename": "held_chef_1.png",
+      "width": 260,
+      "height": 210,
+      "transparent": true,
+      "purpose": "廚師第 1 階菜刀，戰鬥手持疊圖",
+      "anchor": {
+        "x": 67,
+        "y": 68
+      },
+      "notes": [
+        "握柄對齊 characterReferences.chef.palm。",
+        "worn rectangular kitchen cleaver with a dark plum wrapped grip, gray pitted blade and chipped corner"
+      ]
+    },
+    {
+      "filename": "held_chef_2.png",
+      "width": 260,
+      "height": 210,
+      "transparent": true,
+      "purpose": "廚師第 2 階菜刀，戰鬥手持疊圖",
+      "anchor": {
+        "x": 65,
+        "y": 61
+      },
+      "notes": [
+        "握柄對齊 characterReferences.chef.palm。",
+        "repaired cleaver, burnt orange grip, ground steel and copper pins"
+      ]
+    },
+    {
+      "filename": "held_chef_3.png",
+      "width": 260,
+      "height": 210,
+      "transparent": true,
+      "purpose": "廚師第 3 階菜刀，戰鬥手持疊圖",
+      "anchor": {
+        "x": 65,
+        "y": 61
+      },
+      "notes": [
+        "握柄對齊 characterReferences.chef.palm。",
+        "reinforced cleaver, teal wrap, stainless steel and compact orange bolster"
+      ]
+    },
+    {
+      "filename": "held_chef_4.png",
+      "width": 260,
+      "height": 210,
+      "transparent": true,
+      "purpose": "廚師第 4 階菜刀，戰鬥手持疊圖",
+      "anchor": {
+        "x": 67,
+        "y": 62
+      },
+      "notes": [
+        "握柄對齊 characterReferences.chef.palm。",
+        "masterwork cleaver, rich red grip, cobalt steel, brass spine guard"
+      ]
+    },
+    {
+      "filename": "held_chef_5.png",
+      "width": 260,
+      "height": 210,
+      "transparent": true,
+      "purpose": "廚師第 5 階菜刀，戰鬥手持疊圖",
+      "anchor": {
+        "x": 73,
+        "y": 65
+      },
+      "notes": [
+        "握柄對齊 characterReferences.chef.palm。",
+        "legendary still-rectangular cleaver, obsidian grip, bright amber-gold forged edge and one small teal inset"
+      ]
+    },
+    {
+      "filename": "equip_schoolgirl_weapon_1.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "女學生第 1 階武器裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "worn yellow wooden baseball bat with frayed dark teal handle tape and several dents"
+      ]
+    },
+    {
+      "filename": "equip_schoolgirl_weapon_2.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "女學生第 2 階武器裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "repaired ochre-orange wood baseball bat with crossed teal wraps and brass band"
+      ]
+    },
+    {
+      "filename": "equip_schoolgirl_weapon_3.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "女學生第 3 階武器裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "reinforced vivid yellow baseball bat with teal capped barrel and steel ring"
+      ]
+    },
+    {
+      "filename": "equip_schoolgirl_weapon_4.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "女學生第 4 階武器裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "masterwork crimson-tipped amber alloy baseball bat with plum accent and teal grip"
+      ]
+    },
+    {
+      "filename": "equip_schoolgirl_weapon_5.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "女學生第 5 階武器裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "legendary amber alloy baseball bat with gold angular inlays and striking turquoise cap and grip"
+      ]
+    },
+    {
+      "filename": "equip_schoolgirl_head_1.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "女學生第 1 階頭部裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "scuffed pink and cream baseball cap with flat stitched baseball pictogram"
+      ]
+    },
+    {
+      "filename": "equip_schoolgirl_head_2.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "女學生第 2 階頭部裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "patched rose and cream baseball cap with a teal brim underside and a stitched seam"
+      ]
+    },
+    {
+      "filename": "equip_schoolgirl_head_3.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "女學生第 3 階頭部裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "reinforced magenta and ivory baseball cap with teal piping and a tiny baseball pictogram"
+      ]
+    },
+    {
+      "filename": "equip_schoolgirl_head_4.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "女學生第 4 階頭部裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "masterwork burgundy and vivid hot pink baseball cap with ivory crown and brushed hardware"
+      ]
+    },
+    {
+      "filename": "equip_schoolgirl_head_5.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "女學生第 5 階頭部裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "legendary hot pink and ivory baseball cap with golden crown piping, deep teal underside and a simple baseball pictogram"
+      ]
+    },
+    {
+      "filename": "equip_schoolgirl_body_1.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "女學生第 1 階身體裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "worn teal varsity jacket with off-white sleeves, midriff length, one fabric knee-sized star patch on shoulder"
+      ]
+    },
+    {
+      "filename": "equip_schoolgirl_body_2.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "女學生第 2 階身體裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "patched turquoise varsity jacket with ivory sleeves, peach elbow patches and dark teal ribbing"
+      ]
+    },
+    {
+      "filename": "equip_schoolgirl_body_3.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "女學生第 3 階身體裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "reinforced jade turquoise varsity jacket with ivory sleeves, a bold small gold shoulder star and thick cuffs"
+      ]
+    },
+    {
+      "filename": "equip_schoolgirl_body_4.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "女學生第 4 階身體裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "masterwork vivid teal varsity jacket with charcoal forearm panels and hot pink accents"
+      ]
+    },
+    {
+      "filename": "equip_schoolgirl_body_5.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "女學生第 5 階身體裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "legendary teal and ivory varsity jacket with amber piping and layered protective shoulders, a single small golden star emblem"
+      ]
+    },
+    {
+      "filename": "equip_schoolgirl_shoes_1.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "女學生第 1 階鞋裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "worn chunky ivory, teal and hot pink high-top baseball sneakers, battered chartreuse soles"
+      ]
+    },
+    {
+      "filename": "equip_schoolgirl_shoes_2.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "女學生第 2 階鞋裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "patched pink teal baseball high-tops with new cream laces and lime tread"
+      ]
+    },
+    {
+      "filename": "equip_schoolgirl_shoes_3.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "女學生第 3 階鞋裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "reinforced teal and ivory baseball high-tops with pink stabilizers and lime soles"
+      ]
+    },
+    {
+      "filename": "equip_schoolgirl_shoes_4.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "女學生第 4 階鞋裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "masterwork magenta and turquoise baseball high-tops with dark layered heel cages and bright outsoles"
+      ]
+    },
+    {
+      "filename": "equip_schoolgirl_shoes_5.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "purpose": "女學生第 5 階鞋裝備圖示，角色資料頁裝備分頁",
+      "anchor": null,
+      "notes": [
+        "legendary aqua white and hot pink baseball high-tops with golden edge piping and acid lime soles"
+      ]
+    },
+    {
+      "filename": "held_schoolgirl_1.png",
+      "width": 285,
+      "height": 425,
+      "transparent": true,
+      "purpose": "女學生第 1 階球棒，戰鬥手持疊圖",
+      "anchor": {
+        "x": 68,
+        "y": 300
+      },
+      "notes": [
+        "握柄對齊 characterReferences.schoolgirl.palm。",
+        "worn yellow wooden baseball bat with frayed dark teal handle tape and several dents"
+      ]
+    },
+    {
+      "filename": "held_schoolgirl_2.png",
+      "width": 285,
+      "height": 425,
+      "transparent": true,
+      "purpose": "女學生第 2 階球棒，戰鬥手持疊圖",
+      "anchor": {
+        "x": 72,
+        "y": 320
+      },
+      "notes": [
+        "握柄對齊 characterReferences.schoolgirl.palm。",
+        "repaired ochre-orange wood baseball bat with crossed teal wraps and brass band"
+      ]
+    },
+    {
+      "filename": "held_schoolgirl_3.png",
+      "width": 285,
+      "height": 425,
+      "transparent": true,
+      "purpose": "女學生第 3 階球棒，戰鬥手持疊圖",
+      "anchor": {
+        "x": 67,
+        "y": 312
+      },
+      "notes": [
+        "握柄對齊 characterReferences.schoolgirl.palm。",
+        "reinforced vivid yellow baseball bat with teal capped barrel and steel ring"
+      ]
+    },
+    {
+      "filename": "held_schoolgirl_4.png",
+      "width": 285,
+      "height": 425,
+      "transparent": true,
+      "purpose": "女學生第 4 階球棒，戰鬥手持疊圖",
+      "anchor": {
+        "x": 69,
+        "y": 309
+      },
+      "notes": [
+        "握柄對齊 characterReferences.schoolgirl.palm。",
+        "masterwork crimson-tipped amber alloy baseball bat with plum accent and teal grip"
+      ]
+    },
+    {
+      "filename": "held_schoolgirl_5.png",
+      "width": 285,
+      "height": 425,
+      "transparent": true,
+      "purpose": "女學生第 5 階球棒，戰鬥手持疊圖",
+      "anchor": {
+        "x": 76,
+        "y": 303
+      },
+      "notes": [
+        "握柄對齊 characterReferences.schoolgirl.palm。",
+        "legendary amber alloy baseball bat with gold angular inlays and striking turquoise cap and grip"
+      ]
+    }
+  ]
+}

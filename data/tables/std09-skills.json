@@ -1,0 +1,240 @@
+{
+ "table": "角色技能表",
+ "std_no": [
+  9
+ ],
+ "note": "技能目前只有 1 級；damage_rate 填說明裡的實際數值，cd 以充能速度換算（100 能量 ÷ 每秒充能）",
+ "rows": [
+  {
+   "skill_id": "weather-observer.skill",
+   "unit_id": "weather-observer",
+   "skill_name": "天氣瓶冰晶帶",
+   "skill_level": 1,
+   "kind": "batch-special",
+   "energy_per_sec": 9,
+   "cd": 11.1,
+   "damage_rate": "—",
+   "desc": "投瓶在落點留下薄冰；一排大玻璃天氣瓶冰晶封區。"
+  },
+  {
+   "skill_id": "sound-dj.skill",
+   "unit_id": "sound-dj",
+   "skill_name": "雙喇叭三連拍",
+   "skill_level": 1,
+   "kind": "batch-special",
+   "energy_per_sec": 9,
+   "cd": 11.1,
+   "damage_rate": "—",
+   "desc": "短聲波打一隻；一對大喇叭三拍推開附近普通敵人。"
+  },
+  {
+   "skill_id": "metro-technician.skill",
+   "unit_id": "metro-technician",
+   "skill_name": "側向短軌列車",
+   "skill_level": 1,
+   "kind": "batch-special",
+   "energy_per_sec": 9,
+   "cd": 11.1,
+   "damage_rate": "—",
+   "desc": "推小車碰一下；大招先標短軌，列車沿側向切開普通敵群。"
+  },
+  {
+   "skill_id": "courier.skill",
+   "unit_id": "courier",
+   "skill_name": "即時補貨",
+   "skill_level": 1,
+   "kind": "batch-special",
+   "energy_per_sec": 9,
+   "cd": 11.1,
+   "damage_rate": "—",
+   "desc": "中距投包裹；送最遠站立隊友一包補給，短暫加速與回氣，不搬人。"
+  },
+  {
+   "skill_id": "florist.skill",
+   "unit_id": "florist",
+   "skill_name": "巨型向日葵",
+   "skill_level": 1,
+   "kind": "batch-special",
+   "energy_per_sec": 9,
+   "cd": 11.1,
+   "damage_rate": "—",
+   "desc": "中距盆花攻擊；巨型向日葵吸引普通敵群，不形成牆。"
+  },
+  {
+   "skill_id": "lion-dancer.skill",
+   "unit_id": "lion-dancer",
+   "skill_name": "巨獅鼓震",
+   "skill_level": 1,
+   "kind": "lion-focus",
+   "energy_per_sec": 8,
+   "cd": 12.5,
+   "damage_rate": "—",
+   "desc": "巨獅頭前撲伴鼓震；附近普通敵人短暫盯住舞獅師，不改頭目或傷害判定。"
+  },
+  {
+   "skill_id": "convenience-clerk.skill",
+   "unit_id": "convenience-clerk",
+   "skill_name": "補給輸送門",
+   "skill_level": 1,
+   "kind": "shop-gate",
+   "energy_per_sec": 8,
+   "cd": 12.5,
+   "damage_rate": "—",
+   "desc": "掃完附近敵人才出貨；點領補給包，僅回復仍站立的隊友。"
+  },
+  {
+   "skill_id": "sanitation.skill",
+   "unit_id": "sanitation",
+   "skill_name": "刷地開路",
+   "skill_level": 1,
+   "kind": "scrub-lane",
+   "energy_per_sec": 8,
+   "cd": 12.5,
+   "damage_rate": "—",
+   "desc": "刷地機沿短線清除地面危害，推開普通怪，不推頭目、不扣傷。"
+  },
+  {
+   "skill_id": "postal-clerk.skill",
+   "unit_id": "postal-clerk",
+   "skill_name": "三路急件",
+   "skill_level": 1,
+   "kind": "postal-mail",
+   "energy_per_sec": 8,
+   "cd": 12.5,
+   "damage_rate": "—",
+   "desc": "巨型信箱朝三路投遞，每路至多標記一名普通敵人；隊友命中會顯示簽收。"
+  },
+  {
+   "skill_id": "rescue-medic.skill",
+   "unit_id": "rescue-medic",
+   "skill_name": "緊急包紮",
+   "skill_level": 1,
+   "kind": "triage",
+   "energy_per_sec": 8,
+   "cd": 12.5,
+   "damage_rate": "—",
+   "desc": "巨大急救袋展開，補一名生命比例最低的存活隊員；不復活、不傷害。"
+  },
+  {
+   "skill_id": "herbalist.skill",
+   "unit_id": "herbalist",
+   "skill_name": "藥臼回春陣",
+   "skill_level": 1,
+   "kind": "herbal-field",
+   "energy_per_sec": 8,
+   "cd": 12.5,
+   "damage_rate": "—",
+   "desc": "只有陣內隊友持續回血；每人首次進陣清一次減速。不傷害敵人。"
+  },
+  {
+   "skill_id": "traffic-officer.skill",
+   "unit_id": "traffic-officer",
+   "skill_name": "節慶煙火砲",
+   "skill_level": 1,
+   "kind": "festival",
+   "energy_per_sec": 8,
+   "cd": 12.5,
+   "damage_rate": "—",
+   "desc": "先吹哨，再在前方落點引爆煙火；圈內敵人各受一次傷害。"
+  },
+  {
+   "skill_id": "plumber.skill",
+   "unit_id": "plumber",
+   "skill_name": "總閥關閉",
+   "skill_level": 1,
+   "kind": "valve",
+   "energy_per_sec": 9,
+   "cd": 11.1,
+   "damage_rate": "—",
+   "desc": "水柱造成一次範圍傷害，暫停圈內地面危害，不推怪。"
+  },
+  {
+   "skill_id": "community-gardener.skill",
+   "unit_id": "community-gardener",
+   "skill_name": "花圃急救",
+   "skill_level": 1,
+   "kind": "garden-ward",
+   "energy_per_sec": 9,
+   "cd": 11.1,
+   "damage_rate": "—",
+   "desc": "僅對花圃範圍內的地面危害有效；不回血，也不造成傷害。"
+  },
+  {
+   "skill_id": "market-fruit-vendor.skill",
+   "unit_id": "market-fruit-vendor",
+   "skill_name": "水果保齡球",
+   "skill_level": 1,
+   "kind": "melon",
+   "energy_per_sec": 9,
+   "cd": 11.1,
+   "damage_rate": "4/28",
+   "desc": "循前方窄線滾動，最多 4 隻各受 28 傷；只推離存活的普通怪。"
+  },
+  {
+   "skill_id": "ice-shop-owner.skill",
+   "unit_id": "ice-shop-owner",
+   "skill_name": "巨型冰櫃",
+   "skill_level": 1,
+   "kind": "frost",
+   "energy_per_sec": 9,
+   "cd": 11.1,
+   "damage_rate": "24/35/3",
+   "desc": "冷霧中最多四隻各受 24 傷，存活者緩速 35% 3 秒；頭目減半"
+  },
+  {
+   "skill_id": "toy-repairer.skill",
+   "unit_id": "toy-repairer",
+   "skill_name": "發條機器人",
+   "skill_level": 1,
+   "kind": "robot",
+   "energy_per_sec": 8,
+   "cd": 12.5,
+   "damage_rate": "42",
+   "desc": "巨型機器人沿線衝撞，最多四隻各受 42 傷害，每隻只撞一次"
+  },
+  {
+   "skill_id": "chef.skill",
+   "unit_id": "chef",
+   "skill_name": "補血",
+   "skill_level": 1,
+   "kind": "heal",
+   "energy_per_sec": 9,
+   "cd": 11.1,
+   "damage_rate": "20",
+   "desc": "回復隊伍 20% 血量"
+  },
+  {
+   "skill_id": "baseball-student.skill",
+   "unit_id": "baseball-student",
+   "skill_name": "鼓舞",
+   "skill_level": 1,
+   "kind": "cheer",
+   "energy_per_sec": 11,
+   "cd": 9.1,
+   "damage_rate": "25/1.3/4",
+   "desc": "全隊 +25 氣力、射速 ×1.3 4 秒"
+  },
+  {
+   "skill_id": "arcade-geek.skill",
+   "unit_id": "arcade-geek",
+   "skill_name": "丟學具",
+   "skill_level": 1,
+   "kind": "throw",
+   "energy_per_sec": 10,
+   "cd": 10,
+   "damage_rate": "40",
+   "desc": "畫面內敵人各受 40 傷害"
+  },
+  {
+   "skill_id": "stage-lighting-technician.skill",
+   "unit_id": "stage-lighting-technician",
+   "skill_name": "巨型探照燈",
+   "skill_level": 1,
+   "kind": "spotlight",
+   "energy_per_sec": 9,
+   "cd": 11.1,
+   "damage_rate": "20/2.5",
+   "desc": "巨型實體探照燈照到的殭屍先受 20 傷害，存活者致盲定身 2.5 秒"
+  }
+ ]
+}

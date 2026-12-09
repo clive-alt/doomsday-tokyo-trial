@@ -1,0 +1,21 @@
+{
+ "table": "傷害公式常數表",
+ "std_no": [
+  17
+ ],
+ "note": "本作沒有屬性相剋（element_matrix=none）、沒有防禦（def_mitigation_k=0）",
+ "rows": [
+  {
+   "element_matrix": "none",
+   "def_mitigation_k": 0,
+   "crit_rate": 0.05,
+   "crit_mult": 1.5,
+   "crit_rate_cap": 0.15,
+   "crit_mult_cap": 1.7,
+   "burst_crit_bonus": 0.1,
+   "star_bonus_per_star": 0.08,
+   "rarity_budget": "{\"R\":1,\"SR\":1.08,\"SSR\":1.15}",
+   "stat_caps": "{\"aspd\":0.2,\"move\":0.15,\"dodge\":0.15}"
+  }
+ ]
+}

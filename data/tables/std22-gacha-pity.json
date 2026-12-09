@@ -1,0 +1,45 @@
+{
+ "table": "抽卡保底規則表（企劃）",
+ "std_no": [
+  22
+ ],
+ "note": "企劃稿-未實裝（Codex 起草，12/09 製作人定案，遊戲尚未實作）",
+ "rows": [
+  {
+   "pool_id": "standard",
+   "hard_pity_count": 50,
+   "soft_pity_rate": 0.14,
+   "soft_pity_start": 30,
+   "base_ssr_rate": 0.07,
+   "soft_pity_forced_character_ssr_rate": 0.2,
+   "wishlist_rule": {
+    "enabled": false,
+    "on_ssr": "uniform_ssr_pool"
+   },
+   "counter_scope": "per_save_per_pool",
+   "currency_id": "diamonds",
+   "counter_reset": "any_ssr_in_same_pool",
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。普通抽次綜合 SSR 率為 70% × 10%＝7%。只用基礎率估算，前 49 抽未中約 2.86%；第 30 抽起改 14%，第 50 抽前仍未中約 0.60%，用來限制少數長尾。一般與指定池各自記帳。SSR 在有效池內的同稀有度角色等機率分配。"
+  },
+  {
+   "pool_id": "target",
+   "hard_pity_count": 50,
+   "soft_pity_rate": 0.14,
+   "soft_pity_start": 30,
+   "base_ssr_rate": 0.07,
+   "soft_pity_forced_character_ssr_rate": 0.2,
+   "wishlist_rule": {
+    "enabled": true,
+    "selection_count": 1,
+    "on_ssr": "selected_ssr_only",
+    "selection_change_resets_counter": false
+   },
+   "counter_scope": "per_save_per_pool",
+   "currency_id": "target-ticket",
+   "counter_reset": "any_ssr_in_same_pool",
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。普通抽次綜合 SSR 率為 70% × 10%＝7%。只用基礎率估算，前 49 抽未中約 2.86%；第 30 抽起改 14%，第 50 抽前仍未中約 0.60%，用來限制少數長尾。一般與指定池各自記帳。每次確認抽卡鎖定一位有效 SSR；更換人選保留指定池計數。"
+  }
+ ]
+}

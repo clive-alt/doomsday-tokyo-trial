@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "imagePx": [
+    360,
+    340
+  ],
+  "displayPx": [
+    180,
+    170
+  ],
+  "displayScale": 0.5,
+  "coordinates": {
+    "origin": "top-left",
+    "axes": "x right, y down",
+    "rect": "x,y,width,height",
+    "assetPx": "以 360 × 340 爐體 PNG 左上角為原點，套用時乘 0.5。",
+    "campPx": "營地 720 × 1280 座標；以下 camp 欄位已換算。"
+  },
+  "feetAnchorPx": [
+    180,
+    320
+  ],
+  "potTopPx": [
+    174,
+    87
+  ],
+  "fireOffsetPx": [
+    176,
+    275
+  ],
+  "hitRectPx": [
+    94,
+    15,
+    172,
+    307
+  ],
+  "blockRectPx": [
+    104,
+    276,
+    152,
+    44
+  ],
+  "selectedOverlayOffsetPx": [
+    0,
+    0
+  ],
+  "camp": {
+    "feetPx": [
+      190,
+      990
+    ],
+    "spriteTopLeftPx": [
+      100.0,
+      830.0
+    ],
+    "depth": 990,
+    "hitRectPx": [
+      147.0,
+      837.5,
+      86.0,
+      153.5
+    ],
+    "blockRectPx": [
+      152.0,
+      968.0,
+      76.0,
+      22.0
+    ],
+    "chefFeetPx": [
+      243,
+      1009
+    ]
+  },
+  "fire": {
+    "atlas": "chef-stove-fire.png",
+    "framePx": [
+      128,
+      96
+    ],
+    "frames": 4,
+    "frameOrder": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "frameDurationMs": 90,
+    "loops": true,
+    "frameAnchorPx": [
+      64,
+      89
+    ],
+    "alignTo": "fireOffsetPx"
+  },
+  "steam": {
+    "atlas": "chef-stove-steam.png",
+    "framePx": [
+      128,
+      128
+    ],
+    "frames": 3,
+    "frameOrder": [
+      0,
+      1,
+      2
+    ],
+    "frameDurationMs": 175,
+    "loops": true,
+    "frameAnchorPx": [
+      64,
+      121
+    ],
+    "alignTo": "potTopPx"
+  }
+}

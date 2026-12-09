@@ -1,0 +1,57 @@
+{
+ "table": "商城商品表",
+ "std_no": [
+  27
+ ],
+ "note": "試驗價，單位鑽石",
+ "rows": [
+  {
+   "goods_id": "shop_1",
+   "item_id": "canned-ration",
+   "count": 3,
+   "limit_type": "none",
+   "cost_currency": "diamond",
+   "cost_val": 10
+  },
+  {
+   "goods_id": "shop_2",
+   "item_id": "medkit",
+   "count": 2,
+   "limit_type": "none",
+   "cost_currency": "diamond",
+   "cost_val": 20
+  },
+  {
+   "goods_id": "shop_3",
+   "item_id": "spare-battery",
+   "count": 1,
+   "limit_type": "none",
+   "cost_currency": "diamond",
+   "cost_val": 30
+  },
+  {
+   "goods_id": "shop_4",
+   "item_id": "recovery-capsule",
+   "count": 1,
+   "limit_type": "none",
+   "cost_currency": "diamond",
+   "cost_val": 40
+  },
+  {
+   "goods_id": "shop_5",
+   "item_id": "target-ticket",
+   "count": 1,
+   "limit_type": "none",
+   "cost_currency": "diamond",
+   "cost_val": 30
+  },
+  {
+   "goods_id": "shop_6",
+   "item_id": "target-ticket",
+   "count": 10,
+   "limit_type": "none",
+   "cost_currency": "diamond",
+   "cost_val": 280
+  }
+ ]
+}

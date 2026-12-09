@@ -1,0 +1,119 @@
+{
+ "table": "每日任務與活躍寶箱表（企劃）",
+ "std_no": [
+  34
+ ],
+ "note": "企劃稿-未實裝（Codex 起草，12/09 製作人定案，遊戲尚未實作）",
+ "rows": [
+  {
+   "daily_id": "camp_visit",
+   "condition_type": "camp_visit_count",
+   "target_val": 1,
+   "score": 10,
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。進入營地流程完成後計一次。",
+   "part": "task"
+  },
+  {
+   "daily_id": "level_up",
+   "condition_type": "character_level_up_count",
+   "target_val": 1,
+   "score": 10,
+   "status": "企劃稿-未實裝",
+   "note": "12/09 製作人定案：取代「開編隊頁」。任一角色升級 1 次。",
+   "part": "task"
+  },
+  {
+   "daily_id": "sortie_start",
+   "condition_type": "tokyo_sortie_start_count",
+   "target_val": 1,
+   "score": 15,
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。成功進入東京五關之一；只開選關頁不計。",
+   "part": "task"
+  },
+  {
+   "daily_id": "sortie_finish",
+   "condition_type": "tokyo_sortie_result_count",
+   "target_val": 1,
+   "score": 25,
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。東京關卡正常產生終局結算時計一次，通關與失敗皆可；中途退出不計。",
+   "part": "task"
+  },
+  {
+   "daily_id": "patrol",
+   "condition_type": "patrol_claim_count",
+   "target_val": 1,
+   "score": 25,
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。成功提交巡防帳目並領到至少一件道具。",
+   "part": "task"
+  },
+  {
+   "daily_id": "recruit",
+   "condition_type": "recruit_count",
+   "target_val": 1,
+   "score": 15,
+   "status": "企劃稿-未實裝",
+   "note": "12/09 製作人定案：取代「開背包」。無線電或商城招募 1 次。",
+   "part": "task"
+  },
+  {
+   "chest_tier": 1,
+   "score": 25,
+   "chest_rewards": [
+    {
+     "item_id": "supply-coin",
+     "count": 120
+    }
+   ],
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。達門檻可各領一次；依換日檔分別記錄。",
+   "part": "chest"
+  },
+  {
+   "chest_tier": 2,
+   "score": 50,
+   "chest_rewards": [
+    {
+     "item_id": "training-manual",
+     "count": 2
+    }
+   ],
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。達門檻可各領一次；依換日檔分別記錄。",
+   "part": "chest"
+  },
+  {
+   "chest_tier": 3,
+   "score": 75,
+   "chest_rewards": [
+    {
+     "item_id": "alien-crystal",
+     "count": 2
+    }
+   ],
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。達門檻可各領一次；依換日檔分別記錄。",
+   "part": "chest"
+  },
+  {
+   "chest_tier": 4,
+   "score": 100,
+   "chest_rewards": [
+    {
+     "item_id": "supply-coin",
+     "count": 250
+    },
+    {
+     "item_id": "training-manual",
+     "count": 3
+    }
+   ],
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。達門檻可各領一次；依換日檔分別記錄。",
+   "part": "chest"
+  }
+ ]
+}

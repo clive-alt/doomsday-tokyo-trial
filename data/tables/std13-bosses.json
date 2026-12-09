@@ -1,0 +1,74 @@
+{
+ "table": "東京頭目表",
+ "std_no": [
+  13
+ ],
+ "note": "目前每隻頭目單一階段：phase_hp_pct=100；招式為蓄力→重擊（bossTelegraph／bossStrike）",
+ "rows": [
+  {
+   "boss_id": "tokyo_shibuya",
+   "name": "紅燈交管怪",
+   "stage_id": "shibuya-crossing",
+   "rank": "mini",
+   "hp": 220,
+   "damage": 12,
+   "speed": 82,
+   "size": 1.35,
+   "phase": 1,
+   "phase_hp_pct": 100,
+   "trigger_skill_ids": "windup_strike"
+  },
+  {
+   "boss_id": "tokyo_shinjuku",
+   "name": "霓虹招牌怪",
+   "stage_id": "shinjuku-gate",
+   "rank": "mini",
+   "hp": 250,
+   "damage": 14,
+   "speed": 82,
+   "size": 1.4,
+   "phase": 1,
+   "phase_hp_pct": 100,
+   "trigger_skill_ids": "windup_strike"
+  },
+  {
+   "boss_id": "tokyo_akihabara",
+   "name": "街機暴走怪",
+   "stage_id": "akihabara-arcade",
+   "rank": "mini",
+   "hp": 280,
+   "damage": 16,
+   "speed": 82,
+   "size": 1.44,
+   "phase": 1,
+   "phase_hp_pct": 100,
+   "trigger_skill_ids": "windup_strike"
+  },
+  {
+   "boss_id": "tokyo_asakusa",
+   "name": "燈籠巨怪",
+   "stage_id": "asakusa-kaminarimon",
+   "rank": "mini",
+   "hp": 315,
+   "damage": 17,
+   "speed": 82,
+   "size": 1.54,
+   "phase": 1,
+   "phase_hp_pct": 100,
+   "trigger_skill_ids": "windup_strike"
+  },
+  {
+   "boss_id": "tokyo_skytree",
+   "name": "東京大 Boss・訊號霸主",
+   "stage_id": "skytree-plaza",
+   "rank": "final",
+   "hp": 425,
+   "damage": 19,
+   "speed": 82,
+   "size": 1.83,
+   "phase": 1,
+   "phase_hp_pct": 100,
+   "trigger_skill_ids": "windup_strike"
+  }
+ ]
+}

@@ -1,0 +1,317 @@
+{
+ "table": "主線任務表（企劃）",
+ "std_no": [
+  33
+ ],
+ "note": "企劃稿-未實裝（Codex 起草，12/09 製作人定案，遊戲尚未實作）",
+ "rows": [
+  {
+   "quest_id": "tokyo_01",
+   "chapter_id": "tokyo",
+   "condition_type": "team_active_members",
+   "target_val": 3,
+   "award": [
+    {
+     "item_id": "training-manual",
+     "count": 2
+    }
+   ],
+   "order": 1,
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。營地擁有至少 3 名正式上陣角色。（12/09 製作人定案：改十關版代號）"
+  },
+  {
+   "quest_id": "tokyo_02",
+   "chapter_id": "tokyo",
+   "condition_type": "patrol_stationed_members",
+   "target_val": 1,
+   "award": [
+    {
+     "item_id": "supply-coin",
+     "count": 120
+    }
+   ],
+   "order": 2,
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。巡防至少編入 1 位已擁有且有效的角色。（12/09 製作人定案：改十關版代號）"
+  },
+  {
+   "quest_id": "tokyo_03",
+   "chapter_id": "tokyo",
+   "condition_type": "stage_clear",
+   "target_val": 1,
+   "award": [
+    {
+     "item_id": "alien-crystal",
+     "count": 5
+    }
+   ],
+   "order": 3,
+   "stage_id": "shibuya-crossing",
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。首次通關澀谷。（12/09 製作人定案：改十關版代號）"
+  },
+  {
+   "quest_id": "tokyo_04",
+   "chapter_id": "tokyo",
+   "condition_type": "character_max_level",
+   "target_val": 3,
+   "award": [
+    {
+     "item_id": "training-manual",
+     "count": 3
+    }
+   ],
+   "order": 4,
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。任一擁有角色達 Lv3。（12/09 製作人定案：改十關版代號）"
+  },
+  {
+   "quest_id": "tokyo_05",
+   "chapter_id": "tokyo",
+   "condition_type": "radio_recruit_count",
+   "target_val": 1,
+   "award": [
+    {
+     "item_id": "supply-coin",
+     "count": 180
+    }
+   ],
+   "order": 5,
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。營地無線電完成 1 次招募。只計已發出結果的結晶或頭目招募卡招募。（12/09 製作人定案：改十關版代號）"
+  },
+  {
+   "quest_id": "tokyo_06",
+   "chapter_id": "tokyo",
+   "condition_type": "patrol_claim_count",
+   "target_val": 1,
+   "award": [
+    {
+     "item_id": "salvage-gear",
+     "count": 3
+    }
+   ],
+   "order": 6,
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。成功領取至少一件巡防物資的結算累計 1 次。（12/09 製作人定案：改十關版代號）"
+  },
+  {
+   "quest_id": "tokyo_07",
+   "chapter_id": "tokyo",
+   "condition_type": "stage_clear",
+   "target_val": 1,
+   "award": [
+    {
+     "item_id": "supply-coin",
+     "count": 240
+    }
+   ],
+   "order": 7,
+   "stage_id": "shinjuku-gate",
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。首次通關新宿。（12/09 製作人定案：改十關版代號）"
+  },
+  {
+   "quest_id": "tokyo_08",
+   "chapter_id": "tokyo",
+   "condition_type": "stage_best_stars",
+   "target_val": 2,
+   "award": [
+    {
+     "item_id": "training-manual",
+     "count": 4
+    }
+   ],
+   "order": 8,
+   "stage_id": "shibuya-crossing",
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。澀谷最佳星等達 2 星。（12/09 製作人定案：改十關版代號）"
+  },
+  {
+   "quest_id": "tokyo_09",
+   "chapter_id": "tokyo",
+   "condition_type": "equipment_max_level",
+   "target_val": 3,
+   "award": [
+    {
+     "item_id": "salvage-gear",
+     "count": 4
+    }
+   ],
+   "order": 9,
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。任一角色的任一件裝備達 Lv3。（12/09 製作人定案：改十關版代號）"
+  },
+  {
+   "quest_id": "tokyo_10",
+   "chapter_id": "tokyo",
+   "condition_type": "team_active_members",
+   "target_val": 4,
+   "award": [
+    {
+     "item_id": "supply-coin",
+     "count": 240
+    }
+   ],
+   "order": 10,
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。正式上陣同時達 4 人。（12/09 製作人定案：改十關版代號）"
+  },
+  {
+   "quest_id": "tokyo_11",
+   "chapter_id": "tokyo",
+   "condition_type": "stage_clear",
+   "target_val": 1,
+   "award": [
+    {
+     "item_id": "alien-crystal",
+     "count": 5
+    }
+   ],
+   "order": 11,
+   "stage_id": "akihabara-arcade",
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。首次通關秋葉原。（12/09 製作人定案：改十關版代號）"
+  },
+  {
+   "quest_id": "tokyo_12",
+   "chapter_id": "tokyo",
+   "condition_type": "tokyo_total_best_stars",
+   "target_val": 6,
+   "award": [
+    {
+     "item_id": "supply-coin",
+     "count": 300
+    }
+   ],
+   "order": 12,
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。加總十關各自最佳星等，達 6 星。（12/09 製作人定案：改十關版代號）"
+  },
+  {
+   "quest_id": "tokyo_13",
+   "chapter_id": "tokyo",
+   "condition_type": "character_max_level",
+   "target_val": 6,
+   "award": [
+    {
+     "item_id": "training-manual",
+     "count": 5
+    }
+   ],
+   "order": 13,
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。任一擁有角色達 Lv6。（12/09 製作人定案：改十關版代號）"
+  },
+  {
+   "quest_id": "tokyo_14",
+   "chapter_id": "tokyo",
+   "condition_type": "radio_recruit_count",
+   "target_val": 2,
+   "award": [
+    {
+     "item_id": "supply-coin",
+     "count": 300
+    }
+   ],
+   "order": 14,
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。營地無線電成功招募累計 2 次，重複角色也計。（12/09 製作人定案：改十關版代號）"
+  },
+  {
+   "quest_id": "tokyo_15",
+   "chapter_id": "tokyo",
+   "condition_type": "stage_clear",
+   "target_val": 1,
+   "award": [
+    {
+     "item_id": "training-manual",
+     "count": 5
+    }
+   ],
+   "order": 15,
+   "stage_id": "asakusa-kaminarimon",
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。首次通關淺草。（12/09 製作人定案：改十關版代號）"
+  },
+  {
+   "quest_id": "tokyo_16",
+   "chapter_id": "tokyo",
+   "condition_type": "patrol_claim_count",
+   "target_val": 2,
+   "award": [
+    {
+     "item_id": "salvage-gear",
+     "count": 5
+    }
+   ],
+   "order": 16,
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。成功領取至少一件巡防物資的結算累計 2 次。（12/09 製作人定案：改十關版代號）"
+  },
+  {
+   "quest_id": "tokyo_17",
+   "chapter_id": "tokyo",
+   "condition_type": "stage_best_stars",
+   "target_val": 2,
+   "award": [
+    {
+     "item_id": "badge-bronze",
+     "count": 1
+    }
+   ],
+   "order": 17,
+   "stage_id": "akihabara-arcade",
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。秋葉原最佳星等達 2 星。（12/09 製作人定案：改十關版代號）"
+  },
+  {
+   "quest_id": "tokyo_18",
+   "chapter_id": "tokyo",
+   "condition_type": "stage_clear",
+   "target_val": 1,
+   "award": [
+    {
+     "item_id": "supply-coin",
+     "count": 500
+    }
+   ],
+   "order": 18,
+   "stage_id": "skytree-plaza",
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。首次通關晴空塔。（12/09 製作人定案：改十關版代號）"
+  },
+  {
+   "quest_id": "tokyo_19",
+   "chapter_id": "tokyo",
+   "condition_type": "tokyo_total_best_stars",
+   "target_val": 10,
+   "award": [
+    {
+     "item_id": "training-manual",
+     "count": 6
+    }
+   ],
+   "order": 19,
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。加總十關各自最佳星等，達 10 星。（12/09 製作人定案：改十關版代號）"
+  },
+  {
+   "quest_id": "tokyo_20",
+   "chapter_id": "tokyo",
+   "condition_type": "stage_best_stars",
+   "target_val": 3,
+   "award": [
+    {
+     "item_id": "badge-bronze",
+     "count": 2
+    }
+   ],
+   "order": 20,
+   "stage_id": "skytree-plaza",
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。晴空塔最佳星等達 3 星。（12/09 製作人定案：改十關版代號）"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+  "units": "asset_px",
+  "origin": "top-left",
+  "asset": "05_panel.png",
+  "assetSize": [
+    750,
+    1000
+  ],
+  "fixedInsets": {
+    "left": 48,
+    "right": 48,
+    "top": 48,
+    "bottom": 48
+  },
+  "guides": {
+    "x": [
+      48,
+      702
+    ],
+    "y": [
+      48,
+      952
+    ]
+  },
+  "cornerSize": [
+    48,
+    48
+  ],
+  "overlayLayout": {
+    "relativeTo": "panel_top_center",
+    "topLight": {
+      "filename": "05_top_light.png",
+      "anchor": [
+        0.5,
+        0
+      ],
+      "x": 0,
+      "y": -68
+    },
+    "titlePlate": {
+      "filename": "05_title_plate.png",
+      "anchor": [
+        0.5,
+        0
+      ],
+      "x": 0,
+      "y": -7
+    }
+  }
+}

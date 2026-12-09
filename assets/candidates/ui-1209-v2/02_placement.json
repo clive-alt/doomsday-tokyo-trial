@@ -1,0 +1,75 @@
+{
+  "origin": "top-left",
+  "rotationConvention": "clockwise positive",
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "lines": [
+    {
+      "line": 1,
+      "filename": "02_horizontal.png",
+      "angleDeg": 0,
+      "cabinetCenterPx": {
+        "x": 595,
+        "y": 220.5
+      },
+      "displayCenter": {
+        "x": 350.5,
+        "y": 900.25
+      }
+    },
+    {
+      "line": 2,
+      "filename": "02_horizontal.png",
+      "angleDeg": 0,
+      "cabinetCenterPx": {
+        "x": 595,
+        "y": 359.5
+      },
+      "displayCenter": {
+        "x": 350.5,
+        "y": 969.75
+      }
+    },
+    {
+      "line": 3,
+      "filename": "02_horizontal.png",
+      "angleDeg": 0,
+      "cabinetCenterPx": {
+        "x": 595,
+        "y": 498.5
+      },
+      "displayCenter": {
+        "x": 350.5,
+        "y": 1039.25
+      }
+    },
+    {
+      "line": 4,
+      "filename": "02_diagonal.png",
+      "angleDeg": 26.158704943768956,
+      "cabinetCenterPx": {
+        "x": 595,
+        "y": 359.5
+      },
+      "displayCenter": {
+        "x": 350.5,
+        "y": 969.75
+      }
+    },
+    {
+      "line": 5,
+      "filename": "02_diagonal.png",
+      "angleDeg": -26.158704943768956,
+      "cabinetCenterPx": {
+        "x": 595,
+        "y": 359.5
+      },
+      "displayCenter": {
+        "x": 350.5,
+        "y": 969.75
+      }
+    }
+  ]
+}

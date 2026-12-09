@@ -1,0 +1,48 @@
+{
+  "units": "asset_px",
+  "origin": "top-left",
+  "assetSize": [
+    1360,
+    184
+  ],
+  "displaySize": [
+    680,
+    92
+  ],
+  "displayCenter": {
+    "x": 360,
+    "y": 806
+  },
+  "chargeMeter": {
+    "x": 480,
+    "y": 72,
+    "w": 360,
+    "h": 40
+  },
+  "lampCenters": [
+    {
+      "x": 980,
+      "y": 94
+    },
+    {
+      "x": 1036,
+      "y": 94
+    },
+    {
+      "x": 1092,
+      "y": 94
+    }
+  ],
+  "iconAndTextSafeRect": {
+    "x": 70,
+    "y": 47,
+    "w": 350,
+    "h": 76
+  },
+  "statusTextSafeRect": {
+    "x": 1140,
+    "y": 47,
+    "w": 164,
+    "h": 76
+  }
+}

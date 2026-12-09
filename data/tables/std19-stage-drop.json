@@ -1,0 +1,86 @@
+{
+ "table": "關卡過關掉落表",
+ "std_no": [
+  19
+ ],
+ "note": "每次過關都給（沒有首通加成，is_first_clear=false）；頭目另掉招募卡 1 張",
+ "rows": [
+  {
+   "drop_group_id": "stage_clear",
+   "item_id": "supply-coin",
+   "count": 600,
+   "weight": 100,
+   "is_first_clear": false
+  },
+  {
+   "drop_group_id": "stage_clear",
+   "item_id": "training-manual",
+   "count": 5,
+   "weight": 100,
+   "is_first_clear": false
+  },
+  {
+   "drop_group_id": "stage_clear",
+   "item_id": "salvage-gear",
+   "count": 6,
+   "weight": 100,
+   "is_first_clear": false
+  },
+  {
+   "drop_group_id": "stage_clear",
+   "item_id": "badge-bronze",
+   "count": 2,
+   "weight": 100,
+   "is_first_clear": false
+  },
+  {
+   "drop_group_id": "stage_clear",
+   "item_id": "badge-silver",
+   "count": 1,
+   "weight": 100,
+   "is_first_clear": false
+  },
+  {
+   "drop_group_id": "stage_clear_final",
+   "item_id": "supply-coin",
+   "count": 600,
+   "weight": 100,
+   "is_first_clear": false
+  },
+  {
+   "drop_group_id": "stage_clear_final",
+   "item_id": "training-manual",
+   "count": 5,
+   "weight": 100,
+   "is_first_clear": false
+  },
+  {
+   "drop_group_id": "stage_clear_final",
+   "item_id": "salvage-gear",
+   "count": 6,
+   "weight": 100,
+   "is_first_clear": false
+  },
+  {
+   "drop_group_id": "stage_clear_final",
+   "item_id": "badge-gold",
+   "count": 2,
+   "weight": 100,
+   "is_first_clear": false
+  },
+  {
+   "drop_group_id": "stage_clear_final",
+   "item_id": "badge-platinum",
+   "count": 2,
+   "weight": 100,
+   "is_first_clear": false
+  },
+  {
+   "drop_group_id": "boss_kill",
+   "item_id": "recruit-card",
+   "count": 1,
+   "weight": 100,
+   "is_first_clear": false
+  }
+ ]
+}

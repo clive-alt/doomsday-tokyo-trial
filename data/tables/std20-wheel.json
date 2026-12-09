@@ -1,0 +1,145 @@
+{
+ "table": "轉輪事件與補給權重表",
+ "std_no": [
+  20
+ ],
+ "note": "每轉抽 1 次（roll_count=1），可重複",
+ "rows": [
+  {
+   "id": "weapon_drop",
+   "pool": "wheel_event",
+   "name": "武器空投",
+   "weight": 12,
+   "roll_count": 1,
+   "allow_duplicate": true
+  },
+  {
+   "id": "ammo_frenzy",
+   "pool": "wheel_event",
+   "name": "彈藥狂潮",
+   "weight": 12,
+   "roll_count": 1,
+   "allow_duplicate": true
+  },
+  {
+   "id": "turbo_dash",
+   "pool": "wheel_event",
+   "name": "渦輪衝刺",
+   "weight": 14,
+   "roll_count": 1,
+   "allow_duplicate": true
+  },
+  {
+   "id": "nitro_kick",
+   "pool": "wheel_event",
+   "name": "氮氣小噴",
+   "weight": 10,
+   "roll_count": 1,
+   "allow_duplicate": true
+  },
+  {
+   "id": "medkit",
+   "pool": "wheel_event",
+   "name": "急救箱",
+   "weight": 10,
+   "roll_count": 1,
+   "allow_duplicate": true
+  },
+  {
+   "id": "airstrike",
+   "pool": "wheel_event",
+   "name": "戰機轟炸",
+   "weight": 6,
+   "roll_count": 1,
+   "allow_duplicate": true
+  },
+  {
+   "id": "reinforcement",
+   "pool": "wheel_event",
+   "name": "空降援軍",
+   "weight": 8,
+   "roll_count": 1,
+   "allow_duplicate": true
+  },
+  {
+   "id": "gacha_ticket",
+   "pool": "wheel_event",
+   "name": "倖存者抽卡券",
+   "weight": 8,
+   "roll_count": 1,
+   "allow_duplicate": true
+  },
+  {
+   "id": "zombie_dance",
+   "pool": "wheel_event",
+   "name": "殭屍集體跳舞",
+   "weight": 6,
+   "roll_count": 1,
+   "allow_duplicate": true
+  },
+  {
+   "id": "expired_can",
+   "pool": "wheel_event",
+   "name": "過期神祕罐頭",
+   "weight": 6,
+   "roll_count": 1,
+   "allow_duplicate": true
+  },
+  {
+   "id": "spin_idle",
+   "pool": "wheel_event",
+   "name": "空轉",
+   "weight": 22,
+   "roll_count": 1,
+   "allow_duplicate": true
+  },
+  {
+   "id": "empty_can",
+   "pool": "wheel_event",
+   "name": "踩到空罐頭",
+   "weight": 18,
+   "roll_count": 1,
+   "allow_duplicate": true
+  },
+  {
+   "id": "ammo_crate",
+   "pool": "milestone_supply",
+   "name": "穿甲彈藥箱",
+   "weight": 10,
+   "roll_count": 1,
+   "allow_duplicate": true
+  },
+  {
+   "id": "trigger_mod",
+   "pool": "milestone_supply",
+   "name": "連發扳機改裝",
+   "weight": 10,
+   "roll_count": 1,
+   "allow_duplicate": true
+  },
+  {
+   "id": "engine_tune",
+   "pool": "milestone_supply",
+   "name": "引擎調校",
+   "weight": 8,
+   "roll_count": 1,
+   "allow_duplicate": true
+  },
+  {
+   "id": "armor_plate",
+   "pool": "milestone_supply",
+   "name": "鐵板裝甲",
+   "weight": 8,
+   "roll_count": 1,
+   "allow_duplicate": true
+  },
+  {
+   "id": "big_medkit",
+   "pool": "milestone_supply",
+   "name": "大急救包",
+   "weight": 6,
+   "roll_count": 1,
+   "allow_duplicate": true
+  }
+ ]
+}

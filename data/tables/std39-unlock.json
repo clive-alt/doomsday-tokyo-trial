@@ -1,0 +1,104 @@
+{
+ "table": "功能解鎖條件表",
+ "std_no": [
+  39
+ ],
+ "note": "依現行程式；營地功能進營地即開",
+ "rows": [
+  {
+   "system_feature_id": "camp",
+   "unlock_condition_type": "tutorial_done",
+   "value": "序章結束"
+  },
+  {
+   "system_feature_id": "team",
+   "unlock_condition_type": "enter_camp",
+   "value": "進營地"
+  },
+  {
+   "system_feature_id": "recruit",
+   "unlock_condition_type": "enter_camp",
+   "value": "進營地"
+  },
+  {
+   "system_feature_id": "bag",
+   "unlock_condition_type": "enter_camp",
+   "value": "進營地"
+  },
+  {
+   "system_feature_id": "shop",
+   "unlock_condition_type": "enter_camp",
+   "value": "進營地"
+  },
+  {
+   "system_feature_id": "weekly",
+   "unlock_condition_type": "enter_camp",
+   "value": "進營地"
+  },
+  {
+   "system_feature_id": "patrol",
+   "unlock_condition_type": "enter_camp",
+   "value": "進營地"
+  },
+  {
+   "system_feature_id": "stage.shibuya-crossing",
+   "unlock_condition_type": "stage_star",
+   "value": "shibuya-approach≥1星"
+  },
+  {
+   "system_feature_id": "stage.shinjuku-approach",
+   "unlock_condition_type": "stage_star",
+   "value": "shibuya-crossing≥1星"
+  },
+  {
+   "system_feature_id": "stage.shinjuku-gate",
+   "unlock_condition_type": "stage_star",
+   "value": "shinjuku-approach≥1星"
+  },
+  {
+   "system_feature_id": "stage.akihabara-approach",
+   "unlock_condition_type": "stage_star",
+   "value": "shinjuku-gate≥1星"
+  },
+  {
+   "system_feature_id": "stage.akihabara-arcade",
+   "unlock_condition_type": "stage_star",
+   "value": "akihabara-approach≥1星"
+  },
+  {
+   "system_feature_id": "stage.asakusa-approach",
+   "unlock_condition_type": "stage_star",
+   "value": "akihabara-arcade≥1星"
+  },
+  {
+   "system_feature_id": "stage.asakusa-kaminarimon",
+   "unlock_condition_type": "stage_star",
+   "value": "asakusa-approach≥1星"
+  },
+  {
+   "system_feature_id": "stage.skytree-approach",
+   "unlock_condition_type": "stage_star",
+   "value": "asakusa-kaminarimon≥1星"
+  },
+  {
+   "system_feature_id": "stage.skytree-plaza",
+   "unlock_condition_type": "stage_star",
+   "value": "skytree-approach≥1星"
+  },
+  {
+   "system_feature_id": "auto_skill",
+   "unlock_condition_type": "manual_once",
+   "value": "手動放過一次技能"
+  },
+  {
+   "system_feature_id": "auto_reel",
+   "unlock_condition_type": "manual_once",
+   "value": "手動轉過一次轉輪"
+  },
+  {
+   "system_feature_id": "level_break",
+   "unlock_condition_type": "level",
+   "value": "每 20 級"
+  }
+ ]
+}

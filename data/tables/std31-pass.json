@@ -1,0 +1,177 @@
+{
+ "table": "月卡／終身卡／成長基金表（企劃）",
+ "std_no": [
+  31
+ ],
+ "note": "企劃稿-未實裝（Codex 起草，12/09 製作人定案，遊戲尚未實作）",
+ "rows": [
+  {
+   "pass_type": "monthly",
+   "price_usd": 4.99,
+   "instant_award": [
+    {
+     "item_id": "diamonds",
+     "count": 100
+    }
+   ],
+   "daily_award": [
+    {
+     "item_id": "diamonds",
+     "count": 20
+    }
+   ],
+   "days": 30,
+   "total_value": {
+    "item_id": "diamonds",
+    "count": 700
+   },
+   "milestone_awards": [],
+   "payment_enabled": false,
+   "status": "企劃稿-未實裝",
+   "note": "試驗值／未實裝。一次購買覆蓋 30 個領取日。購買當天為第 1 天，未在當日領取即失效；候選方案無自動續訂。"
+  },
+  {
+   "pass_type": "lifetime",
+   "price_usd": 24.99,
+   "instant_award": [
+    {
+     "item_id": "diamonds",
+     "count": 300
+    }
+   ],
+   "daily_award": [
+    {
+     "item_id": "diamonds",
+     "count": 10
+    }
+   ],
+   "days": null,
+   "total_value": {
+    "item_id": "diamonds",
+    "count": null,
+    "unbounded": true,
+    "count_at_365_claims": 3950
+   },
+   "milestone_awards": [],
+   "payment_enabled": false,
+   "status": "企劃稿-未實裝",
+   "note": "12/09 製作人定案：每日 4→10 鑽。一次購買、無到期；購買當天可領第一份，漏領不補。365 個可領日都領時共 3,950 鑽。"
+  },
+  {
+   "pass_type": "growth_fund",
+   "price_usd": 9.99,
+   "instant_award": [],
+   "daily_award": [],
+   "days": null,
+   "total_value": {
+    "item_id": "diamonds",
+    "count": 1100
+   },
+   "milestone_awards": [
+    {
+     "stage_id": "shibuya-approach",
+     "minimum_best_stars": 1,
+     "award": [
+      {
+       "item_id": "diamonds",
+       "count": 110
+      }
+     ]
+    },
+    {
+     "stage_id": "shibuya-crossing",
+     "minimum_best_stars": 1,
+     "award": [
+      {
+       "item_id": "diamonds",
+       "count": 110
+      }
+     ]
+    },
+    {
+     "stage_id": "shinjuku-approach",
+     "minimum_best_stars": 1,
+     "award": [
+      {
+       "item_id": "diamonds",
+       "count": 110
+      }
+     ]
+    },
+    {
+     "stage_id": "shinjuku-gate",
+     "minimum_best_stars": 1,
+     "award": [
+      {
+       "item_id": "diamonds",
+       "count": 110
+      }
+     ]
+    },
+    {
+     "stage_id": "akihabara-approach",
+     "minimum_best_stars": 1,
+     "award": [
+      {
+       "item_id": "diamonds",
+       "count": 110
+      }
+     ]
+    },
+    {
+     "stage_id": "akihabara-arcade",
+     "minimum_best_stars": 1,
+     "award": [
+      {
+       "item_id": "diamonds",
+       "count": 110
+      }
+     ]
+    },
+    {
+     "stage_id": "asakusa-approach",
+     "minimum_best_stars": 1,
+     "award": [
+      {
+       "item_id": "diamonds",
+       "count": 110
+      }
+     ]
+    },
+    {
+     "stage_id": "asakusa-kaminarimon",
+     "minimum_best_stars": 1,
+     "award": [
+      {
+       "item_id": "diamonds",
+       "count": 110
+      }
+     ]
+    },
+    {
+     "stage_id": "skytree-approach",
+     "minimum_best_stars": 1,
+     "award": [
+      {
+       "item_id": "diamonds",
+       "count": 110
+      }
+     ]
+    },
+    {
+     "stage_id": "skytree-plaza",
+     "minimum_best_stars": 1,
+     "award": [
+      {
+       "item_id": "diamonds",
+       "count": 110
+      }
+     ]
+    }
+   ],
+   "payment_enabled": false,
+   "status": "企劃稿-未實裝",
+   "note": "12/09 製作人定案：改十關，每關首次 ≥1 星領 110 鑽，總量 1,100 不變；購買前已通關的關卡可補領。"
+  }
+ ]
+}

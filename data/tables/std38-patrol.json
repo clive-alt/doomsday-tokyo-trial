@@ -1,0 +1,177 @@
+{
+ "table": "巡防哨站產出表",
+ "std_no": [
+  38
+ ],
+ "note": "現況：巡防角色每 every 輪產 1 份道具；離線上限與每分鐘換算見 Codex 企劃稿 std-38-afk（未實裝）",
+ "rows": [
+  {
+   "role": "chef",
+   "name": "加菜備餐",
+   "item_id": "canned-ration",
+   "every_rounds": 8,
+   "afk_rate_per_min": 0,
+   "max_afk_hours": 0
+  },
+  {
+   "role": "arcade-geek",
+   "name": "撿零件的眼光",
+   "item_id": "salvage-gear",
+   "every_rounds": 12,
+   "afk_rate_per_min": 0,
+   "max_afk_hours": 0
+  },
+  {
+   "role": "baseball-student",
+   "name": "社團急救包",
+   "item_id": "medkit",
+   "every_rounds": 14,
+   "afk_rate_per_min": 0,
+   "max_afk_hours": 0
+  },
+  {
+   "role": "stage-lighting-technician",
+   "name": "拆燈具零件",
+   "item_id": "salvage-gear",
+   "every_rounds": 10,
+   "afk_rate_per_min": 0,
+   "max_afk_hours": 0
+  },
+  {
+   "role": "weather-observer",
+   "name": "看天收補給",
+   "item_id": "canned-ration",
+   "every_rounds": 12,
+   "afk_rate_per_min": 0,
+   "max_afk_hours": 0
+  },
+  {
+   "role": "courier",
+   "name": "順路帶貨",
+   "item_id": "canned-ration",
+   "every_rounds": 10,
+   "afk_rate_per_min": 0,
+   "max_afk_hours": 0
+  },
+  {
+   "role": "florist",
+   "name": "花草包紮",
+   "item_id": "medkit",
+   "every_rounds": 12,
+   "afk_rate_per_min": 0,
+   "max_afk_hours": 0
+  },
+  {
+   "role": "metro-technician",
+   "name": "地鐵拆零件",
+   "item_id": "salvage-gear",
+   "every_rounds": 9,
+   "afk_rate_per_min": 0,
+   "max_afk_hours": 0
+  },
+  {
+   "role": "sound-dj",
+   "name": "夜間電台募集",
+   "item_id": "canned-ration",
+   "every_rounds": 12,
+   "afk_rate_per_min": 0,
+   "max_afk_hours": 0
+  },
+  {
+   "role": "rescue-medic",
+   "name": "營地診療",
+   "item_id": "medkit",
+   "every_rounds": 8,
+   "afk_rate_per_min": 0,
+   "max_afk_hours": 0
+  },
+  {
+   "role": "herbalist",
+   "name": "熬藥",
+   "item_id": "medkit",
+   "every_rounds": 10,
+   "afk_rate_per_min": 0,
+   "max_afk_hours": 0
+  },
+  {
+   "role": "plumber",
+   "name": "修管剩料",
+   "item_id": "salvage-gear",
+   "every_rounds": 10,
+   "afk_rate_per_min": 0,
+   "max_afk_hours": 0
+  },
+  {
+   "role": "traffic-officer",
+   "name": "路口巡守",
+   "item_id": "salvage-gear",
+   "every_rounds": 12,
+   "afk_rate_per_min": 0,
+   "max_afk_hours": 0
+  },
+  {
+   "role": "lion-dancer",
+   "name": "舞獅募糧",
+   "item_id": "canned-ration",
+   "every_rounds": 10,
+   "afk_rate_per_min": 0,
+   "max_afk_hours": 0
+  },
+  {
+   "role": "convenience-clerk",
+   "name": "便利店補貨",
+   "item_id": "canned-ration",
+   "every_rounds": 8,
+   "afk_rate_per_min": 0,
+   "max_afk_hours": 0
+  },
+  {
+   "role": "sanitation",
+   "name": "清運回收",
+   "item_id": "salvage-gear",
+   "every_rounds": 8,
+   "afk_rate_per_min": 0,
+   "max_afk_hours": 0
+  },
+  {
+   "role": "postal-clerk",
+   "name": "收包裹",
+   "item_id": "medkit",
+   "every_rounds": 12,
+   "afk_rate_per_min": 0,
+   "max_afk_hours": 0
+  },
+  {
+   "role": "community-gardener",
+   "name": "菜園收成",
+   "item_id": "canned-ration",
+   "every_rounds": 9,
+   "afk_rate_per_min": 0,
+   "max_afk_hours": 0
+  },
+  {
+   "role": "toy-repairer",
+   "name": "拆玩具零件",
+   "item_id": "salvage-gear",
+   "every_rounds": 11,
+   "afk_rate_per_min": 0,
+   "max_afk_hours": 0
+  },
+  {
+   "role": "ice-shop-owner",
+   "name": "冰品補給",
+   "item_id": "canned-ration",
+   "every_rounds": 12,
+   "afk_rate_per_min": 0,
+   "max_afk_hours": 0
+  },
+  {
+   "role": "market-fruit-vendor",
+   "name": "水果攤",
+   "item_id": "canned-ration",
+   "every_rounds": 10,
+   "afk_rate_per_min": 0,
+   "max_afk_hours": 0
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "table": "東京十關配置表",
+ "std_no": [
+  14
+ ],
+ "note": "不耗體力（stamina_cost=0）；每關 5 分鐘、三星評分；wave_ids＝場地波數×普通怪比例",
+ "rows": [
+  {
+   "stage_id": "shibuya-approach",
+   "chapter_id": "tokyo",
+   "number": 1,
+   "name": "澀谷站前撤離",
+   "rank": "approach",
+   "target_id": "tokyo_elite_shibuya",
+   "wave_ids": "5x[walker:75,runner:20,brute:5]",
+   "waves": 5,
+   "stamina_cost": 0,
+   "time_limit_s": 300,
+   "unlock": "無"
+  },
+  {
+   "stage_id": "shibuya-crossing",
+   "chapter_id": "tokyo",
+   "number": 2,
+   "name": "澀谷十字路口",
+   "rank": "mini",
+   "target_id": "tokyo_shibuya",
+   "wave_ids": "5x[walker:65,runner:30,brute:5]",
+   "waves": 5,
+   "stamina_cost": 0,
+   "time_limit_s": 300,
+   "unlock": "前一關 ≥1 星"
+  },
+  {
+   "stage_id": "shinjuku-approach",
+   "chapter_id": "tokyo",
+   "number": 3,
+   "name": "新宿東口霓虹巷",
+   "rank": "approach",
+   "target_id": "tokyo_elite_shinjuku",
+   "wave_ids": "6x[walker:45,runner:50,brute:5]",
+   "waves": 6,
+   "stamina_cost": 0,
+   "time_limit_s": 300,
+   "unlock": "前一關 ≥1 星"
+  },
+  {
+   "stage_id": "shinjuku-gate",
+   "chapter_id": "tokyo",
+   "number": 4,
+   "name": "新宿歌舞伎町",
+   "rank": "mini",
+   "target_id": "tokyo_shinjuku",
+   "wave_ids": "6x[walker:45,runner:45,brute:10]",
+   "waves": 6,
+   "stamina_cost": 0,
+   "time_limit_s": 300,
+   "unlock": "前一關 ≥1 星"
+  },
+  {
+   "stage_id": "akihabara-approach",
+   "chapter_id": "tokyo",
+   "number": 5,
+   "name": "秋葉原中央通電器街",
+   "rank": "approach",
+   "target_id": "tokyo_elite_akihabara",
+   "wave_ids": "6x[walker:50,runner:37,brute:13]",
+   "waves": 6,
+   "stamina_cost": 0,
+   "time_limit_s": 300,
+   "unlock": "前一關 ≥1 星"
+  },
+  {
+   "stage_id": "akihabara-arcade",
+   "chapter_id": "tokyo",
+   "number": 6,
+   "name": "秋葉原電器街",
+   "rank": "mini",
+   "target_id": "tokyo_akihabara",
+   "wave_ids": "6x[walker:50,runner:35,brute:15]",
+   "waves": 6,
+   "stamina_cost": 0,
+   "time_limit_s": 300,
+   "unlock": "前一關 ≥1 星"
+  },
+  {
+   "stage_id": "asakusa-approach",
+   "chapter_id": "tokyo",
+   "number": 7,
+   "name": "淺草仲見世通",
+   "rank": "approach",
+   "target_id": "tokyo_elite_asakusa",
+   "wave_ids": "7x[walker:50,runner:20,brute:30]",
+   "waves": 7,
+   "stamina_cost": 0,
+   "time_limit_s": 300,
+   "unlock": "前一關 ≥1 星"
+  },
+  {
+   "stage_id": "asakusa-kaminarimon",
+   "chapter_id": "tokyo",
+   "number": 8,
+   "name": "淺草雷門",
+   "rank": "mini",
+   "target_id": "tokyo_asakusa",
+   "wave_ids": "7x[walker:55,runner:15,brute:30]",
+   "waves": 7,
+   "stamina_cost": 0,
+   "time_limit_s": 300,
+   "unlock": "前一關 ≥1 星"
+  },
+  {
+   "stage_id": "skytree-approach",
+   "chapter_id": "tokyo",
+   "number": 9,
+   "name": "東京晴空塔下接近路",
+   "rank": "approach",
+   "target_id": "tokyo_elite_skytree",
+   "wave_ids": "7x[walker:40,runner:34,brute:26]",
+   "waves": 7,
+   "stamina_cost": 0,
+   "time_limit_s": 300,
+   "unlock": "前一關 ≥1 星"
+  },
+  {
+   "stage_id": "skytree-plaza",
+   "chapter_id": "tokyo",
+   "number": 10,
+   "name": "東京晴空塔",
+   "rank": "final",
+   "target_id": "tokyo_skytree",
+   "wave_ids": "7x[walker:42,runner:33,brute:25]",
+   "waves": 7,
+   "stamina_cost": 0,
+   "time_limit_s": 300,
+   "unlock": "前一關 ≥1 星"
+  }
+ ]
+}

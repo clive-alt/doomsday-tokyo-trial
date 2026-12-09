@@ -1,0 +1,41 @@
+{
+ "table": "貨幣表",
+ "std_no": [
+  25
+ ],
+ "note": "hard_cap=0 表示程式未設上限；鑽石目前只有測試發放，沒有付款入口",
+ "rows": [
+  {
+   "currency_id": "diamond",
+   "name": "鑽石",
+   "currency_type": "premium",
+   "hard_cap": 0,
+   "source": "測試發放 300",
+   "sink": "抽卡、指定招募券"
+  },
+  {
+   "currency_id": "alien-crystal",
+   "name": "外星結晶",
+   "currency_type": "battle",
+   "hard_cap": 0,
+   "source": "戰鬥掉落、七日登入",
+   "sink": "手動轉輪"
+  },
+  {
+   "currency_id": "supply-coin",
+   "name": "物資券",
+   "currency_type": "soft",
+   "hard_cap": 0,
+   "source": "過關、抽卡道具",
+   "sink": "升級、裝備"
+  },
+  {
+   "currency_id": "target-ticket",
+   "name": "指定招募券",
+   "currency_type": "ticket",
+   "hard_cap": 0,
+   "source": "商城（鑽石）",
+   "sink": "指定池"
+  }
+ ]
+}

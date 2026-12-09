@@ -1,0 +1,676 @@
+{
+  "workOrder": "ART-1209-UIV2",
+  "project": "末日轉輪：倖存者小隊",
+  "imageSource": "built-in imagegen",
+  "deliveryOrder": [
+    1,
+    4,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "coordinateConventions": {
+    "origin": "top-left",
+    "assetUnits": "px",
+    "gameCanvas": [
+      720,
+      1280
+    ]
+  },
+  "items": [
+    {
+      "item": 1,
+      "files": [
+        {
+          "filename": "01_preview.png",
+          "width": 1228,
+          "height": 740,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "item": 1
+        },
+        {
+          "filename": "01_cabinet.png",
+          "width": 1228,
+          "height": 740,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "item": 1,
+          "displaySize": [
+            614,
+            370
+          ]
+        },
+        {
+          "filename": "01_lever.png",
+          "width": 1228,
+          "height": 740,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "item": 1,
+          "pivotPx": [
+            1106,
+            530
+          ]
+        },
+        {
+          "filename": "01_windows.json",
+          "width": null,
+          "height": null,
+          "transparent": null,
+          "item": 1,
+          "windowData": true
+        }
+      ],
+      "notes": [],
+      "windowData": "01_windows.json",
+      "generationPrompt": "Create production sprite for original game Doomsday Reels, UI asset 01. Attached existing one-row shell is the exact visual reference: match its hand-painted illustrated mobile game chunky near-black outlines, warm grubby bronze channels, distressed vermilion-red heavy metal case, golden round bulbs, right-hand lime-green spherical lever, and lively bevels. Create ONE front-on taller slot machine with three parallel identical open rectangular apertures, no slot symbols. Single lever ONLY, on the right, in the lower-right with base aligned with cabinet bottom, similarly placed to existing machine; lime knob to right of the lowest two rows. High-quality matching illustration. Intended final canvas ratio 1228:740. Composition: housing fills entire canvas, transparent outside. Camera orthographic. Three open vertical apertures side-by-side, equally spaced, with straight sides for 3 stacked software symbols per aperture, do not draw any horizontal separators across an aperture. Apertures run about 72% of machine height. Narrow left bezel has room for three tiny blank line badges level with the three implied symbol rows. Four corners have just tiny blank sockets for diagonal marks. No lettering, digits, arrows, glyphs, extraneous art, or decorative foreground. Real transparent background, and transparent apertures. Make lever visually connected to the housing by a narrow dark mount and keep all parts in canvas. One isolated cutout asset."
+    },
+    {
+      "item": 2,
+      "files": [
+        {
+          "filename": "02_preview.png",
+          "width": 1228,
+          "height": 740,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            253
+          ],
+          "item": 2
+        },
+        {
+          "filename": "02_horizontal.png",
+          "width": 1120,
+          "height": 48,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            207
+          ],
+          "item": 2,
+          "displaySize": [
+            560,
+            24
+          ]
+        },
+        {
+          "filename": "02_diagonal.png",
+          "width": 1200,
+          "height": 48,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            207
+          ],
+          "item": 2,
+          "displaySize": [
+            600,
+            24
+          ]
+        },
+        {
+          "filename": "02_placement.json",
+          "width": null,
+          "height": null,
+          "transparent": null,
+          "item": 2
+        }
+      ],
+      "notes": [],
+      "placement": "02_placement.json",
+      "generationPrompt": "Produce one isolated 2D sprite of a perfectly straight, horizontal warm gold casino winning payline, for this illustrated mobile game UI (reference existing slot-machine asset, use golden yellow-orange bulb glow colors). Center at half the canvas width and height. The beam is very thin and extremely long, about 24:1, faintly tapered only at the two ends, sharp golden-white core and translucent amber feathered halo. Avoid separate motes, round flares, major bumps or diagonal lines. It overlays a row of symbols, so it must stay very thin and softly transparent. Use an alpha channel, fully transparent exterior, no background or checkerboard, no letters or glyphs. Output wide landscape, lonely narrow beam spanning the central 95% of width with generous empty transparent space above and below to be cropped."
+    },
+    {
+      "item": 3,
+      "files": [
+        {
+          "filename": "03_preview.png",
+          "width": 1440,
+          "height": 840,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "item": 3
+        },
+        {
+          "filename": "03_halo.png",
+          "width": 1440,
+          "height": 840,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            254
+          ],
+          "item": 3
+        },
+        {
+          "filename": "03_sweep.png",
+          "width": 1440,
+          "height": 840,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "item": 3
+        },
+        {
+          "filename": "03_sparks.png",
+          "width": 1440,
+          "height": 840,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            254
+          ],
+          "item": 3
+        },
+        {
+          "filename": "03_frame_01.png",
+          "width": 1440,
+          "height": 840,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            220
+          ],
+          "item": 3,
+          "displaySize": [
+            720,
+            420
+          ]
+        },
+        {
+          "filename": "03_frame_02.png",
+          "width": 1440,
+          "height": 840,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "item": 3,
+          "displaySize": [
+            720,
+            420
+          ]
+        },
+        {
+          "filename": "03_frame_03.png",
+          "width": 1440,
+          "height": 840,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "item": 3,
+          "displaySize": [
+            720,
+            420
+          ]
+        },
+        {
+          "filename": "03_frame_04.png",
+          "width": 1440,
+          "height": 840,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "item": 3,
+          "displaySize": [
+            720,
+            420
+          ]
+        },
+        {
+          "filename": "03_frame_05.png",
+          "width": 1440,
+          "height": 840,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            254
+          ],
+          "item": 3,
+          "displaySize": [
+            720,
+            420
+          ]
+        },
+        {
+          "filename": "03_frame_06.png",
+          "width": 1440,
+          "height": 840,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            247
+          ],
+          "item": 3,
+          "displaySize": [
+            720,
+            420
+          ]
+        },
+        {
+          "filename": "03_frame_07.png",
+          "width": 1440,
+          "height": 840,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            213
+          ],
+          "item": 3,
+          "displaySize": [
+            720,
+            420
+          ]
+        },
+        {
+          "filename": "03_frame_08.png",
+          "width": 1440,
+          "height": 840,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            159
+          ],
+          "item": 3,
+          "displaySize": [
+            720,
+            420
+          ]
+        },
+        {
+          "filename": "03_frame_09.png",
+          "width": 1440,
+          "height": 840,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            94
+          ],
+          "item": 3,
+          "displaySize": [
+            720,
+            420
+          ]
+        },
+        {
+          "filename": "03_frame_10.png",
+          "width": 1440,
+          "height": 840,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            35
+          ],
+          "item": 3,
+          "displaySize": [
+            720,
+            420
+          ]
+        },
+        {
+          "filename": "03_animation.json",
+          "width": null,
+          "height": null,
+          "transparent": null,
+          "item": 3
+        }
+      ],
+      "notes": [],
+      "animation": "03_animation.json",
+      "generationPrompt": "Create a production sprite sheet of THREE isolated golden VFX INGREDIENTS on an actual transparent background, for a diagonal jackpot in an original illustrated post-apocalyptic arcade game. Source image is palette and brushwork reference only. Sheet with three non-overlapping equally tall horizontal bands, large clear transparent gutters and margins. Top third: one wide pale-yellow gold radial impact halo with sharp asymmetric hand-inked rays, amber bloom and transparent fading tips, blank transparent middle for UI overlay; emphatic, wide composition. Middle third: one long narrow nearly horizontal sweep of warm white-gold flame energy with two smaller parallel trails, clean silhouette, no halo ring, thin left end and tapered right, its own transparent cutout. Bottom third: wide gently elliptical spread of small radiant angular hand-drawn golden sparks, amber dust and tiny white stars, each detached, leave center quiet. Warm casino bulb yellow, hand-crafted comic sprite VFX. No frame or props. Do not draw any letters, numbers, or symbols resembling words. Canvas landscape approx 3:2. Each ingredient fully contained in its band, independent of others."
+    },
+    {
+      "item": 4,
+      "files": [
+        {
+          "filename": "04_preview.png",
+          "width": 1360,
+          "height": 392,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "item": 4
+        },
+        {
+          "filename": "04_normal.png",
+          "width": 1360,
+          "height": 184,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "item": 4,
+          "displaySize": [
+            680,
+            92
+          ]
+        },
+        {
+          "filename": "04_charged.png",
+          "width": 1360,
+          "height": 184,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "item": 4,
+          "displaySize": [
+            680,
+            92
+          ]
+        },
+        {
+          "filename": "04_layout.json",
+          "width": null,
+          "height": null,
+          "transparent": null,
+          "item": 4
+        }
+      ],
+      "notes": [],
+      "layout": "04_layout.json",
+      "generationPrompt": "Create a tightly matching clean production sprite sheet for original mobile game Doomsday Reels, asset 04. Reference 1 is exact illustrated bevel, acid lime paint, thick near-black ink lines, pitted stippling and yellow-black hazard stripe. Ref 2 is character of rusty red machine edges and amber bulbs. Two precisely matching states of a single extremely wide short 7.39:1 button, straight-on orthographic, stacked with a big transparent gutter. Both use same silhouette and details: inset dim warm industrial horizontal progress trough around x=48.5% (interior ratio 9:1, measures 26.5% canvas width by 21.7% button height), three tiny amber lamp sockets centered at 72%, 76%, 80% of width equally spaced, empty lime space in the leftmost 30% for software overlay and also empty lime space to right of lamps. Left blank, no icon. Top sprite normal, bottom sprite charged with sleek bright yellow/lime luminous outline and three brighter tiny light bulbs, same width and height as normal. Compact edge hazard stripe matching graphics on reference. Design strictly 2D with short vertical height, no shallow perspective. Both sprites fully contained, genuinely transparent exterior. No text, no numbers, no logos, no captions."
+    },
+    {
+      "item": 5,
+      "files": [
+        {
+          "filename": "05_preview.png",
+          "width": 750,
+          "height": 1068,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "item": 5
+        },
+        {
+          "filename": "05_panel.png",
+          "width": 750,
+          "height": 1000,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "item": 5,
+          "nineSlice": "05_nine_slice.json"
+        },
+        {
+          "filename": "05_top_light.png",
+          "width": 98,
+          "height": 74,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "item": 5
+        },
+        {
+          "filename": "05_title_plate.png",
+          "width": 382,
+          "height": 80,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "item": 5
+        },
+        {
+          "filename": "05_nine_slice.json",
+          "width": null,
+          "height": null,
+          "transparent": null,
+          "item": 5,
+          "nineSliceData": true
+        }
+      ],
+      "notes": [],
+      "nineSlice": "05_nine_slice.json",
+      "generationPrompt": "Game production sprite atlas #05 with 3 independent no-text layers on ACTUAL transparency, reference 1 shop-panel for specific distressed chunky hand-painted black-outlined metal edges, reference 2 metal-title for amber lamp and red title plate. Top / dominant region 75%: tall upright rectangle repair-machine 9-slice panel, target aspect 3:4. Very thin compact burnt-orange metal border with bolts contained in small bevel corners, completely straight quiet central edge runs, simple uninterrupted deep blue-TEAL screen (dark, even, tiny mesh texture) filling the interior. Corners positioned within only outer 6% of panel width and 5% of height, no extrusions or feet. Front-facing orthographic. Under the panel in the bottom quarter, side by side, two SEPARATE sprites: left small amber half-dome top beacon in a bronze cage and black gasket, right wide blank cream elongated metal nameplate with bolts on dark vermilion rusted outer edge, no lamp attached. Leave generous transparent gutter between panel and bottom pieces and between all sprites. All three silhouettes isolated via alpha cutouts. No words, glyphs, digits, screws in center, fancy reflections, or perspective."
+    },
+    {
+      "item": 6,
+      "files": [
+        {
+          "filename": "06_preview.png",
+          "width": 1288,
+          "height": 800,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "item": 6
+        },
+        {
+          "filename": "06_frame.png",
+          "width": 1288,
+          "height": 800,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "item": 6,
+          "displaySize": [
+            644,
+            400
+          ]
+        },
+        {
+          "filename": "06_backlight.png",
+          "width": 1288,
+          "height": 800,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            36
+          ],
+          "item": 6,
+          "displaySize": [
+            644,
+            400
+          ]
+        },
+        {
+          "filename": "06_windows.json",
+          "width": null,
+          "height": null,
+          "transparent": null,
+          "item": 6,
+          "windowData": true
+        }
+      ],
+      "notes": [
+        "獨立立繪框保留 584×366 顯示開口。背光為可疊在立繪上方的獨立元件。"
+      ],
+      "windowData": "06_windows.json",
+      "generationPrompt": "Create asset 06, a single front-facing landscape rectangular stage bezel for a big game character illustration. Transparent outside AND real fully transparent center. Attached ref is exact visual direction: hand-painted distressed burnt orange and dark red scrap metal, inked black edges, aged bronze bolts and bevel with dimensional chunky art. Narrow lightweight case geometry so the rectangular illustration remains unobstructed. Wide approx 1.61:1 outer ratio, inner rectangular aperture fills 90.7% of width and 91.5% of height. Narrow uniform top and bottom rails and slightly thicker side rails. Restrained teal-amber backlit inner edges for a stage ambience. Left upper corner discreet and unobstructed so game can later place rarity badge; no badge, no hanging sign, no integral titleplate. No glass tint or central fill. Orthographic with no perspective. Object fully contained with small clean outer margin. Make a precise front-on production UI single sprite, no captions, words or digits."
+    },
+    {
+      "item": 7,
+      "files": [
+        {
+          "filename": "07_preview.png",
+          "width": 750,
+          "height": 900,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            251
+          ],
+          "item": 7
+        },
+        {
+          "filename": "07_key_art.png",
+          "width": 750,
+          "height": 900,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            251
+          ],
+          "item": 7,
+          "fade": {
+            "fromY": 780,
+            "height": 120,
+            "backgroundColor": "#140c24"
+          }
+        },
+        {
+          "filename": "07_scene.png",
+          "width": 750,
+          "height": 900,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            253
+          ],
+          "item": 7
+        },
+        {
+          "filename": "07_trio.png",
+          "width": 750,
+          "height": 900,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "item": 7
+        },
+        {
+          "filename": "07_layered_composite.png",
+          "width": 750,
+          "height": 900,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "item": 7
+        }
+      ],
+      "notes": [
+        "主視覺與分層版為同一組角色的兩套構圖。分層版可由場景與三主角合成，元件共用 750×900 畫布，左上皆為 (0, 0)。",
+        "底部 120 px 漸隱，頁底色使用 #140c24。"
+      ],
+      "generationPrompt": {
+        "keyArt": "Production login key art #07 for the original game Doomsday Reels. IMPORTANT appearance reference 1 is the exact original chibi trio, use the exact same faces, outfits, colors, silhouette, and illustrated style. Exactly three teen/adult adventurers: LEFT stocky scruffy chef with backwards yellow baseball cap, white rolled-up sleeves, vivid red-orange chicken-drumstick-icon apron and teal pants; RIGHT baseball girl with high dark ponytail, raspberry-red and white baseball cap with simple white baseball symbol, teal-and-cream varsity jacket, dark pleated skirt, pink striped knee socks and golden bat; CENTER slightly shorter nerdy boy with round black glasses, dark tousled hair, lime-green and black headphones, dark magenta hoodie, cyan crossbody bag and olive shorts. All three face forward in 3/4 dynamic group portrait, expressions hopeful and determined. Match illustrated references' heavy dark ink, halftone comic paint, chibi scale, amber and coral rim light, sunset purple ruined Japanese shopping street. Reference 2 original scene/a02 gives street and full-body costumes. Reference 3 a01 establishes sunset environment. Reference 4 a03 palette amber-magenta shadows. Reference 5 prior login sets treatment but no interface frame, no nurse. Group staged just above bottom of image so the bottom 120 pixels of final 750x900 portrait are empty dark aubergine smoke, smoothly feathered to actual transparency (page background #140c24) below their feet. Tall portrait aspect 5:6, clear high-level grouping and a lived-in damaged city at sunset. Art reaches the left and right edges in the upper two thirds. Leave the lower title area blank. No words, typography, numbers, legends, layout furniture, gore, or watermarks anywhere.",
+        "scene": "#07 production scene plate behind character sprites for original game Doomsday Reels. Match supplied ruined Japanese shopping street original reference directly in visual style. Empty amber dusk post-apocalyptic shopping street framing a warm broken skyline in perspective, with inked dark purple silhouette edges, chunky hand-painted coral rubble, asphalt, rusty fixtures and amber sky. Subtle aubergine shadow gradient fills foreground to match #140c24, bottom 120 px of target final 750×900 has empty dark aubergine foreground, fading to true transparency on bottom edge. At focal center lower middle reserve open clean darker street space where three character cutouts will be added. No people, no text, no numbers, blank signage, no medallions, no UI, no panels. Upright 5:6 aspect composition. Artwork reaches horizontal edges above fade.",
+        "trio": "#07 production foreground layer for original Doomsday Reels login. Reference 1 (zoom) and 2 (original wide scene) depict exactly the characters and hand-painted game style. Draw the exact same chibi trio as one front-facing 3/4 heroic, full-body close group with all legs and shoes visible, in a single isolated compositing layer, transparent behind and between them, no floor, no shadows beyond the characters. Left stocky scruffy chef with backward yellow cap, white rolled sleeves, orange-red apron with pictogram of a drumstick, teal pants, and cooking tool. Center nerdy boy with round black glasses, tousled dark hair, chunky lime green headphones, plum hoodie, cyan crossbody bag and olive shorts. Right baseball girl with high dark ponytail and red-white baseball cap, teal cream varsity jacket, dark plaid pleated skirt, striped socks, lime shoes and yellow bat. Skillfully match their reference faces, proportions, thick dark outlines, warm amber and coral rim lighting and punchy arcade halftone texture. Exactly three characters total, no floating props, no missing arms or feet, no words, text, initials, numerals or interface, truly transparent everywhere around silhouettes. Landscape sprite, fills width."
+      }
+    },
+    {
+      "item": 8,
+      "status": "skipped",
+      "files": [],
+      "expectedSize": [
+        600,
+        220
+      ],
+      "notes": [
+        "規格 #8 要求中文字樣「末日轉輪」，與工單全部無文字的交件規則衝突。依指示記錄後跳過。"
+      ]
+    },
+    {
+      "item": 9,
+      "files": [
+        {
+          "filename": "09_preview.png",
+          "width": 320,
+          "height": 108,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "item": 9
+        },
+        {
+          "filename": "09_normal.png",
+          "width": 96,
+          "height": 96,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "item": 9,
+          "iconCenterPx": [
+            48,
+            48
+          ]
+        },
+        {
+          "filename": "09_pressed.png",
+          "width": 96,
+          "height": 96,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "item": 9,
+          "iconCenterPx": [
+            48,
+            48
+          ]
+        },
+        {
+          "filename": "09_disabled.png",
+          "width": 96,
+          "height": 96,
+          "transparent": true,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "item": 9,
+          "iconCenterPx": [
+            48,
+            48
+          ]
+        }
+      ],
+      "notes": [],
+      "generationPrompt": "Generate asset #09 production game UI sprites, an orthographic triptych of three states of the SAME circular game icon button base, each equal size and same footprint, centered across three equal-width columns on one horizontal atlas, generously separated by clean transparent gaps. These are empty mounts for runtime icons. Reference 1 exactly match thick hand-inked edges, pitted painted lime metal, halftone flecks, dark ring, small subtle yellow-black hazard trim. Reference 2 exactly match rust-red structural rim, bronze wear and post-apocalyptic arcade palette. Left normal state with scratched rust-red casing and clean blank readable lime-green face; middle pressed state same outline, face slightly recessed, deeper olive tones and tight shading; right disabled state exact same outline, muted low-saturation slate grey/olive center with well-defined dark rim, dim highlights. Circular silhouttes, perimeter decoration only, large simple quiet center. No built-in icon, emblems, lettering, clicks, hands, numbers, shadows outside the sprite, or captions. Actual alpha transparent around all three objects. Production pixel-fit for 96×96 each."
+    }
+  ],
+  "notes": [
+    "透明欄位在 PNG 代表有可見像素也有全透明像素。JSON 尺寸及透明欄位為 null。"
+  ]
+}

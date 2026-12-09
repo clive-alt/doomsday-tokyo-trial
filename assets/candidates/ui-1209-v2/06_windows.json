@@ -1,0 +1,31 @@
+{
+  "units": "asset_px",
+  "origin": "top-left",
+  "assetSize": [
+    1288,
+    800
+  ],
+  "displaySize": [
+    644,
+    400
+  ],
+  "displayAnchor": {
+    "x": 38,
+    "y": 212
+  },
+  "windows": [
+    {
+      "x": 60,
+      "y": 34,
+      "w": 1168,
+      "h": 732
+    }
+  ],
+  "rarityBadge": {
+    "x": 30,
+    "y": 16,
+    "w": 104,
+    "h": 104
+  },
+  "portraitOverlay": "06_backlight.png"
+}

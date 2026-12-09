@@ -1,0 +1,966 @@
+{
+ "shibuya": {
+  "canvas": [
+   144,
+   144
+  ],
+  "root": [
+   72,
+   125
+  ],
+  "clips": {
+   "entrance": {
+    "repeat": false,
+    "frames": [
+     [
+      "shibuya-left-entrance-00",
+      100
+     ],
+     [
+      "shibuya-left-entrance-01",
+      100
+     ],
+     [
+      "shibuya-left-entrance-02",
+      95
+     ],
+     [
+      "shibuya-left-entrance-03",
+      95
+     ],
+     [
+      "shibuya-left-entrance-04",
+      105
+     ],
+     [
+      "shibuya-left-entrance-05",
+      120
+     ],
+     [
+      "shibuya-left-entrance-06",
+      160
+     ]
+    ]
+   },
+   "idle": {
+    "repeat": true,
+    "frames": [
+     [
+      "shibuya-left-idle-00",
+      145
+     ],
+     [
+      "shibuya-left-idle-01",
+      125
+     ],
+     [
+      "shibuya-left-idle-02",
+      125
+     ],
+     [
+      "shibuya-left-idle-03",
+      145
+     ],
+     [
+      "shibuya-left-idle-04",
+      125
+     ],
+     [
+      "shibuya-left-idle-05",
+      125
+     ]
+    ]
+   },
+   "walk": {
+    "repeat": true,
+    "frames": [
+     [
+      "shibuya-left-walk-00",
+      95
+     ],
+     [
+      "shibuya-left-walk-01",
+      85
+     ],
+     [
+      "shibuya-left-walk-02",
+      85
+     ],
+     [
+      "shibuya-left-walk-03",
+      95
+     ],
+     [
+      "shibuya-left-walk-04",
+      95
+     ],
+     [
+      "shibuya-left-walk-05",
+      85
+     ],
+     [
+      "shibuya-left-walk-06",
+      85
+     ],
+     [
+      "shibuya-left-walk-07",
+      95
+     ]
+    ]
+   },
+   "telegraph": {
+    "repeat": false,
+    "frames": [
+     [
+      "shibuya-left-telegraph-00",
+      105
+     ],
+     [
+      "shibuya-left-telegraph-01",
+      90
+     ],
+     [
+      "shibuya-left-telegraph-02",
+      90
+     ],
+     [
+      "shibuya-left-telegraph-03",
+      110
+     ],
+     [
+      "shibuya-left-telegraph-04",
+      140
+     ],
+     [
+      "shibuya-left-telegraph-05",
+      190
+     ]
+    ]
+   },
+   "attack": {
+    "repeat": false,
+    "frames": [
+     [
+      "shibuya-left-attack-00",
+      65
+     ],
+     [
+      "shibuya-left-attack-01",
+      55
+     ],
+     [
+      "shibuya-left-attack-02",
+      85
+     ],
+     [
+      "shibuya-left-attack-03",
+      95
+     ],
+     [
+      "shibuya-left-attack-04",
+      100
+     ],
+     [
+      "shibuya-left-attack-05",
+      115
+     ],
+     [
+      "shibuya-left-attack-06",
+      135
+     ]
+    ]
+   },
+   "hit": {
+    "repeat": false,
+    "frames": [
+     [
+      "shibuya-left-hit-00",
+      60
+     ],
+     [
+      "shibuya-left-hit-01",
+      65
+     ],
+     [
+      "shibuya-left-hit-02",
+      80
+     ],
+     [
+      "shibuya-left-hit-03",
+      100
+     ],
+     [
+      "shibuya-left-hit-04",
+      130
+     ]
+    ]
+   },
+   "down": {
+    "repeat": false,
+    "frames": [
+     [
+      "shibuya-left-down-00",
+      75
+     ],
+     [
+      "shibuya-left-down-01",
+      70
+     ],
+     [
+      "shibuya-left-down-02",
+      70
+     ],
+     [
+      "shibuya-left-down-03",
+      75
+     ],
+     [
+      "shibuya-left-down-04",
+      85
+     ],
+     [
+      "shibuya-left-down-05",
+      95
+     ],
+     [
+      "shibuya-left-down-06",
+      110
+     ],
+     [
+      "shibuya-left-down-07",
+      140
+     ],
+     [
+      "shibuya-left-down-08",
+      600
+     ]
+    ]
+   }
+  },
+  "body": 0.701,
+  "src": "share/art-1209-boss-anim/shibuya"
+ },
+ "shinjuku": {
+  "canvas": [
+   144,
+   144
+  ],
+  "root": [
+   72,
+   125
+  ],
+  "clips": {
+   "entrance": {
+    "repeat": false,
+    "frames": [
+     [
+      "shinjuku-left-entrance-00",
+      100
+     ],
+     [
+      "shinjuku-left-entrance-01",
+      100
+     ],
+     [
+      "shinjuku-left-entrance-02",
+      95
+     ],
+     [
+      "shinjuku-left-entrance-03",
+      95
+     ],
+     [
+      "shinjuku-left-entrance-04",
+      105
+     ],
+     [
+      "shinjuku-left-entrance-05",
+      120
+     ],
+     [
+      "shinjuku-left-entrance-06",
+      160
+     ]
+    ]
+   },
+   "idle": {
+    "repeat": true,
+    "frames": [
+     [
+      "shinjuku-left-idle-00",
+      145
+     ],
+     [
+      "shinjuku-left-idle-01",
+      125
+     ],
+     [
+      "shinjuku-left-idle-02",
+      125
+     ],
+     [
+      "shinjuku-left-idle-03",
+      145
+     ],
+     [
+      "shinjuku-left-idle-04",
+      125
+     ],
+     [
+      "shinjuku-left-idle-05",
+      125
+     ]
+    ]
+   },
+   "walk": {
+    "repeat": true,
+    "frames": [
+     [
+      "shinjuku-left-walk-00",
+      95
+     ],
+     [
+      "shinjuku-left-walk-01",
+      85
+     ],
+     [
+      "shinjuku-left-walk-02",
+      85
+     ],
+     [
+      "shinjuku-left-walk-03",
+      95
+     ],
+     [
+      "shinjuku-left-walk-04",
+      95
+     ],
+     [
+      "shinjuku-left-walk-05",
+      85
+     ],
+     [
+      "shinjuku-left-walk-06",
+      85
+     ],
+     [
+      "shinjuku-left-walk-07",
+      95
+     ]
+    ]
+   },
+   "telegraph": {
+    "repeat": false,
+    "frames": [
+     [
+      "shinjuku-left-telegraph-00",
+      105
+     ],
+     [
+      "shinjuku-left-telegraph-01",
+      90
+     ],
+     [
+      "shinjuku-left-telegraph-02",
+      90
+     ],
+     [
+      "shinjuku-left-telegraph-03",
+      110
+     ],
+     [
+      "shinjuku-left-telegraph-04",
+      140
+     ],
+     [
+      "shinjuku-left-telegraph-05",
+      190
+     ]
+    ]
+   },
+   "attack": {
+    "repeat": false,
+    "frames": [
+     [
+      "shinjuku-left-attack-00",
+      65
+     ],
+     [
+      "shinjuku-left-attack-01",
+      55
+     ],
+     [
+      "shinjuku-left-attack-02",
+      85
+     ],
+     [
+      "shinjuku-left-attack-03",
+      95
+     ],
+     [
+      "shinjuku-left-attack-04",
+      100
+     ],
+     [
+      "shinjuku-left-attack-05",
+      115
+     ],
+     [
+      "shinjuku-left-attack-06",
+      135
+     ]
+    ]
+   },
+   "hit": {
+    "repeat": false,
+    "frames": [
+     [
+      "shinjuku-left-hit-00",
+      60
+     ],
+     [
+      "shinjuku-left-hit-01",
+      65
+     ],
+     [
+      "shinjuku-left-hit-02",
+      80
+     ],
+     [
+      "shinjuku-left-hit-03",
+      100
+     ],
+     [
+      "shinjuku-left-hit-04",
+      130
+     ]
+    ]
+   },
+   "down": {
+    "repeat": false,
+    "frames": [
+     [
+      "shinjuku-left-down-00",
+      75
+     ],
+     [
+      "shinjuku-left-down-01",
+      70
+     ],
+     [
+      "shinjuku-left-down-02",
+      70
+     ],
+     [
+      "shinjuku-left-down-03",
+      75
+     ],
+     [
+      "shinjuku-left-down-04",
+      85
+     ],
+     [
+      "shinjuku-left-down-05",
+      95
+     ],
+     [
+      "shinjuku-left-down-06",
+      110
+     ],
+     [
+      "shinjuku-left-down-07",
+      140
+     ],
+     [
+      "shinjuku-left-down-08",
+      600
+     ]
+    ]
+   }
+  },
+  "body": 0.691,
+  "src": "share/art-1209-boss-anim/shinjuku"
+ },
+ "akihabara": {
+  "canvas": [
+   144,
+   144
+  ],
+  "root": [
+   72,
+   125
+  ],
+  "clips": {
+   "entrance": {
+    "repeat": false,
+    "frames": [
+     [
+      "akihabara-left-entrance-00",
+      100
+     ],
+     [
+      "akihabara-left-entrance-01",
+      100
+     ],
+     [
+      "akihabara-left-entrance-02",
+      95
+     ],
+     [
+      "akihabara-left-entrance-03",
+      95
+     ],
+     [
+      "akihabara-left-entrance-04",
+      105
+     ],
+     [
+      "akihabara-left-entrance-05",
+      120
+     ],
+     [
+      "akihabara-left-entrance-06",
+      160
+     ]
+    ]
+   },
+   "idle": {
+    "repeat": true,
+    "frames": [
+     [
+      "akihabara-left-idle-00",
+      145
+     ],
+     [
+      "akihabara-left-idle-01",
+      125
+     ],
+     [
+      "akihabara-left-idle-02",
+      125
+     ],
+     [
+      "akihabara-left-idle-03",
+      145
+     ],
+     [
+      "akihabara-left-idle-04",
+      125
+     ],
+     [
+      "akihabara-left-idle-05",
+      125
+     ]
+    ]
+   },
+   "walk": {
+    "repeat": true,
+    "frames": [
+     [
+      "akihabara-left-walk-00",
+      95
+     ],
+     [
+      "akihabara-left-walk-01",
+      85
+     ],
+     [
+      "akihabara-left-walk-02",
+      85
+     ],
+     [
+      "akihabara-left-walk-03",
+      95
+     ],
+     [
+      "akihabara-left-walk-04",
+      95
+     ],
+     [
+      "akihabara-left-walk-05",
+      85
+     ],
+     [
+      "akihabara-left-walk-06",
+      85
+     ],
+     [
+      "akihabara-left-walk-07",
+      95
+     ]
+    ]
+   },
+   "telegraph": {
+    "repeat": false,
+    "frames": [
+     [
+      "akihabara-left-telegraph-00",
+      105
+     ],
+     [
+      "akihabara-left-telegraph-01",
+      90
+     ],
+     [
+      "akihabara-left-telegraph-02",
+      90
+     ],
+     [
+      "akihabara-left-telegraph-03",
+      110
+     ],
+     [
+      "akihabara-left-telegraph-04",
+      140
+     ],
+     [
+      "akihabara-left-telegraph-05",
+      190
+     ]
+    ]
+   },
+   "attack": {
+    "repeat": false,
+    "frames": [
+     [
+      "akihabara-left-attack-00",
+      65
+     ],
+     [
+      "akihabara-left-attack-01",
+      55
+     ],
+     [
+      "akihabara-left-attack-02",
+      85
+     ],
+     [
+      "akihabara-left-attack-03",
+      95
+     ],
+     [
+      "akihabara-left-attack-04",
+      100
+     ],
+     [
+      "akihabara-left-attack-05",
+      115
+     ],
+     [
+      "akihabara-left-attack-06",
+      135
+     ]
+    ]
+   },
+   "hit": {
+    "repeat": false,
+    "frames": [
+     [
+      "akihabara-left-hit-00",
+      60
+     ],
+     [
+      "akihabara-left-hit-01",
+      65
+     ],
+     [
+      "akihabara-left-hit-02",
+      80
+     ],
+     [
+      "akihabara-left-hit-03",
+      100
+     ],
+     [
+      "akihabara-left-hit-04",
+      130
+     ]
+    ]
+   },
+   "down": {
+    "repeat": false,
+    "frames": [
+     [
+      "akihabara-left-down-00",
+      75
+     ],
+     [
+      "akihabara-left-down-01",
+      70
+     ],
+     [
+      "akihabara-left-down-02",
+      70
+     ],
+     [
+      "akihabara-left-down-03",
+      75
+     ],
+     [
+      "akihabara-left-down-04",
+      85
+     ],
+     [
+      "akihabara-left-down-05",
+      95
+     ],
+     [
+      "akihabara-left-down-06",
+      110
+     ],
+     [
+      "akihabara-left-down-07",
+      140
+     ],
+     [
+      "akihabara-left-down-08",
+      600
+     ]
+    ]
+   }
+  },
+  "body": 0.677,
+  "src": "share/art-1209-boss-anim/akihabara"
+ },
+ "asakusa": {
+  "canvas": [
+   144,
+   144
+  ],
+  "root": [
+   72,
+   125
+  ],
+  "clips": {
+   "entrance": {
+    "repeat": false,
+    "frames": [
+     [
+      "asakusa-left-entrance-00",
+      100
+     ],
+     [
+      "asakusa-left-entrance-01",
+      100
+     ],
+     [
+      "asakusa-left-entrance-02",
+      95
+     ],
+     [
+      "asakusa-left-entrance-03",
+      95
+     ],
+     [
+      "asakusa-left-entrance-04",
+      105
+     ],
+     [
+      "asakusa-left-entrance-05",
+      120
+     ],
+     [
+      "asakusa-left-entrance-06",
+      160
+     ]
+    ]
+   },
+   "idle": {
+    "repeat": true,
+    "frames": [
+     [
+      "asakusa-left-idle-00",
+      145
+     ],
+     [
+      "asakusa-left-idle-01",
+      125
+     ],
+     [
+      "asakusa-left-idle-02",
+      125
+     ],
+     [
+      "asakusa-left-idle-03",
+      145
+     ],
+     [
+      "asakusa-left-idle-04",
+      125
+     ],
+     [
+      "asakusa-left-idle-05",
+      125
+     ]
+    ]
+   },
+   "walk": {
+    "repeat": true,
+    "frames": [
+     [
+      "asakusa-left-walk-00",
+      95
+     ],
+     [
+      "asakusa-left-walk-01",
+      85
+     ],
+     [
+      "asakusa-left-walk-02",
+      85
+     ],
+     [
+      "asakusa-left-walk-03",
+      95
+     ],
+     [
+      "asakusa-left-walk-04",
+      95
+     ],
+     [
+      "asakusa-left-walk-05",
+      85
+     ],
+     [
+      "asakusa-left-walk-06",
+      85
+     ],
+     [
+      "asakusa-left-walk-07",
+      95
+     ]
+    ]
+   },
+   "telegraph": {
+    "repeat": false,
+    "frames": [
+     [
+      "asakusa-left-telegraph-00",
+      105
+     ],
+     [
+      "asakusa-left-telegraph-01",
+      90
+     ],
+     [
+      "asakusa-left-telegraph-02",
+      90
+     ],
+     [
+      "asakusa-left-telegraph-03",
+      110
+     ],
+     [
+      "asakusa-left-telegraph-04",
+      140
+     ],
+     [
+      "asakusa-left-telegraph-05",
+      190
+     ]
+    ]
+   },
+   "attack": {
+    "repeat": false,
+    "frames": [
+     [
+      "asakusa-left-attack-00",
+      65
+     ],
+     [
+      "asakusa-left-attack-01",
+      55
+     ],
+     [
+      "asakusa-left-attack-02",
+      85
+     ],
+     [
+      "asakusa-left-attack-03",
+      95
+     ],
+     [
+      "asakusa-left-attack-04",
+      100
+     ],
+     [
+      "asakusa-left-attack-05",
+      115
+     ],
+     [
+      "asakusa-left-attack-06",
+      135
+     ]
+    ]
+   },
+   "hit": {
+    "repeat": false,
+    "frames": [
+     [
+      "asakusa-left-hit-00",
+      60
+     ],
+     [
+      "asakusa-left-hit-01",
+      65
+     ],
+     [
+      "asakusa-left-hit-02",
+      80
+     ],
+     [
+      "asakusa-left-hit-03",
+      100
+     ],
+     [
+      "asakusa-left-hit-04",
+      130
+     ]
+    ]
+   },
+   "down": {
+    "repeat": false,
+    "frames": [
+     [
+      "asakusa-left-down-00",
+      75
+     ],
+     [
+      "asakusa-left-down-01",
+      70
+     ],
+     [
+      "asakusa-left-down-02",
+      70
+     ],
+     [
+      "asakusa-left-down-03",
+      75
+     ],
+     [
+      "asakusa-left-down-04",
+      85
+     ],
+     [
+      "asakusa-left-down-05",
+      95
+     ],
+     [
+      "asakusa-left-down-06",
+      110
+     ],
+     [
+      "asakusa-left-down-07",
+      140
+     ],
+     [
+      "asakusa-left-down-08",
+      600
+     ]
+    ]
+   }
+  },
+  "body": 0.701,
+  "src": "share/art-1209-boss-anim/asakusa"
+ }
+}

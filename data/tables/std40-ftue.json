@@ -1,0 +1,58 @@
+{
+ "table": "新手引導步驟表",
+ "std_no": [
+  40
+ ],
+ "note": "進度存在 tutorial 存檔；中途離開回來會從未完成的旗標接續",
+ "rows": [
+  {
+   "ftue_step_id": "ftue01",
+   "trigger_event": "boot",
+   "target_ui_anchor": "opening-comic",
+   "save_flag": "introSeen",
+   "text": "序章漫畫"
+  },
+  {
+   "ftue_step_id": "ftue02",
+   "trigger_event": "first_battle",
+   "target_ui_anchor": "rescue-comic",
+   "save_flag": "rescueSeen",
+   "text": "外星救援說明"
+  },
+  {
+   "ftue_step_id": "ftue03",
+   "trigger_event": "first_kill",
+   "target_ui_anchor": "reel-open",
+   "save_flag": "firstCrystalEarned",
+   "text": "擊倒敵人，取得第一顆結晶！開機台就能手動轉。"
+  },
+  {
+   "ftue_step_id": "ftue04",
+   "trigger_event": "reel_open",
+   "target_ui_anchor": "reel-spin",
+   "save_flag": "manualReel",
+   "text": "手動轉完！可選擇自動轉輪，或收起回隊伍。"
+  },
+  {
+   "ftue_step_id": "ftue05",
+   "trigger_event": "energy_full",
+   "target_ui_anchor": "tutorial-skill-*",
+   "save_flag": "manualSkill",
+   "text": "技能施放成功！可選擇開啟自動技能。"
+  },
+  {
+   "ftue_step_id": "ftue06",
+   "trigger_event": "camp_enter",
+   "target_ui_anchor": "camp-tag-team",
+   "save_flag": "gearSeen",
+   "text": "營地：編隊／升級說明"
+  },
+  {
+   "ftue_step_id": "ftue07",
+   "trigger_event": "guide_done",
+   "target_ui_anchor": "battle-hud",
+   "save_flag": "guideHidden",
+   "text": "收起教學提示"
+  }
+ ]
+}

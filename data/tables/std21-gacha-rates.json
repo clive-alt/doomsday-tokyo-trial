@@ -1,0 +1,65 @@
+{
+ "table": "抽卡機率表",
+ "std_no": [
+  21
+ ],
+ "note": "與遊戲內商城「機率一覽」畫面同源（shopRules／gacha 常數）",
+ "rows": [
+  {
+   "pool_id": "normal",
+   "banner_type": "standard",
+   "reward_type": "unit",
+   "reward_id": "SSR",
+   "base_rate": 0.07
+  },
+  {
+   "pool_id": "normal",
+   "banner_type": "standard",
+   "reward_type": "unit",
+   "reward_id": "SR",
+   "base_rate": 0.21
+  },
+  {
+   "pool_id": "normal",
+   "banner_type": "standard",
+   "reward_type": "unit",
+   "reward_id": "R",
+   "base_rate": 0.42
+  },
+  {
+   "pool_id": "normal",
+   "banner_type": "standard",
+   "reward_type": "item",
+   "reward_id": "training-manualx10",
+   "base_rate": 0.105
+  },
+  {
+   "pool_id": "normal",
+   "banner_type": "standard",
+   "reward_type": "item",
+   "reward_id": "salvage-gearx20",
+   "base_rate": 0.09
+  },
+  {
+   "pool_id": "normal",
+   "banner_type": "standard",
+   "reward_type": "item",
+   "reward_id": "supply-coinx1000",
+   "base_rate": 0.06
+  },
+  {
+   "pool_id": "normal",
+   "banner_type": "standard",
+   "reward_type": "item",
+   "reward_id": "badge-bronzex2",
+   "base_rate": 0.03
+  },
+  {
+   "pool_id": "normal",
+   "banner_type": "standard",
+   "reward_type": "item",
+   "reward_id": "badge-silverx1",
+   "base_rate": 0.015
+  }
+ ]
+}

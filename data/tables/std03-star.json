@@ -1,0 +1,81 @@
+{
+ "table": "角色升星表",
+ "std_no": [
+  3
+ ],
+ "note": "升星用重複角色卡（不用碎片）；每星攻擊、體力 +8%",
+ "rows": [
+  {
+   "rarity": "R",
+   "star_level": 2,
+   "required_cards": 1,
+   "stat_scalar": 1.08
+  },
+  {
+   "rarity": "R",
+   "star_level": 3,
+   "required_cards": 1,
+   "stat_scalar": 1.16
+  },
+  {
+   "rarity": "R",
+   "star_level": 4,
+   "required_cards": 2,
+   "stat_scalar": 1.24
+  },
+  {
+   "rarity": "R",
+   "star_level": 5,
+   "required_cards": 2,
+   "stat_scalar": 1.32
+  },
+  {
+   "rarity": "SR",
+   "star_level": 2,
+   "required_cards": 1,
+   "stat_scalar": 1.08
+  },
+  {
+   "rarity": "SR",
+   "star_level": 3,
+   "required_cards": 2,
+   "stat_scalar": 1.16
+  },
+  {
+   "rarity": "SR",
+   "star_level": 4,
+   "required_cards": 2,
+   "stat_scalar": 1.24
+  },
+  {
+   "rarity": "SR",
+   "star_level": 5,
+   "required_cards": 3,
+   "stat_scalar": 1.32
+  },
+  {
+   "rarity": "SSR",
+   "star_level": 2,
+   "required_cards": 2,
+   "stat_scalar": 1.08
+  },
+  {
+   "rarity": "SSR",
+   "star_level": 3,
+   "required_cards": 2,
+   "stat_scalar": 1.16
+  },
+  {
+   "rarity": "SSR",
+   "star_level": 4,
+   "required_cards": 3,
+   "stat_scalar": 1.24
+  },
+  {
+   "rarity": "SSR",
+   "star_level": 5,
+   "required_cards": 3,
+   "stat_scalar": 1.32
+  }
+ ]
+}
