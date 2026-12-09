@@ -1,14 +1,14 @@
 {
   "schema": "omnigate.provenance/1",
-  "builtAt": "2026-12-09T02:24:35.046Z",
+  "builtAt": "2026-12-09T06:58:51.230Z",
   "build": {
-    "fingerprint": "f22f14ae48dbfe64a90a75d80216c3d9ed8232cab024230fa825eb823910f6e0",
-    "fileCount": 463,
+    "fingerprint": "84ba3040cf444efd73f6de1c5eb30c351191c0cc06cc5f63de7bf2d24f17083f",
+    "fileCount": 465,
     "files": [
       {
-        "path": "assets/a1207GameBoot-XiVdpm5Q.js",
-        "sha256": "8e44da664c01d012086e5bc27dda086797ab6a39c4d2515d5c1f15b6656a62d7",
-        "size": 1658902
+        "path": "assets/a1207GameBoot-CNZghYPZ.js",
+        "sha256": "0c9e35ca947f82625a0dbe62f3949de0a176d73e175ea33b2fb3bbced1512797",
+        "size": 1663640
       },
       {
         "path": "assets/art/bg_road.png",
@@ -794,6 +794,16 @@
         "path": "assets/candidates/a-1206-r4-art/sfx/pin.m4a",
         "sha256": "218c7b179820b33d3e918a568e64f9406646b8877cce99c45e79c9ebfae49bf4",
         "size": 4598
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/sfx/stage_lose.m4a",
+        "sha256": "203d7341dd02b5a67746b92e7f1ff83d6cc01b31aeaadadc5d25f0b30ba6973c",
+        "size": 8407
+      },
+      {
+        "path": "assets/candidates/a-1206-r4-art/sfx/stage_win.m4a",
+        "sha256": "3491b5ece0c7cd5fb405af198c99883f49b787ad08da460fddc3ed6b7d1df5a5",
+        "size": 10061
       },
       {
         "path": "assets/candidates/a-1206-r4-art/sfx/swing.m4a",
@@ -2301,8 +2311,8 @@
         "size": 477588
       },
       {
-        "path": "assets/index-DSEgT5pF.js",
-        "sha256": "d7280792dd45378df92295f573af4e2409bac67e253542b6dea75c0d86e0cb11",
+        "path": "assets/index-C5ffMnOI.js",
+        "sha256": "317c5369012d5f9f19cde88c70dcf88972ce3c107c4fddd7da6b541e7dde36b7",
         "size": 9966
       },
       {
@@ -2317,15 +2327,15 @@
       },
       {
         "path": "index.html",
-        "sha256": "af4da8fc9f472b5f2831b682c15f3e4d4b8bbf29232de7902d3b8aec2799e16c",
+        "sha256": "8d9eb819f1d1fc270124e7b9222692a043a221210ec4243bd73ad63633a1a862",
         "size": 490
       }
     ]
   },
   "source": {
     "path": "../source",
-    "fingerprint": "00f53a4b86885b16f4cfbc64dae27421bbc9afe24423b626b27e1b1ceef5e491",
-    "fileCount": 667,
+    "fingerprint": "72a8ed838ebc9fd5390e5136a31519003cb1138b71f4f7893b32b3ff74a7e230",
+    "fileCount": 669,
     "copiedFrom": ".",
     "items": [
       "index.html",
