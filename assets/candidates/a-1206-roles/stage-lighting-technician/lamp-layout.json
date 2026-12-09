@@ -1,0 +1,775 @@
+{
+  "sourceAntPath": "assets/candidates/a-1206-r3/roles/original-art-reference-only/末日轉輪_A_新職業臉型修訂.png",
+  "sourceCharacterRectPx": [
+    724,
+    0,
+    724,
+    724
+  ],
+  "linksToMotionId": "stage-lighting-technician",
+  "linkedMotionSha256": "8b587a1ce8cf6658c921df734534b853542a49b478bae098d684b3b66f0eced8",
+  "framePx": [
+    288,
+    256
+  ],
+  "handOverlayAtlas": "hand-occlusion.atlas.json",
+  "handOverlayTexture": "hand-occlusion.png",
+  "footAnchorPx": [
+    131,
+    224
+  ],
+  "textures": {
+    "lamp-hand.png": {
+      "png": "lamp-hand.png",
+      "texturePx": [
+        384,
+        354
+      ],
+      "defaultScale": 0.223,
+      "originPx": [
+        103,
+        44
+      ],
+      "originNormalized": [
+        0.2682291666666667,
+        0.12429378531073447
+      ],
+      "lampMouthPx": [
+        241,
+        192
+      ],
+      "lampMouthRightDeg": 0
+    },
+    "lamp-skill.png": {
+      "png": "lamp-skill.png",
+      "texturePx": [
+        384,
+        354
+      ],
+      "defaultScale": 0.282,
+      "originPx": [
+        103,
+        44
+      ],
+      "originNormalized": [
+        0.2682291666666667,
+        0.12429378531073447
+      ],
+      "lampMouthPx": [
+        241,
+        192
+      ],
+      "lampMouthRightDeg": 0
+    },
+    "beam.png": {
+      "png": "beam.png",
+      "texturePx": [
+        360,
+        160
+      ],
+      "defaultScale": 0.5,
+      "originPx": [
+        4,
+        80
+      ],
+      "originNormalized": [
+        0.011111111111111112,
+        0.5
+      ]
+    }
+  },
+  "order": [
+    "body frame",
+    "optional beam behind lamp",
+    "lamp at lampGrip",
+    "hand occlusion"
+  ],
+  "mirror": "mirror sprite, hand art, local x around original-foot-x and clockwise angle when facing left",
+  "previewSafeBeamActive": [
+    "skill_03",
+    "skill_04",
+    "skill_05"
+  ],
+  "frames": {
+    "idle_01": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        177.9,
+        111.62
+      ],
+      "clockwiseDeg": -9.0,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        213.458,
+        139.404
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "idle_02": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        177.94,
+        111.55
+      ],
+      "clockwiseDeg": -9.0,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        213.498,
+        139.334
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "idle_03": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        178.88,
+        112.05
+      ],
+      "clockwiseDeg": -8.0,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        213.948,
+        140.45
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "idle_04": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        178.25,
+        111.73
+      ],
+      "clockwiseDeg": -8.67,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        213.647,
+        139.718
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "walk_01": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        177.12,
+        108.51
+      ],
+      "clockwiseDeg": -9.33,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        212.838,
+        136.088
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "walk_02": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        177.27,
+        112.1
+      ],
+      "clockwiseDeg": -8.33,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        212.501,
+        140.297
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "walk_03": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        177.12,
+        111.96
+      ],
+      "clockwiseDeg": -8.33,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        212.351,
+        140.157
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "walk_04": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        178.64,
+        110.63
+      ],
+      "clockwiseDeg": -8.67,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        214.037,
+        138.618
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "walk_05": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        180.04,
+        109.0
+      ],
+      "clockwiseDeg": -6.33,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        214.265,
+        138.41
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "walk_06": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        179.94,
+        112.39
+      ],
+      "clockwiseDeg": -5.67,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        213.824,
+        142.192
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "walk_07": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        177.77,
+        112.28
+      ],
+      "clockwiseDeg": -7.67,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        212.674,
+        140.881
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "walk_08": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        177.71,
+        109.14
+      ],
+      "clockwiseDeg": -9.67,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        213.591,
+        136.506
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "attack_01": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        177.9,
+        111.62
+      ],
+      "clockwiseDeg": -9.0,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        213.458,
+        139.404
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "attack_02": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        174.43,
+        107.48
+      ],
+      "clockwiseDeg": -14.0,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        212.274,
+        132.059
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "attack_03": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        190.02,
+        114.08
+      ],
+      "clockwiseDeg": 2.67,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        219.223,
+        148.482
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "attack_04": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        191.87,
+        116.88
+      ],
+      "clockwiseDeg": 2.67,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        221.073,
+        151.282
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "attack_05": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        183.7,
+        112.14
+      ],
+      "clockwiseDeg": -4.33,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        216.878,
+        142.726
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "attack_06": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        177.9,
+        111.62
+      ],
+      "clockwiseDeg": -9.0,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        213.458,
+        139.404
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "skill_01": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        177.9,
+        111.62
+      ],
+      "clockwiseDeg": -9.0,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        213.458,
+        139.404
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "skill_02": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        176.59,
+        112.65
+      ],
+      "clockwiseDeg": -11.67,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        213.404,
+        138.747
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "skill_03": {
+      "sprite": "lamp-skill.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        170.5,
+        114.12
+      ],
+      "clockwiseDeg": -18.0,
+      "displayScale": 0.282,
+      "lampMouthFramePx": [
+        220.408,
+        141.788
+      ],
+      "showBeam": true,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "skill_04": {
+      "sprite": "lamp-skill.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        171.42,
+        119.25
+      ],
+      "clockwiseDeg": -17.33,
+      "displayScale": 0.282,
+      "lampMouthFramePx": [
+        221.002,
+        147.499
+      ],
+      "showBeam": true,
+      "beamAlpha": 1.0,
+      "beamScale": 0.5
+    },
+    "skill_05": {
+      "sprite": "lamp-skill.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        171.25,
+        118.48
+      ],
+      "clockwiseDeg": -15.0,
+      "displayScale": 0.282,
+      "lampMouthFramePx": [
+        219.642,
+        148.722
+      ],
+      "showBeam": true,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "skill_06": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        177.0,
+        113.03
+      ],
+      "clockwiseDeg": -10.0,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        213.038,
+        140.189
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "hit_01": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        166.12,
+        101.79
+      ],
+      "clockwiseDeg": -22.67,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        207.237,
+        120.383
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "hit_02": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        167.0,
+        109.86
+      ],
+      "clockwiseDeg": -15.67,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        205.544,
+        133.325
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "hit_03": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        172.28,
+        110.18
+      ],
+      "clockwiseDeg": -12.67,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        209.544,
+        135.631
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "hit_04": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        177.9,
+        111.62
+      ],
+      "clockwiseDeg": -9.0,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        213.458,
+        139.404
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "down_01": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        171.98,
+        107.11
+      ],
+      "clockwiseDeg": -15.33,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        210.385,
+        130.804
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "down_02": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        167.46,
+        95.78
+      ],
+      "clockwiseDeg": -33.0,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        211.245,
+        106.699
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "down_03": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        155.89,
+        76.79
+      ],
+      "clockwiseDeg": -63.33,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        199.196,
+        64.104
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "down_04": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        160.36,
+        75.58
+      ],
+      "clockwiseDeg": -71.0,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        201.585,
+        57.228
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "down_05": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        152.25,
+        79.43
+      ],
+      "clockwiseDeg": -79.67,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        190.237,
+        55.073
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "down_06": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        151.38,
+        79.07
+      ],
+      "clockwiseDeg": -80.67,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        188.936,
+        54.054
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "camp_01": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        177.9,
+        111.62
+      ],
+      "clockwiseDeg": -9.0,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        213.458,
+        139.404
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "camp_02": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        170.07,
+        109.05
+      ],
+      "clockwiseDeg": -16.0,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        208.749,
+        132.293
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "camp_03": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        172.65,
+        104.48
+      ],
+      "clockwiseDeg": -14.0,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        210.494,
+        129.059
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "camp_04": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        173.06,
+        105.69
+      ],
+      "clockwiseDeg": -13.67,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        210.762,
+        130.486
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "camp_05": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        174.81,
+        106.45
+      ],
+      "clockwiseDeg": -12.33,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        211.922,
+        132.121
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    },
+    "camp_06": {
+      "sprite": "lamp-hand.png",
+      "bindTo": "lampGrip",
+      "lampGripWorldLocalPx": [
+        173.87,
+        106.21
+      ],
+      "clockwiseDeg": -12.33,
+      "displayScale": 0.223,
+      "lampMouthFramePx": [
+        210.982,
+        131.881
+      ],
+      "showBeam": false,
+      "beamAlpha": 0.65,
+      "beamScale": 0.5
+    }
+  }
+}

@@ -1,14 +1,14 @@
 {
   "schema": "omnigate.provenance/1",
-  "builtAt": "2026-12-08T19:46:37.321Z",
+  "builtAt": "2026-12-09T02:24:35.046Z",
   "build": {
-    "fingerprint": "43cafb9ce467c52919bc895222cfe598df65bb6f7c21ae8444e41b0995a083ac",
-    "fileCount": 427,
+    "fingerprint": "f22f14ae48dbfe64a90a75d80216c3d9ed8232cab024230fa825eb823910f6e0",
+    "fileCount": 463,
     "files": [
       {
-        "path": "assets/a1207GameBoot-Bxf4aiL2.js",
-        "sha256": "e9801878dea7cb6c73cc2c3be98fc55056e29806fa77e8c30fad86317b93c4b6",
-        "size": 1538787
+        "path": "assets/a1207GameBoot-XiVdpm5Q.js",
+        "sha256": "8e44da664c01d012086e5bc27dda086797ab6a39c4d2515d5c1f15b6656a62d7",
+        "size": 1658902
       },
       {
         "path": "assets/art/bg_road.png",
@@ -1631,6 +1631,11 @@
         "size": 138166
       },
       {
+        "path": "assets/candidates/a-1206-roles/stage-lighting-technician/lamp-layout.json",
+        "sha256": "f8e3f6cef5c7b052119d659cd31ee220f2962e368a59c25a8788c1c5afdc9dd1",
+        "size": 16181
+      },
+      {
         "path": "assets/candidates/a-1206-roles/stage-lighting-technician/lamp-skill.png",
         "sha256": "2e0dade7e7cf5d7a7a329c8d4f2c6f1338c0ffd4fff8c7292ca8ca209210d9f0",
         "size": 135880
@@ -2121,9 +2126,184 @@
         "size": 631
       },
       {
-        "path": "assets/index-DZuzjbHE.js",
-        "sha256": "6a5147096306a8748ca30a3ef9b07a9115d1cffb2a273074e6e7cc10bde69315",
-        "size": 9959
+        "path": "assets/candidates/ui-1208/arrival-hero.webp",
+        "sha256": "9718c6c0abe61ca6354cb02e5ebc153ee5cf0e32d2b7dc069b73027a5b6f592c",
+        "size": 125638
+      },
+      {
+        "path": "assets/candidates/ui-1208/bag-upper.webp",
+        "sha256": "fdc839ee0d7437eec1184f5654d6347d4b7819456c73096dfdbb874aae9bb5a0",
+        "size": 53294
+      },
+      {
+        "path": "assets/candidates/ui-1208/button-cream.webp",
+        "sha256": "e8f242f2a15a9de64b194852a29d7a54d7fc612aa3f6d8787f7314fd2cbad004",
+        "size": 63342
+      },
+      {
+        "path": "assets/candidates/ui-1208/button-lime.webp",
+        "sha256": "675ab56c3bd422fbb2ca7e84878de0f710386aa0d60aa20c2dd66d23289c7595",
+        "size": 62568
+      },
+      {
+        "path": "assets/candidates/ui-1208/camp-blank-tag.webp",
+        "sha256": "0189ab8de98438bc9d4a6ec2badb63ae513718ad02cbb11fbb038fd2f7cd8606",
+        "size": 2332
+      },
+      {
+        "path": "assets/candidates/ui-1208/child-readout.webp",
+        "sha256": "527b837625b69ef76cc404172fe5243fc6539cf004e60eacd3f79ce516421693",
+        "size": 17282
+      },
+      {
+        "path": "assets/candidates/ui-1208/course-shell.webp",
+        "sha256": "522a77b1355a8e41a5c134cdde21e04910db67973bd93aae2d30b46a53d223c2",
+        "size": 286694
+      },
+      {
+        "path": "assets/candidates/ui-1208/course-ticket.webp",
+        "sha256": "6228071e64476df880c71e6e96b9de55de8ab408556ca85d6bd1ef291f6e256c",
+        "size": 48774
+      },
+      {
+        "path": "assets/candidates/ui-1208/diamond.webp",
+        "sha256": "9acf2222cd2e74b47fa46197dfc99d4daab0b29a92fb5d1adcf7ee530b40a612",
+        "size": 70360
+      },
+      {
+        "path": "assets/candidates/ui-1208/draw-card-back.webp",
+        "sha256": "9e54b76115826764f144c0474cc736794fd72e87134d1ed3017bbd299d90a4f7",
+        "size": 110848
+      },
+      {
+        "path": "assets/candidates/ui-1208/equipment-details-plate.webp",
+        "sha256": "ce1a980ba7bfc8f88b6e4cdcd970d983d536da48921efa10dcb47b9055b4d473",
+        "size": 23234
+      },
+      {
+        "path": "assets/candidates/ui-1208/footer-cta.webp",
+        "sha256": "7ada12b6c7872b082b6e77a0306b4942c4cb156ff820a664c6fb7aeadfc1b041",
+        "size": 16410
+      },
+      {
+        "path": "assets/candidates/ui-1208/footer-rail.webp",
+        "sha256": "dd08e46ac65b33588e31d7d9ffa7abb8dd4e67e2ae0203bd6a0adcf728002d81",
+        "size": 43492
+      },
+      {
+        "path": "assets/candidates/ui-1208/footer-return.webp",
+        "sha256": "f90d7b434dc848ae2e8d6236c705e7c18dd0a3397de3e22ed3d00544a408c7d8",
+        "size": 9166
+      },
+      {
+        "path": "assets/candidates/ui-1208/item-slot.webp",
+        "sha256": "5d20f2fbde11e15d56429682b98b9e99ee548b30985ad87da4148857a9f845f8",
+        "size": 99006
+      },
+      {
+        "path": "assets/candidates/ui-1208/japan-original-map.webp",
+        "sha256": "d2bfd0eaee81d3a3e50f9849a3ebd2496e60d9ef94e72923304d02086266640e",
+        "size": 1085794
+      },
+      {
+        "path": "assets/candidates/ui-1208/locked-city.png",
+        "sha256": "250790a6d18f7446ba3daa546f240ab42c1e1b87ea9855de9dd631a0056d8cb5",
+        "size": 18098
+      },
+      {
+        "path": "assets/candidates/ui-1208/login-choice-plate.webp",
+        "sha256": "54f0213c2526c9e76dad870ebfa54cf369e52664e85808db1829cda53943f716",
+        "size": 9422
+      },
+      {
+        "path": "assets/candidates/ui-1208/login.webp",
+        "sha256": "11fe31ba7f071783e0290b34a882ec2784659159ce2492cb7f7a745e51ae845f",
+        "size": 163066
+      },
+      {
+        "path": "assets/candidates/ui-1208/metal-title.webp",
+        "sha256": "0246a2ed80a6cf2fa8c9b0e7d7b0a10fd03a8f30a140fbad7bec4fc73bd6b8fb",
+        "size": 45490
+      },
+      {
+        "path": "assets/candidates/ui-1208/pity-rail.webp",
+        "sha256": "1ac9a4a75ac7d881b04e4a5a62b5b22766cbc8ec149ed236535833c46b1026f6",
+        "size": 42728
+      },
+      {
+        "path": "assets/candidates/ui-1208/radio-illustration.webp",
+        "sha256": "f7eb5be1b196dfffae65cf26b3c233e2f858617c84c34cf11971b13af184dd7d",
+        "size": 44902
+      },
+      {
+        "path": "assets/candidates/ui-1208/radio-ticket.webp",
+        "sha256": "1f9f27c5d6cdcfcb88ce89e1e12d61fd43725c2fd3ca12802838b7afe8fb5ddd",
+        "size": 23530
+      },
+      {
+        "path": "assets/candidates/ui-1208/reel-one-row.webp",
+        "sha256": "897911c9438d32bac80879136a7d32f1d7e8f917c2f23c46a1f6cb9b164f78dc",
+        "size": 51288
+      },
+      {
+        "path": "assets/candidates/ui-1208/result-retreat.webp",
+        "sha256": "180df7ccb8420de291c73e31001a5ff7f2041d405ace9e29c87c476c0d5d8d67",
+        "size": 97812
+      },
+      {
+        "path": "assets/candidates/ui-1208/result-success.webp",
+        "sha256": "d9731f1bd52e49c9cfce41806117f2c32bd2bc65603e53c3b5bb3e27bd9be509",
+        "size": 94340
+      },
+      {
+        "path": "assets/candidates/ui-1208/reveal-ticket.webp",
+        "sha256": "7698f9e14f989603865063c0f80c1c3e4cc270d3f1a11bc5763b0eec4d33db2f",
+        "size": 28604
+      },
+      {
+        "path": "assets/candidates/ui-1208/route-dot.png",
+        "sha256": "c44effd975b7fc1db9fdd220ff263600d84609246fcfdc8d3f8faa518154b3df",
+        "size": 1384
+      },
+      {
+        "path": "assets/candidates/ui-1208/selected-city.png",
+        "sha256": "6ee9ba766754baf58c9c007863ff560fd20f332cc5f4b650bb1fc9638dd52f4b",
+        "size": 22416
+      },
+      {
+        "path": "assets/candidates/ui-1208/shop-button.webp",
+        "sha256": "eabba2704b5a3f7bf64452c439b359278809b2f8fdf4204e9bf8484a13adffaf",
+        "size": 139702
+      },
+      {
+        "path": "assets/candidates/ui-1208/shop-header.webp",
+        "sha256": "1fa0013e56607e5c4b1fca8434ee59268f5bbad4bf6f392a086fc0ee0b13676f",
+        "size": 70418
+      },
+      {
+        "path": "assets/candidates/ui-1208/shop-panel.webp",
+        "sha256": "797aba46a18907c4d9a670e26fcd9a09495b297fe042c0bf927489e749eec2b1",
+        "size": 92428
+      },
+      {
+        "path": "assets/candidates/ui-1208/ssr-card.webp",
+        "sha256": "66fde783b3f4c11ff22e10cd482bd44fcfcf458e4af88bc19f46a19063279b33",
+        "size": 334082
+      },
+      {
+        "path": "assets/candidates/ui-1208/stamp.webp",
+        "sha256": "e99ae5fadc6d7ae93a2ace03ea7324f60c8865a3a2fb528f19dc32ad636b795d",
+        "size": 353294
+      },
+      {
+        "path": "assets/candidates/ui-1208/weekly-login-icon.webp",
+        "sha256": "3341afa31980b548a9ff459910353244c7149de0c44ee04ff05c6358b39865cc",
+        "size": 477588
+      },
+      {
+        "path": "assets/index-DSEgT5pF.js",
+        "sha256": "d7280792dd45378df92295f573af4e2409bac67e253542b6dea75c0d86e0cb11",
+        "size": 9966
       },
       {
         "path": "assets/ui/slot_frame.png",
@@ -2137,19 +2317,20 @@
       },
       {
         "path": "index.html",
-        "sha256": "27e74d69e8132e68f9b5a2ef3fd757e694402dd47cc8cf36a0ab30930c260ec6",
-        "size": 596
+        "sha256": "af4da8fc9f472b5f2831b682c15f3e4d4b8bbf29232de7902d3b8aec2799e16c",
+        "size": 490
       }
     ]
   },
   "source": {
     "path": "../source",
-    "fingerprint": "c4cc65dbe6c876fde518df7a257aa9fa0f3f4b592b4ee9ab14bc715fce09ef6a",
-    "fileCount": 588,
-    "copiedFrom": "share/pages-build-9242-1208",
+    "fingerprint": "00f53a4b86885b16f4cfbc64dae27421bbc9afe24423b626b27e1b1ceef5e491",
+    "fileCount": 667,
+    "copiedFrom": ".",
     "items": [
       "index.html",
       "package.json",
+      "package-lock.json",
       "tsconfig.json",
       "vite.config.ts",
       "src",
@@ -2160,9 +2341,9 @@
     ]
   },
   "lockfile": {
-    "path": "../../../package-lock.json",
+    "path": "../source/package-lock.json",
     "sha256": "47febf26a8bcb4296ebfec5ded461ab9822effac477079a0de796686083dbb87",
-    "note": "快照未帶鎖定檔，使用 Ant 根目錄的鎖定檔與 node_modules"
+    "note": "快照自帶"
   },
   "toolchain": {
     "node": "v22.23.4",
