@@ -22,6 +22,21 @@
         "timeoutMs": 30000
       },
       {
+        "do": "sleep",
+        "ms": 5000
+      },
+      {
+        "do": "tap",
+        "label": "訪客開始",
+        "fx": 0.49,
+        "fy": 0.507,
+        "optional": true
+      },
+      {
+        "do": "sleep",
+        "ms": 2500
+      },
+      {
         "do": "tap",
         "label": "略過序章",
         "selector": "button[aria-label=\"略過序章\"]",
@@ -160,6 +175,17 @@
       },
       {
         "do": "tap",
+        "label": "訪客開始",
+        "fx": 0.49,
+        "fy": 0.507,
+        "optional": true
+      },
+      {
+        "do": "sleep",
+        "ms": 5000
+      },
+      {
+        "do": "tap",
         "label": "無線電招募",
         "fx": 0.813,
         "fy": 0.409,
@@ -179,6 +205,17 @@
       {
         "do": "sleep",
         "ms": 9000
+      },
+      {
+        "do": "tap",
+        "label": "訪客開始",
+        "fx": 0.49,
+        "fy": 0.507,
+        "optional": true
+      },
+      {
+        "do": "sleep",
+        "ms": 5000
       },
       {
         "do": "tap",
@@ -204,6 +241,17 @@
       },
       {
         "do": "tap",
+        "label": "訪客開始",
+        "fx": 0.49,
+        "fy": 0.507,
+        "optional": true
+      },
+      {
+        "do": "sleep",
+        "ms": 5000
+      },
+      {
+        "do": "tap",
         "label": "巡防哨站",
         "fx": 0.499,
         "fy": 0.337,
@@ -223,6 +271,17 @@
       {
         "do": "sleep",
         "ms": 9000
+      },
+      {
+        "do": "tap",
+        "label": "訪客開始",
+        "fx": 0.49,
+        "fy": 0.507,
+        "optional": true
+      },
+      {
+        "do": "sleep",
+        "ms": 5000
       },
       {
         "do": "tap",
@@ -283,7 +342,8 @@
     "版本標記 9242": "share/pages-build-9242-1208/index.html:6",
     "除錯掛勾名稱": "src/scenes/CampScene.ts:240、RoadGameScene.ts:1093、1095、1547",
     "不用 r4test 的理由": "src/scenes/RoadGameScene.ts:447-448：r4test 會讓敵人傷害 ×6，改變玩法，正式驗收不可用",
-    "build.sourceSnapshot": "Ant/scripts/release-build.mjs 產出的 share/release-9242-r1/source；以指紋核對真偽"
+    "build.sourceSnapshot": "Ant/scripts/release-build.mjs 產出的 share/release-9242-r1/source；以指紋核對真偽",
+    "訪客開始點擊位置": "12/09 r4 起正式網域每次載入都先顯示「選擇進入方式」（src/scenes/BootScene.ts:89，guestPlaytestOn 只在本機為真）；按鈕中心取自實拍截圖，相對畫布 (0.49, 0.507)"
   },
   "filledBy": "Claude（AI 代填，2026-12-09）線上交件：release-9242-r2"
 }
