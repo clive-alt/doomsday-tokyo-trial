@@ -37,10 +37,14 @@
         "ms": 2500
       },
       {
+        "do": "sleep",
+        "ms": 2500
+      },
+      {
         "do": "tap",
         "label": "略過序章",
-        "selector": "button[aria-label=\"略過序章\"]",
-        "timeoutMs": 20000,
+        "fx": 0.8,
+        "fy": 0.923,
         "optional": true
       },
       {
@@ -63,9 +67,20 @@
       },
       {
         "do": "tap",
-        "label": "營地「東京出征」",
-        "fx": 0.166,
-        "fy": 0.443
+        "label": "關掉營地歡迎對話",
+        "fx": 0.5,
+        "fy": 0.52,
+        "optional": true
+      },
+      {
+        "do": "sleep",
+        "ms": 1200
+      },
+      {
+        "do": "tap",
+        "label": "營地「出征・東京 01」",
+        "fx": 0.5,
+        "fy": 0.925
       },
       {
         "do": "wait",
@@ -334,8 +349,8 @@
     "camp.seen 鍵": "src/scenes/CampScene.ts:52",
     "bag 鍵與 runs": "src/a1206.ts:14、185-189（commitBag）",
     "星等存檔鍵": "src/core/tokyoTenStages.ts:7 ＋ src/a1207TokyoTenSave.ts:12、22-28",
-    "略過序章按鈕": "src/scenes/BootScene.ts:40",
-    "出征點擊位置 fx/fy": "public/assets/candidates/a-1206-camp/camp-layout.json:470-483 gate.hitRectPx [17,467,205,201]，中心 (119.5,567.5)/(720,1280)",
+    "略過序章按鈕": "12/09 r4 起序章改用 src/ui1208/opening.ts:51 的頁尾返回鍵（ret: 略過序章），畫布繪製；返回鍵中心相對畫布 (0.8, 0.923)，取自實拍截圖",
+    "出征點擊位置 fx/fy": "12/09 r4 營地改版：先點掉第一次進營地的「無線電」對話框，再點下方主按鈕「出征 · 東京 01」（src/ui1208/campHud.ts:106-108，zone 212,1120,296×127 → 中心相對畫布 (0.5, 0.925)），和點大門一樣開路線選單（CampScene.ts:517、728）",
     "路線選單選擇器": "src/scenes/tokyoTenRoutePicker.ts:73（確認出征 .launch）、94（.stage-card[data-stage]）",
     "第 1 段 id": "src/core/tokyoTenStages.ts:9",
     "關卡時限 300 秒": "src/core/tokyoStages.ts:2",
