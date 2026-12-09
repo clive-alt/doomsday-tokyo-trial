@@ -1,0 +1,161 @@
+{
+  "ticket": "ART-1209-WIPE",
+  "assets": [
+    {
+      "filename": "b02_pack.png",
+      "width": 720,
+      "height": 1280,
+      "transparent": false,
+      "usage": "序章漫畫格，外星救援員把全員倒地的小隊裝入透明膠囊。",
+      "nine_slice_border_px": null,
+      "status": "verified",
+      "imagegen_prompts": [
+        "Edit image 1 into the next full-bleed portrait 9:16 comic panel. Preserve the same street plate exactly: sunset orange sky, old Japanese shopfront buildings, road perspective and cracks, retro ink line and rich warm sunset colors. Image 2 is the old panel for exact sprite placement, scale and staging; replace the open-bottom isolation dome with a closed horizontal party-size TRANSPARENT turquoise glass transport capsule, with a solid underside, warm orange rescue modules and thin glowing perimeter. Exactly the three small heroes lie unconscious side by side, clearly visible through the glass. Keep the green antennaed orange-suited alien medic of image 4 beside the capsule closing it with their handheld device. Image 3 gives exact heroes: orange/yellow chef with cap and apron, teal-clad black-haired schoolgirl with red cap and yellow bat, brown-haired bespectacled gamer with green headphones and teal tablet. Preserve image 1 street layout and Image 2 comic staging including generous foreground. Match linework, proportions and colors tightly. No letters, numbers, bubbles, logos, watermarks or readable background signage. Vertical 9:16.",
+        "Precisely edit the supplied already approved 9:16 game illustration only inside the clear transport capsule, preserving the entire scene, silhouettes, street perspective, camera, capsule and local composition. Make the schoolgirl in the center (red baseball cap, black ponytail, teal jacket, yellow bat) fully unconscious, reclined horizontal on the floor of the transport pod, with clearly closed eyes and sleeping posture; make the gamer on the right (green headphones, glasses, teal tablet) also fully unconscious and lying horizontally with clearly closed eyelids behind the glasses. The chef in yellow on the left already lies unconscious; preserve him. Everyone is safely being evacuated, no blood. Keep exactly those three characters and their identities, no additions. Keep alien medic outside the capsule, thick comic linework and color palette. No text, numbers, logos or labels. Preserve the complete image edge to edge, 9:16.",
+        "Background extraction from the supplied game panel. Isolate the lower foreground grouping ONLY as a single transparent sprite: the full orange-and-turquoise transparent horizontal transport pod containing exactly the three sleeping heroes (chef, student, gamer), and the green antennaed alien medic holding the scanner above the left side of the pod. Preserve every detail and their relative positions, the fully closed eyes and horizontal sleeping poses, no redrawing in a different style. The complete capsule including the glass, all three heroes, its shadow immediately below it, and the alien and their small cyan scanner highlight must remain. Remove the entire city scene, all pavement, all distant zombies and the sky. The rest of the canvas must have genuine transparency. Keep the exact subject scale, position and registration from the original reference if using a 9:16 canvas; alternatively crop to the full grouping bounds without clipping the antennae or capsule corners. Preserve opacity of the capsule through its glass interior, and no trace of the street outside the capsule. No text or new details."
+      ]
+    },
+    {
+      "filename": "b03_camp.png",
+      "width": 720,
+      "height": 1280,
+      "transparent": false,
+      "usage": "序章漫畫格，小隊在營地帳篷裡醒來。",
+      "nine_slice_border_px": null,
+      "status": "verified",
+      "imagegen_prompts": [
+        "New full bleed 9:16 story panel for this same 2D game. Copy the exact sprite identities, costume colors, silhouettes, expressive small chibi proportions, dark ink contour and vibrant outlined shading of the reference trio. They are the orange/yellow chef with yellow cap and apron, black-haired sporty schoolgirl with red cap teal jacket and yellow wooden baseball bat, brown-haired bespectacled gamer with green headphones and teal tablet. All three are waking up, battered and dusty, visibly relieved and safe after the rescue, in an improvised warm amber canvas camp tent. Low cots, folded blankets, warm lantern; flap behind offers a glimpse of orange dusk. Yellow bat and tablet near owners, poses distinct, make each character immediately recognizable. Background texture, detail density, palette and layer style like reference 3, and character style like references 1 and 2. Three heroes mid-lower of frame, generous quiet foreground for later game overlay. Absolutely no text, numbers, lettering, speech bubbles or watermark. Vertical 9:16."
+      ]
+    },
+    {
+      "filename": "capsule_back.png",
+      "width": 420,
+      "height": 300,
+      "transparent": true,
+      "usage": "戰敗動畫用救援膠囊後層，位於最多五名隊員角色圖層後方。",
+      "nine_slice_border_px": null,
+      "status": "verified",
+      "alpha_check": {
+        "clear_pixels": 34041,
+        "partial_pixels": 90935,
+        "opaque_pixels": 1024
+      },
+      "imagegen_prompts": [
+        "Isolated rear game sprite LAYER of an EMPTY wide horizontal alien rescue transport capsule, matching the supplied isolation dome sprite exactly in thick ink cartoon line, bright turquoise energy and warm orange industrial rubber-and-metal modules. straight front view, left-right symmetrical, 7:5 complete asset footprint, about 420x300 delivered. Shape is broad with rounded upper corners, broad low orange support cradle and two orange clamps at left and right. Designed to visibly house 5 small chibi characters side by side across the interior in gameplay. Rear layer only: deep teal inner back wall, amber rim and machinery, clear broad simple interior space, with no front glass and no foreground crossbars. Silhouette well-defined, filling a 7:5 area with tiny transparent outer padding, all edges visible. Physically transparent background outside silhouette. No text, badge, symbols, lettering or checkerboard."
+      ]
+    },
+    {
+      "filename": "capsule_front.png",
+      "width": 420,
+      "height": 300,
+      "transparent": true,
+      "usage": "戰敗動畫用救援膠囊前層，半透明玻璃疊在隊員及後層上方。",
+      "nine_slice_border_px": null,
+      "status": "verified",
+      "alpha_check": {
+        "clear_pixels": 86817,
+        "partial_pixels": 38570,
+        "opaque_pixels": 613
+      },
+      "center_glass_alpha": 41,
+      "imagegen_prompts": [
+        "Create ONLY the curved light cyan semi-transparent windshield glass front sprite fitted inside the interior opening of the supplied back sprite of an alien rescue capsule. Exact alignment, same centered orthographic scale, same 7:5 entire transparent canvas with no added/or omitted padding. The windshield aperture follows the inner dark teal area in the reference, with curved rounded upper arc, straight horizontal lower lip above the orange base, outer sides inset from left and right orange clamps, centered horizontally. Keep space around the glass entirely alpha zero. Omit all orange clamps, lightning decal, pink roof insignia, back wall, controls, base, floor, and machinery. Only a cyan glass pane with subdued turquoise tint, fine curved edge and sparse stylized glossy reflections concentrated near edges so five sprites would be easy to see behind it. Broad center physically translucent at 15 to 25 percent opacity, no opaque fill, use real alpha. Match thick hand-inked comic bright cyan reflections of reference. No backdrop, checker pattern or text. Asset will be composited over same-size 420×300 matching rear sprite."
+      ]
+    },
+    {
+      "filename": "beam.png",
+      "width": 160,
+      "height": 720,
+      "transparent": true,
+      "usage": "膠囊升空的能量光束，使用透明背景。",
+      "nine_slice_border_px": null,
+      "status": "verified",
+      "alpha_check": {
+        "clear_pixels": 51211,
+        "partial_pixels": 63885,
+        "opaque_pixels": 104
+      },
+      "imagegen_prompts": [
+        "Single isolated hand-inked turquoise/cyan alien rescue tractor beam VFX sprite for the provided 2D comic-style game sprite palette. Ultra-tall, slim VERTICAL column, designed for a 160 by 720 canvas ratio 2:9 (keep the beam that narrow even on a broader canvas; clear alpha side margins will be trimmed). Facing camera, intensely pale cyan core, layered turquoise translucent energy, graphic cyan strokes and restrained small sparkles, opens slightly at base, fades out at top and bottom. No floor, source, capsule, text, character, grid, background, or cast shadow. True transparent background and translucent outer glows. High readability in a 2D game."
+      ]
+    },
+    {
+      "filename": "frame_r.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "usage": "R 品階九宮格外框，主色 #8fa6c2。",
+      "nine_slice_border_px": 16,
+      "status": "verified",
+      "alpha_check": {
+        "clear_pixels": 13060,
+        "partial_pixels": 2510,
+        "opaque_pixels": 814
+      },
+      "imagegen_prompts": [
+        "Transparent game UI nine-slice border sprite, only a single square empty frame facing camera in strict orthographic front view. Match the attached arcade comic game icon's bold dark ink and colored hardware highlights. muted gray-blue #8fa6c2 with dark slate ink contour and small pale gray-blue edge highlights, simple restrained rectangular corners, a tiny angled metal notch per corner. Tightly centered square frame silhouette with regular straight middle spans, one simple corner detail at each corner. All material must be strictly limited to the outside 12.5% strips of the canvas on all sides, leaving the inner 75% fully transparent; thin frame with unobtrusive corners, no parts poking into the center. Output scales to a 128×128 canvas with a 16-pixel nine-slice border. Actual alpha everywhere outside the metal, no background, no tile, no checkerboard printed on the artwork, no symbols, no text or lettering."
+      ]
+    },
+    {
+      "filename": "frame_sr.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "usage": "SR 品階九宮格外框，主色 #a463ec。",
+      "nine_slice_border_px": 16,
+      "status": "verified",
+      "alpha_check": {
+        "clear_pixels": 12168,
+        "partial_pixels": 3367,
+        "opaque_pixels": 849
+      },
+      "imagegen_prompts": [
+        "Transparent game UI nine-slice border sprite, only a single square empty frame facing camera in strict orthographic front view. Match the attached arcade comic game icon's bold dark ink and colored hardware highlights. saturated violet #a463ec with deep plum ink contour and violet edge highlights, a tiny angular inset amethyst per corner contained fully inside the border. Tightly centered square frame silhouette with regular straight middle spans, one simple corner detail at each corner. All material must be strictly limited to the outside 12.5% strips of the canvas on all sides, leaving the inner 75% fully transparent; thin frame with unobtrusive corners, no parts poking into the center. Output scales to a 128×128 canvas with a 16-pixel nine-slice border. Actual alpha everywhere outside the metal, no background, no tile, no checkerboard printed on the artwork, no symbols, no text or lettering."
+      ]
+    },
+    {
+      "filename": "frame_ssr.png",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "usage": "SSR 品階九宮格外框，主色 #ffc21a，四角有星飾與外光。",
+      "nine_slice_border_px": 16,
+      "status": "verified",
+      "alpha_check": {
+        "clear_pixels": 9995,
+        "partial_pixels": 5488,
+        "opaque_pixels": 901
+      },
+      "imagegen_prompts": [
+        "Single square 2D game UI nine-slice frame asset, vivid warm GOLD #ffc21a as main metal, bright golden outer glow, hand-inked arcade-adventure cartoon style inspired by reference; ignore object silhouette, use dark outlines/colored highlights only. Orthographic screen-aligned perfectly square, exactly four tiny four-point STAR finials one per corner on a slim straight continuous rectangular gold frame. Art must fit strictly within outer 12.5% strips on all sides including the corner stars and outer glow, with clean uniform straight middle spans for 9 slicing and a fully transparent open square center occupying 75% of total canvas in each direction. Use entire canvas nearly to edge, symmetrical, tightly proportioned, frontal and flat. Crisp chunky outline, decorative depth restrained. Nothing else, no text, no UI screenshot, actual transparent background and center."
+      ]
+    },
+    {
+      "filename": "crit_burst.png",
+      "width": 160,
+      "height": 90,
+      "transparent": true,
+      "usage": "暴擊飄字底圖，橘紅爆裂星形。",
+      "nine_slice_border_px": null,
+      "status": "verified",
+      "alpha_check": {
+        "clear_pixels": 5853,
+        "partial_pixels": 8043,
+        "opaque_pixels": 504
+      },
+      "imagegen_prompts": [
+        "Create an isolated 2D combat HUD impact shape for the given outlined arcade cartoon art, one single dynamic jagged jagged-point starburst oriented horizontally with a 16:9 silhouette, at final 160×90. Main palette vivid orange-red and deep scarlet with warm amber thin bevel and dark burgundy stroke, lightly brighter flat center for overlaid game text, weight readable at small size. Sharp irregular comic impact spikes and a couple small integrated rays, close crop without clipping, actual transparency outside, no detached particle clutter. Absolutely no words, numbers, marks or characters."
+      ]
+    }
+  ],
+  "notes": [
+    "內建出圖工具未公開精確模型版本，無法確認是否為 image-2。",
+    "b02_pack 使用原始 b01 作為底圖，疊加出圖的外星救援員及膠囊；重疊區域覆蓋原本倒地的隊員。",
+    "膠囊已離線套疊五個角色樣本，角色縮放到每人最多 62×81 px；前層的中央玻璃保留半透明。",
+    "三個品階框皆以 16 px 邊寬做過離線九宮格拉伸檢查。未在 Phaser 內接入或試跑。"
+  ],
+  "generation": {
+    "tool": "內建 imagegen",
+    "model": null
+  }
+}

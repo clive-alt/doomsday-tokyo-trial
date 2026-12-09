@@ -1,14 +1,14 @@
 {
   "schema": "omnigate.provenance/1",
-  "builtAt": "2026-12-09T06:58:51.230Z",
+  "builtAt": "2026-12-09T07:14:54.263Z",
   "build": {
-    "fingerprint": "84ba3040cf444efd73f6de1c5eb30c351191c0cc06cc5f63de7bf2d24f17083f",
-    "fileCount": 465,
+    "fingerprint": "9c08dcf5191ee1259b23393853b61d93225ab3cd653fc13f405f3af4312d35db",
+    "fileCount": 475,
     "files": [
       {
-        "path": "assets/a1207GameBoot-CNZghYPZ.js",
-        "sha256": "0c9e35ca947f82625a0dbe62f3949de0a176d73e175ea33b2fb3bbced1512797",
-        "size": 1663640
+        "path": "assets/a1207GameBoot-DXqTaugp.js",
+        "sha256": "fcce9e5602edb7fd73ae7ce6097487631759b31f71176c7e9820537053e3752c",
+        "size": 1665711
       },
       {
         "path": "assets/art/bg_road.png",
@@ -2056,9 +2056,19 @@
         "size": 1605787
       },
       {
+        "path": "assets/candidates/a-1207-story/b02_pack.png",
+        "sha256": "84785275f03ad75b6fd52fcf079c7bdb68a9ade2684d42764eceacbe83196fa3",
+        "size": 1394814
+      },
+      {
         "path": "assets/candidates/a-1207-story/b03.png",
         "sha256": "e1ead599b5665674e186b9a5689325b8224ea3a0ffe16022295a4649d0f7ebd2",
         "size": 1657682
+      },
+      {
+        "path": "assets/candidates/a-1207-story/b03_camp.png",
+        "sha256": "355c1bec11607af52b3c7e7c169193ef7382789c38f406be64f9780776d92ff8",
+        "size": 1686261
       },
       {
         "path": "assets/candidates/a-1207-story/panels.json",
@@ -2089,6 +2099,46 @@
         "path": "assets/candidates/a-1207-story/team-hint.png",
         "sha256": "b0d053b80134707f3d258f8dd4c36c95b87c2bc9500a5deb67a3a948e2b7b1a3",
         "size": 5723
+      },
+      {
+        "path": "assets/candidates/a-1209-wipe/beam.png",
+        "sha256": "d4d807860feb1b3d13e9bd2654fb83af8bd690e611bbd65b42843ce329ad1bc3",
+        "size": 109449
+      },
+      {
+        "path": "assets/candidates/a-1209-wipe/capsule_back.png",
+        "sha256": "950bc32eb049685dbf5a207be282db93e6f26ed229337ee4b0449b0eaa9dbe43",
+        "size": 166601
+      },
+      {
+        "path": "assets/candidates/a-1209-wipe/capsule_front.png",
+        "sha256": "03000dea8bb2450292d7a32a02216d6cf45d3df76f12b5deb9ce91ae17260d6c",
+        "size": 65181
+      },
+      {
+        "path": "assets/candidates/a-1209-wipe/crit_burst.png",
+        "sha256": "200288ecb9f377dfebb03ddacd53fe2380b41c180ff39d3246941f1932ce5d00",
+        "size": 21015
+      },
+      {
+        "path": "assets/candidates/a-1209-wipe/frame_r.png",
+        "sha256": "3f3679d49cfa76b0f7cf990aca7437a89e04332ca82b6aae105076570effd340",
+        "size": 5064
+      },
+      {
+        "path": "assets/candidates/a-1209-wipe/frame_sr.png",
+        "sha256": "f0c247a3600e775809390a97e5d81903e346f534d16db98bd64110240d763a2a",
+        "size": 7015
+      },
+      {
+        "path": "assets/candidates/a-1209-wipe/frame_ssr.png",
+        "sha256": "45a532573b1c8191513668ed128bd2cd4e0b87b46e3cf78994a2361a99dc9fec",
+        "size": 7162
+      },
+      {
+        "path": "assets/candidates/a-1209-wipe/manifest.json",
+        "sha256": "48b4e3f74d07de7f95bd14316eff25cafbdfd4d830351466f56e66e888c2ef40",
+        "size": 14548
       },
       {
         "path": "assets/candidates/a-chibi-comic/chef-atlas.png",
@@ -2311,8 +2361,8 @@
         "size": 477588
       },
       {
-        "path": "assets/index-C5ffMnOI.js",
-        "sha256": "317c5369012d5f9f19cde88c70dcf88972ce3c107c4fddd7da6b541e7dde36b7",
+        "path": "assets/index-Bz4p7p8B.js",
+        "sha256": "1e65342748572e435e42f433616da31d85856653d0ecdaad9cb0046d8aa9a389",
         "size": 9966
       },
       {
@@ -2327,15 +2377,15 @@
       },
       {
         "path": "index.html",
-        "sha256": "8d9eb819f1d1fc270124e7b9222692a043a221210ec4243bd73ad63633a1a862",
+        "sha256": "929d05b3f0731ad4d1adc570399e666c3f2e965b80823268b84e55b6e5632d55",
         "size": 490
       }
     ]
   },
   "source": {
     "path": "../source",
-    "fingerprint": "72a8ed838ebc9fd5390e5136a31519003cb1138b71f4f7893b32b3ff74a7e230",
-    "fileCount": 669,
+    "fingerprint": "26d85a4d2903d4d185c254fcf189bcf89b59138fb3067a60a991190efbff2146",
+    "fileCount": 679,
     "copiedFrom": ".",
     "items": [
       "index.html",
