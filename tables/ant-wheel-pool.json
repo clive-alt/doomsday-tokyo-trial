@@ -1,0 +1,121 @@
+[
+ {
+  "id": "weapon_drop",
+  "pool": "wheel-event",
+  "category": "good",
+  "effect": "damage_boost",
+  "weight": 12
+ },
+ {
+  "id": "ammo_frenzy",
+  "pool": "wheel-event",
+  "category": "good",
+  "effect": "fire_rate_boost",
+  "weight": 12
+ },
+ {
+  "id": "turbo_dash",
+  "pool": "wheel-event",
+  "category": "good",
+  "effect": "speed_boost",
+  "weight": 14
+ },
+ {
+  "id": "nitro_kick",
+  "pool": "wheel-event",
+  "category": "good",
+  "effect": "speed_boost",
+  "weight": 10
+ },
+ {
+  "id": "medkit",
+  "pool": "wheel-event",
+  "category": "good",
+  "effect": "heal",
+  "weight": 10
+ },
+ {
+  "id": "airstrike",
+  "pool": "wheel-event",
+  "category": "good",
+  "effect": "airstrike",
+  "weight": 6
+ },
+ {
+  "id": "reinforcement",
+  "pool": "wheel-event",
+  "category": "good",
+  "effect": "reinforcement",
+  "weight": 8
+ },
+ {
+  "id": "gacha_ticket",
+  "pool": "wheel-event",
+  "category": "good",
+  "effect": "gacha_ticket",
+  "weight": 8
+ },
+ {
+  "id": "zombie_dance",
+  "pool": "wheel-event",
+  "category": "wacky",
+  "effect": "zombie_dance",
+  "weight": 6
+ },
+ {
+  "id": "expired_can",
+  "pool": "wheel-event",
+  "category": "wacky",
+  "effect": "canned_rage",
+  "weight": 6
+ },
+ {
+  "id": "spin_idle",
+  "pool": "wheel-event",
+  "category": "neutral",
+  "effect": "nothing",
+  "weight": 22
+ },
+ {
+  "id": "empty_can",
+  "pool": "wheel-event",
+  "category": "neutral",
+  "effect": "nothing",
+  "weight": 18
+ },
+ {
+  "id": "ammo_crate",
+  "pool": "supply",
+  "category": "supply",
+  "effect": "perm_damage",
+  "weight": 10
+ },
+ {
+  "id": "trigger_mod",
+  "pool": "supply",
+  "category": "supply",
+  "effect": "perm_fire_rate",
+  "weight": 10
+ },
+ {
+  "id": "engine_tune",
+  "pool": "supply",
+  "category": "supply",
+  "effect": "perm_speed",
+  "weight": 8
+ },
+ {
+  "id": "armor_plate",
+  "pool": "supply",
+  "category": "supply",
+  "effect": "max_hp",
+  "weight": 8
+ },
+ {
+  "id": "big_medkit",
+  "pool": "supply",
+  "category": "supply",
+  "effect": "heal",
+  "weight": 6
+ }
+]

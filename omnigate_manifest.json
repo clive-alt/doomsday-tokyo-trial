@@ -1,0 +1,958 @@
+{
+  "schema_version": "1.1",
+  "submission_info": {
+    "filled_by": "OmniGate 試填（模擬沒有原始碼的開發方 AI，只看建置與實玩）",
+    "date": "2026-12-09"
+  },
+  "project_meta": {
+    "game_name_zh": "末日轉輪：倖存者小隊",
+    "game_name_en": "Doomsday Wheel Squad",
+    "project_code": "ANT-9242",
+    "app_version": "0.1.0+9242",
+    "project_scale": "casual_h5",
+    "has_backend": false,
+    "core_loop": "營地整隊→東京出征選段→自動前進打殭屍、機會命運轉輪給增益→限時擊敗頭目拿星與結晶→回營地招募角色升星",
+    "target_platforms": [
+      "h5_mobile"
+    ],
+    "target_markets": [],
+    "supported_languages": [
+      "zh-Hant"
+    ],
+    "monetization_model": "iap_only"
+  },
+  "entity_mapping": {
+    "primary_unit_name": "倖存者角色",
+    "secondary_progression_name": "星級",
+    "core_stage_name": "東京路段",
+    "random_acquisition_name": "無線電招募"
+  },
+  "checklist": [
+    {
+      "id": "M2_STATE_MACHINE",
+      "parts": {
+        "boot_load": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "step",
+              "label": "畫布出現"
+            },
+            {
+              "type": "screenshot",
+              "name": "home"
+            }
+          ]
+        },
+        "enter_stage": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "step",
+              "label": "確認出征"
+            },
+            {
+              "type": "screenshot",
+              "name": "battle-start"
+            }
+          ]
+        },
+        "core_interaction": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "screenshot",
+              "name": "battle-progress"
+            }
+          ]
+        },
+        "win_loss": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "screenshot",
+              "name": "settled"
+            }
+          ]
+        },
+        "settlement": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "screenshot",
+              "name": "settled"
+            }
+          ]
+        },
+        "reward_credited": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "screenshot",
+              "name": "settled"
+            },
+            {
+              "type": "rule",
+              "id": "R3_FIRST_RUN_SETTLES"
+            }
+          ]
+        },
+        "return_lobby": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "build",
+              "contains": "回營地"
+            }
+          ],
+          "notes": "結算面板有回營地按鈕"
+        }
+      }
+    },
+    {
+      "id": "M2_FIRST_GOAL",
+      "parts": {
+        "goal_visible": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "screenshot",
+              "name": "home"
+            }
+          ],
+          "notes": "進營地即提示點設施"
+        }
+      }
+    },
+    {
+      "id": "M2_HIT_FEEDBACK",
+      "parts": {
+        "damage_numbers": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "screenshot",
+              "name": "battle-progress"
+            }
+          ]
+        },
+        "hit_flash": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "build",
+              "contains": "setTintFill"
+            }
+          ]
+        },
+        "screen_shake": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "build",
+              "contains": "shake("
+            }
+          ]
+        },
+        "skill_fx": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "assets/vfx/"
+            }
+          ]
+        },
+        "hp_tween": {
+          "status": "not_started"
+        }
+      }
+    },
+    {
+      "id": "M2_AUDIO_HAPTICS",
+      "parts": {
+        "bgm": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "assets/candidates/a-1206-r4-art/music/theme_a.m4a"
+            }
+          ]
+        },
+        "sfx": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "assets/candidates/a-1206-r4-art/sfx/hit_chop.m4a"
+            }
+          ]
+        },
+        "result_sfx": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "assets/candidates/a-1206-r4-art/sfx/wave_clear.m4a"
+            }
+          ]
+        },
+        "haptics": {
+          "status": "not_started"
+        },
+        "audio_toggle": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "step",
+              "label": "右上聲音按鈕"
+            },
+            {
+              "type": "screenshot",
+              "name": "tour-sound"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "M2_KNOWN_BUGS",
+      "parts": {
+        "bug_list": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "note",
+              "text": "低幀率裝置上移動與計時不同步，遊戲速度變慢導致超時拿 0 星（已回報待修）"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "M3_CORE_SCREENS",
+      "parts": {
+        "lobby": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "screenshot",
+              "name": "home"
+            }
+          ]
+        },
+        "battle": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "screenshot",
+              "name": "battle-start"
+            }
+          ]
+        },
+        "primary_unit": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "step",
+              "label": "隊伍整備"
+            },
+            {
+              "type": "screenshot",
+              "name": "tour-team"
+            }
+          ]
+        },
+        "shop": {
+          "status": "not_started",
+          "notes": "本版無商店"
+        },
+        "random_acq": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "step",
+              "label": "無線電招募"
+            },
+            {
+              "type": "screenshot",
+              "name": "tour-recruit"
+            }
+          ]
+        },
+        "quest": {
+          "status": "not_started"
+        },
+        "bag": {
+          "status": "in_progress",
+          "notes": "巡防哨站有背包資訊列，無獨立背包畫面"
+        },
+        "settings": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "screenshot",
+              "name": "tour-sound"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "M3_ICONS",
+      "parts": {
+        "favicon_og": {
+          "status": "not_started"
+        },
+        "currency_icons": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "screenshot",
+              "name": "home"
+            }
+          ]
+        },
+        "rarity_frames": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "step",
+              "label": "角色圖鑑"
+            },
+            {
+              "type": "screenshot",
+              "name": "tour-codex"
+            }
+          ]
+        },
+        "red_dot": {
+          "status": "not_started"
+        }
+      }
+    },
+    {
+      "id": "M3_BTN_3STATE",
+      "parts": {
+        "pressed": {
+          "status": "not_started"
+        },
+        "disabled": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "step",
+              "label": "無線電招募"
+            },
+            {
+              "type": "screenshot",
+              "name": "tour-recruit"
+            }
+          ],
+          "notes": "結晶不足時招募按鈕置灰並顯示還差多少"
+        }
+      }
+    },
+    {
+      "id": "M3_EMPTY_STATES",
+      "parts": {
+        "empty": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "step",
+              "label": "巡防哨站"
+            },
+            {
+              "type": "screenshot",
+              "name": "tour-patrol"
+            }
+          ],
+          "notes": "未放角色卡時提示先放卡"
+        }
+      }
+    },
+    {
+      "id": "M3_LOADING_BAR",
+      "parts": {
+        "splash": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "screenshot",
+              "name": "reloaded"
+            }
+          ]
+        },
+        "progress": {
+          "status": "not_started",
+          "notes": "只有文字『載入中』，沒有進度條"
+        }
+      }
+    },
+    {
+      "id": "M3_CONFIRM_MODAL",
+      "parts": {
+        "confirm": {
+          "status": "not_started",
+          "notes": "招募直接執行，沒有二次確認"
+        },
+        "reward_popup": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "screenshot",
+              "name": "settled"
+            }
+          ]
+        },
+        "toast": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "screenshot",
+              "name": "home"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "M3_NUM_FORMAT",
+      "parts": {
+        "abbrev": {
+          "status": "not_started",
+          "notes": "目前數值都很小"
+        }
+      }
+    },
+    {
+      "id": "M3_SAFE_AREA",
+      "parts": {
+        "safe_area": {
+          "status": "not_started"
+        },
+        "aspect": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "screenshot",
+              "name": "home"
+            }
+          ],
+          "notes": "FIT 等比縮放上下留黑"
+        },
+        "hit_target": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "build",
+              "contains": "min-height:44px"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "M3_I18N_OVERFLOW",
+      "parts": {
+        "i18n_text": {
+          "status": "not_started",
+          "notes": "只有繁中"
+        },
+        "autofit": {
+          "status": "in_progress"
+        }
+      }
+    },
+    {
+      "id": "M3_FOLDABLE_H5KB",
+      "parts": {
+        "resize": {
+          "status": "in_progress"
+        },
+        "colorblind": {
+          "status": "not_started"
+        }
+      }
+    },
+    {
+      "id": "M5_AUTH_DELETE",
+      "parts": {
+        "guest": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "screenshot",
+              "name": "home"
+            },
+            {
+              "type": "rule",
+              "id": "R3_FIRST_RUN_SETTLES"
+            }
+          ],
+          "notes": "免登入直接玩，進度存本機"
+        },
+        "delete": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "build",
+              "contains": "重置進度"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "M5_RECONNECT_LOCK",
+      "parts": {
+        "debounce": {
+          "status": "in_progress"
+        }
+      }
+    },
+    {
+      "id": "M5_FORCE_UPDATE",
+      "parts": {
+        "cache_bust": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "assets/a1207GameBoot-Bxf4aiL2.js"
+            }
+          ],
+          "notes": "檔名帶雜湊"
+        }
+      }
+    },
+    {
+      "id": "M5_FTUE_RECOVERY",
+      "parts": {
+        "ftue": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "screenshot",
+              "name": "battle-start"
+            }
+          ]
+        },
+        "ftue_skip": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "step",
+              "label": "略過序章"
+            }
+          ]
+        },
+        "ftue_resume": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "rule",
+              "id": "R3_FIRST_RUN_SETTLES"
+            },
+            {
+              "type": "screenshot",
+              "name": "reloaded"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "M5_MAIL_BAG_RED",
+      "parts": {
+        "bag": {
+          "status": "in_progress"
+        },
+        "red_dot": {
+          "status": "not_started"
+        }
+      }
+    },
+    {
+      "id": "M5_BATTLE_ASSIST",
+      "parts": {
+        "auto": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "screenshot",
+              "name": "battle-start"
+            }
+          ],
+          "notes": "普攻自動、轉輪每 5 秒自動轉"
+        },
+        "speed": {
+          "status": "not_started",
+          "notes": "只顯示 x1.0"
+        },
+        "sweep": {
+          "status": "not_started"
+        },
+        "fail_guide": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "build",
+              "contains": "回營可再挑戰"
+            }
+          ]
+        },
+        "retry_fast": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "screenshot",
+              "name": "settled"
+            }
+          ],
+          "notes": "結算顯示本關可重刷"
+        }
+      }
+    },
+    {
+      "id": "M5_LIVEOPS_OPEN",
+      "parts": {
+        "daily_login": {
+          "status": "not_started"
+        },
+        "free_draw_cd": {
+          "status": "not_started"
+        },
+        "online_chest": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "step",
+              "label": "巡防哨站"
+            },
+            {
+              "type": "screenshot",
+              "name": "tour-patrol"
+            }
+          ],
+          "notes": "營地巡邏放置收益"
+        }
+      }
+    },
+    {
+      "id": "M5_LIVEOPS_CYCLE",
+      "parts": {
+        "cycle_plan": {
+          "status": "not_started"
+        }
+      }
+    },
+    {
+      "id": "M5_SOCIAL_CHAT",
+      "parts": {
+        "share": {
+          "status": "not_started"
+        }
+      }
+    },
+    {
+      "id": "M5_EDGE_TIME_PAUSE",
+      "parts": {
+        "bg_pause": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "build",
+              "contains": "visibilitychange"
+            }
+          ]
+        },
+        "atomic_save": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "build",
+              "contains": "transact"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "M5_QUESTS",
+      "parts": {
+        "main_quest": {
+          "status": "in_progress",
+          "notes": "只有關卡路線解鎖下一站，沒有任務列表"
+        },
+        "daily_weekly": {
+          "status": "not_started"
+        },
+        "achievements": {
+          "status": "not_started"
+        },
+        "quest_claim": {
+          "status": "not_started"
+        }
+      }
+    },
+    {
+      "id": "M5_GROWTH_ASSIST",
+      "parts": {
+        "bag_ops": {
+          "status": "not_started"
+        },
+        "one_click": {
+          "status": "not_started"
+        },
+        "codex_reward": {
+          "status": "not_started",
+          "notes": "圖鑑只顯示擁有狀態，沒有收集獎勵"
+        },
+        "battle_stats": {
+          "status": "not_started"
+        }
+      }
+    },
+    {
+      "id": "M5_LAUNCH_OPS",
+      "parts": {
+        "remote_push": {
+          "status": "not_started"
+        },
+        "survey": {
+          "status": "not_started"
+        },
+        "creative_mode": {
+          "status": "not_started"
+        },
+        "ab_flags": {
+          "status": "not_started"
+        },
+        "cs_diag": {
+          "status": "not_started"
+        },
+        "guest_recovery": {
+          "status": "not_started"
+        }
+      }
+    }
+  ],
+  "systems": [
+    {
+      "name": "東京出征（關卡路線）",
+      "category": "core_play",
+      "evidence": [
+        {
+          "type": "step",
+          "label": "營地「東京出征」"
+        },
+        {
+          "type": "screenshot",
+          "name": "route"
+        }
+      ]
+    },
+    {
+      "name": "機會命運轉輪",
+      "category": "core_play",
+      "evidence": [
+        {
+          "type": "screenshot",
+          "name": "battle-start"
+        }
+      ],
+      "notes": "戰鬥中每 5 秒自動轉一次給增益"
+    },
+    {
+      "name": "無線電招募",
+      "category": "growth",
+      "evidence": [
+        {
+          "type": "step",
+          "label": "無線電招募"
+        },
+        {
+          "type": "screenshot",
+          "name": "tour-recruit"
+        }
+      ]
+    },
+    {
+      "name": "隊伍整備與升星",
+      "category": "growth",
+      "evidence": [
+        {
+          "type": "step",
+          "label": "隊伍整備"
+        },
+        {
+          "type": "screenshot",
+          "name": "tour-team"
+        }
+      ]
+    },
+    {
+      "name": "角色圖鑑",
+      "category": "growth",
+      "evidence": [
+        {
+          "type": "step",
+          "label": "角色圖鑑"
+        },
+        {
+          "type": "screenshot",
+          "name": "tour-codex"
+        }
+      ]
+    },
+    {
+      "name": "營地巡邏（放置收益）",
+      "category": "growth",
+      "evidence": [
+        {
+          "type": "step",
+          "label": "巡防哨站"
+        },
+        {
+          "type": "screenshot",
+          "name": "tour-patrol"
+        }
+      ]
+    }
+  ],
+  "data_tables": {
+    "disclosure_mode": "sampled_masked",
+    "_note": "末日轉輪的數值寫在程式裡（打包進 JS），沒有獨立的表檔；以下由開發方從原始碼匯出完整列交給 OmniGate",
+    "tables": [
+      {
+        "name": "倖存者角色表",
+        "std_no": [
+          1
+        ],
+        "rows": 8,
+        "columns": [
+          "id",
+          "name",
+          "rarity",
+          "role",
+          "damage",
+          "fireRateMs",
+          "maxHpBonus",
+          "inPool"
+        ],
+        "column_map": {
+          "unit_id": "id",
+          "atk": "damage"
+        },
+        "sample_file": "tables/ant-survivors.json",
+        "sha256": "61ba7ac5053e6bf5af15fee498929cbeb4a360cb7461a58892af7fc7cef5491c"
+      },
+      {
+        "name": "敵人表",
+        "std_no": [
+          12
+        ],
+        "rows": 4,
+        "columns": [
+          "id",
+          "name",
+          "hp",
+          "speed",
+          "damage",
+          "size",
+          "weight",
+          "minDistance",
+          "boss"
+        ],
+        "column_map": {
+          "enemy_id": "id",
+          "stats": "hp"
+        },
+        "sample_file": "tables/ant-enemies.json",
+        "sha256": "eae5ed4c4f6ecde16458f5fbb263719eb463cc73255f2f39aae15e34f172e3d9"
+      },
+      {
+        "name": "東京關卡表",
+        "std_no": [
+          14
+        ],
+        "rows": 5,
+        "columns": [
+          "id",
+          "chapter",
+          "name",
+          "bossId",
+          "rank",
+          "mix"
+        ],
+        "column_map": {
+          "stage_id": "id",
+          "chapter_id": "chapter"
+        },
+        "sample_file": "tables/ant-tokyo-stages.json",
+        "sha256": "bce99c661b28661bac2232317f4ae0ac154e2f10e9593246ff1a10f7949cb30e"
+      },
+      {
+        "name": "轉輪事件與補給權重表",
+        "std_no": [
+          20
+        ],
+        "rows": 17,
+        "columns": [
+          "id",
+          "pool",
+          "category",
+          "effect",
+          "weight"
+        ],
+        "column_map": {
+          "chest_id": "id",
+          "pool_id": "pool"
+        },
+        "sample_file": "tables/ant-wheel-pool.json",
+        "sha256": "7c3fc20ebba53f00b8c6d562ebabdae46b82115d619dcf78a748297f66e6bbc7"
+      },
+      {
+        "name": "商店抽卡道具池",
+        "std_no": [
+          21
+        ],
+        "rows": 5,
+        "columns": [
+          "pool_id",
+          "banner_type",
+          "id",
+          "count",
+          "base_rate"
+        ],
+        "column_map": {
+          "unit_id": "id"
+        },
+        "sample_file": "tables/ant-draw-items.json",
+        "sha256": "4cbecb0af2dd1ed857c273a2823c94e64e02ce6e6444f3754a58e06c2a206226"
+      },
+      {
+        "name": "營地商店商品表",
+        "std_no": [
+          27
+        ],
+        "rows": 4,
+        "columns": [
+          "goods_id",
+          "cost_val",
+          "count"
+        ],
+        "column_map": {},
+        "sample_file": "tables/ant-shop-items.json",
+        "sha256": "9439e410a674f4fa094c350dc423462e04abd7159b83924991fb19d0700cbcd6"
+      }
+    ],
+    "economy": {
+      "content_days": 1,
+      "content_days_method": "東京 5 段關卡、每段 4–5 分鐘，加營地巡邏重玩；目前沒有日常任務或活動延長內容"
+    }
+  }
+}

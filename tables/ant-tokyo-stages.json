@@ -1,0 +1,42 @@
+[
+ {
+  "id": "shibuya",
+  "chapter": "tokyo",
+  "name": "澀谷十字路口",
+  "bossId": "tokyo_shibuya",
+  "rank": "mini",
+  "mix": "65/30/5"
+ },
+ {
+  "id": "shinjuku",
+  "chapter": "tokyo",
+  "name": "新宿歌舞伎町",
+  "bossId": "tokyo_shinjuku",
+  "rank": "mini",
+  "mix": "45/45/10"
+ },
+ {
+  "id": "akihabara",
+  "chapter": "tokyo",
+  "name": "秋葉原電器街",
+  "bossId": "tokyo_akihabara",
+  "rank": "mini",
+  "mix": "50/35/15"
+ },
+ {
+  "id": "asakusa",
+  "chapter": "tokyo",
+  "name": "淺草雷門",
+  "bossId": "tokyo_asakusa",
+  "rank": "mini",
+  "mix": "55/15/30"
+ },
+ {
+  "id": "skytree",
+  "chapter": "tokyo",
+  "name": "東京晴空塔",
+  "bossId": "tokyo_skytree",
+  "rank": "final",
+  "mix": "42/33/25"
+ }
+]

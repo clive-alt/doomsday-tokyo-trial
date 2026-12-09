@@ -1,0 +1,37 @@
+[
+ {
+  "pool_id": "draw-items",
+  "banner_type": "item",
+  "id": "training-manual",
+  "count": 10,
+  "base_rate": 0.35
+ },
+ {
+  "pool_id": "draw-items",
+  "banner_type": "item",
+  "id": "salvage-gear",
+  "count": 20,
+  "base_rate": 0.3
+ },
+ {
+  "pool_id": "draw-items",
+  "banner_type": "item",
+  "id": "supply-coin",
+  "count": 1000,
+  "base_rate": 0.2
+ },
+ {
+  "pool_id": "draw-items",
+  "banner_type": "item",
+  "id": "badge-bronze",
+  "count": 2,
+  "base_rate": 0.1
+ },
+ {
+  "pool_id": "draw-items",
+  "banner_type": "item",
+  "id": "badge-silver",
+  "count": 1,
+  "base_rate": 0.05
+ }
+]

@@ -127,6 +127,128 @@
       {
         "do": "screenshot",
         "name": "reloaded"
+      },
+      {
+        "do": "sleep",
+        "ms": 6000
+      },
+      {
+        "do": "screenshot",
+        "name": "camp-after-run"
+      },
+      {
+        "do": "tap",
+        "label": "右上聲音按鈕",
+        "fx": 0.92,
+        "fy": 0.049,
+        "optional": true
+      },
+      {
+        "do": "sleep",
+        "ms": 1200
+      },
+      {
+        "do": "screenshot",
+        "name": "tour-sound"
+      },
+      {
+        "do": "navigate"
+      },
+      {
+        "do": "sleep",
+        "ms": 9000
+      },
+      {
+        "do": "tap",
+        "label": "無線電招募",
+        "fx": 0.813,
+        "fy": 0.409,
+        "optional": true
+      },
+      {
+        "do": "sleep",
+        "ms": 7000
+      },
+      {
+        "do": "screenshot",
+        "name": "tour-recruit"
+      },
+      {
+        "do": "navigate"
+      },
+      {
+        "do": "sleep",
+        "ms": 9000
+      },
+      {
+        "do": "tap",
+        "label": "隊伍整備",
+        "fx": 0.507,
+        "fy": 0.469,
+        "optional": true
+      },
+      {
+        "do": "sleep",
+        "ms": 2500
+      },
+      {
+        "do": "screenshot",
+        "name": "tour-team"
+      },
+      {
+        "do": "navigate"
+      },
+      {
+        "do": "sleep",
+        "ms": 9000
+      },
+      {
+        "do": "tap",
+        "label": "巡防哨站",
+        "fx": 0.499,
+        "fy": 0.337,
+        "optional": true
+      },
+      {
+        "do": "sleep",
+        "ms": 2500
+      },
+      {
+        "do": "screenshot",
+        "name": "tour-patrol"
+      },
+      {
+        "do": "navigate"
+      },
+      {
+        "do": "sleep",
+        "ms": 9000
+      },
+      {
+        "do": "tap",
+        "label": "隊伍整備",
+        "fx": 0.507,
+        "fy": 0.469,
+        "optional": true
+      },
+      {
+        "do": "sleep",
+        "ms": 3000
+      },
+      {
+        "do": "tap",
+        "label": "角色圖鑑",
+        "fx": 0.621,
+        "fy": 0.139,
+        "optional": true
+      },
+      {
+        "do": "sleep",
+        "ms": 2500
+      },
+      {
+        "do": "screenshot",
+        "name": "tour-codex"
       }
     ]
   },
@@ -146,7 +268,7 @@
     "stageTimeLimitMs": 300000
   },
   "_sources": {
-    "build.dir": "share/pages-publish-9242-1208（GitHub Pages repo，commit 1acb6ca，尚未 push）",
+    "build.dir": "share/pages-publish-9242-1208（GitHub Pages repo，已上線）",
     "build.compareWith": "share/release-9242-r1/dist（附 omnigate.provenance.json，來源快照在 ../source）",
     "run.host + mountPath": "src/core/publicRelease9242.ts:4-6（只在 https＋正式網域＋/doomsday-tokyo-trial/ 套正式設定）；網域寫死在建置 assets/index-DZuzjbHE.js",
     "存檔命名空間 a1208-batchroles": "src/core/publicRelease9242.ts:13（正式旗標含 batchroles=1）＋ src/a1206Roster.ts:58",

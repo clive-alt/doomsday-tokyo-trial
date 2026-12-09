@@ -1,0 +1,75 @@
+[
+ {
+  "id": "rookie",
+  "name": "阿傑・菜鳥巡警",
+  "rarity": "R",
+  "role": "手槍",
+  "damage": 10,
+  "fireRateMs": 520,
+  "maxHpBonus": 10
+ },
+ {
+  "id": "chef",
+  "name": "胖虎・炸雞主廚",
+  "rarity": "R",
+  "role": "霰彈",
+  "damage": 14,
+  "fireRateMs": 700,
+  "maxHpBonus": 25
+ },
+ {
+  "id": "nurse",
+  "name": "小雨・夜班護理師",
+  "rarity": "SR",
+  "role": "衝鋒槍",
+  "damage": 9,
+  "fireRateMs": 360,
+  "maxHpBonus": 20
+ },
+ {
+  "id": "mechanic",
+  "name": "老K・改裝技師",
+  "rarity": "SR",
+  "role": "釘槍",
+  "damage": 18,
+  "fireRateMs": 600,
+  "maxHpBonus": 20
+ },
+ {
+  "id": "otaku",
+  "name": "阿宅・電競狙擊手",
+  "rarity": "SR",
+  "role": "狙擊",
+  "damage": 34,
+  "fireRateMs": 1000,
+  "maxHpBonus": 5
+ },
+ {
+  "id": "grandma",
+  "name": "鐵拖鞋阿嬤",
+  "rarity": "SSR",
+  "role": "飛拖鞋",
+  "damage": 42,
+  "fireRateMs": 560,
+  "maxHpBonus": 40
+ },
+ {
+  "id": "ronin",
+  "name": "浪人・霧島",
+  "rarity": "SSR",
+  "role": "雙刀投擲",
+  "damage": 30,
+  "fireRateMs": 340,
+  "maxHpBonus": 25
+ },
+ {
+  "id": "paratrooper",
+  "name": "空降民兵",
+  "rarity": "R",
+  "role": "步槍",
+  "damage": 12,
+  "fireRateMs": 450,
+  "maxHpBonus": 0,
+  "inPool": false
+ }
+]

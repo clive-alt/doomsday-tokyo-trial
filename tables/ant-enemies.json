@@ -1,0 +1,41 @@
+[
+ {
+  "id": "walker",
+  "name": "遊蕩屍",
+  "hp": 30,
+  "speed": 40,
+  "damage": 6,
+  "size": 1,
+  "weight": 10
+ },
+ {
+  "id": "runner",
+  "name": "狂奔屍",
+  "hp": 18,
+  "speed": 115,
+  "damage": 5,
+  "size": 0.85,
+  "weight": 6,
+  "minDistance": 300
+ },
+ {
+  "id": "brute",
+  "name": "肥胖爆漿屍",
+  "hp": 130,
+  "speed": 24,
+  "damage": 14,
+  "size": 1.45,
+  "weight": 3,
+  "minDistance": 900
+ },
+ {
+  "id": "road_king",
+  "name": "公路屍王",
+  "hp": 2400,
+  "speed": 16,
+  "damage": 25,
+  "size": 2.6,
+  "weight": 0,
+  "boss": true
+ }
+]
