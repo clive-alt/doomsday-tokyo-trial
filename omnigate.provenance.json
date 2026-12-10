@@ -1,9 +1,9 @@
 {
   "schema": "omnigate.provenance/1",
-  "builtAt": "2026-12-10T05:35:36.619Z",
+  "builtAt": "2026-12-10T05:54:18.342Z",
   "build": {
-    "fingerprint": "25f2459b778f71dbc5273e2166037d9acc6d497eb5deea52b1f7bb22bff111a5",
-    "fileCount": 257,
+    "fingerprint": "829a5f606864be584a9f90bffe1b6e4226e58f3606ea96bf0534c921c5b1d25d",
+    "fileCount": 262,
     "files": [
       {
         "path": "apple-touch-icon.png",
@@ -11,14 +11,14 @@
         "size": 75434
       },
       {
-        "path": "assets/a1206-B7yXJhLn.js",
-        "sha256": "aa0270c6fe16ad7d73ce3ca46fe362100f34112119c478746d248eca0d12f651",
-        "size": 1260665
+        "path": "assets/a1206-DU4NiAhe.js",
+        "sha256": "b57d1a9c43b6e925c4e687f6ca7f01122402db9783fd6baba93219b9f536422e",
+        "size": 1260892
       },
       {
-        "path": "assets/a1207GameBoot-B42HW64z.js",
-        "sha256": "55c77fd89c7c11b5789b635b16a7e42da9b3d5ce79289eaec284696dce2898d6",
-        "size": 498190
+        "path": "assets/a1207GameBoot-Bx2ZG6dT.js",
+        "sha256": "9a3109b3b32f8e245f37c29172e4a6c9a4b96a536abb26f735626c7799b93bcb",
+        "size": 502156
       },
       {
         "path": "assets/candidates/a-1206-camp/actors/arcade-geek/camp.atlas.json",
@@ -876,6 +876,31 @@
         "size": 18135
       },
       {
+        "path": "assets/candidates/ui-1209-v2/camp-cta-sortie.png",
+        "sha256": "5dc93151c077220d27702cca44c178021e95fb58b62ddf3111874a0e606d5bd9",
+        "size": 129474
+      },
+      {
+        "path": "assets/candidates/ui-1209-v2/camp-header-bar.png",
+        "sha256": "7f0165ddf36140c25b731afbea133bb1e8cc8bbe89a6f006bcfab6dc2f8b6f8d",
+        "size": 74526
+      },
+      {
+        "path": "assets/candidates/ui-1209-v2/camp-patrol-icon.png",
+        "sha256": "b1ac5f64a59d7cd393bc92422c2f6f9e8de56aee9765fbc2b5ca64991e2dd599",
+        "size": 21878
+      },
+      {
+        "path": "assets/candidates/ui-1209-v2/camp-side-btn.png",
+        "sha256": "203479b3dac036ecb06ac1ad4642d8b6204dd11388a5c87af2cf17d57db7df78",
+        "size": 30713
+      },
+      {
+        "path": "assets/candidates/ui-1209-v2/camp-sub-btn.png",
+        "sha256": "7355715044b31ad4887cd1498f0419b0adfc73733ffe191492bc201440aecd35",
+        "size": 70066
+      },
+      {
         "path": "assets/candidates/ui-1209-v2/fusion-core-idle.png",
         "sha256": "f839ff5fadb9c6feaba21f7ba1abc0d01a84109303fa6364b00153cfec1cceb3",
         "size": 184040
@@ -1086,8 +1111,8 @@
         "size": 6599
       },
       {
-        "path": "assets/index-B1h6FGBR.js",
-        "sha256": "1772a7a6953e6aa1487ea50c942569363b8b3bba562497a739975d3d87f47893",
+        "path": "assets/index-DNPmjtED.js",
+        "sha256": "dae7db3653af0486d049e00a739129c5dd1bb55ce0e38f54e076d3da4f970864",
         "size": 17599
       },
       {
@@ -1096,8 +1121,8 @@
         "size": 779
       },
       {
-        "path": "assets/serverLink-CoK5Mn73.js",
-        "sha256": "98b3c6610c02c1e837e9b0161669e8e5f624be4a3d5ab82950b8f0f18a2fa2e9",
+        "path": "assets/serverLink-itS2g05Y.js",
+        "sha256": "4e7703ea068802f648dc8234597728b1e89f751488458654cb81347fa7ff5b84",
         "size": 11302
       },
       {
@@ -1282,7 +1307,7 @@
       },
       {
         "path": "index.html",
-        "sha256": "6c5826f7e732edc496867f1d37c29693cfe2563834f1ba790d6e3767b4685f2c",
+        "sha256": "ebfdcc53c18d1fea33cb6b310a0456171280aa86eff74228d39b12737be8064c",
         "size": 1604
       },
       {
@@ -1294,8 +1319,8 @@
   },
   "source": {
     "path": "../source",
-    "fingerprint": "f3eb8163c8cee0fb450159f0093cdccf73a2f50beae804c1036fb07f7c712af7",
-    "fileCount": 1295,
+    "fingerprint": "90862afc3f8996db18329648caa1ea07942e3e7c7188fa00cd45470f236a280b",
+    "fileCount": 1301,
     "copiedFrom": ".",
     "items": [
       "index.html",
