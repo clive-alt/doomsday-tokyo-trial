@@ -1,0 +1,81 @@
+{
+ "table": "每週任務與週活躍寶箱表",
+ "std_no": [
+  35
+ ],
+ "note": "12/10 補齊 P1 標準表；與 std34 共用計數事件與領獎模型",
+ "rows": [
+  {
+   "weekly_id": "wk_sortie_10",
+   "part": "task",
+   "condition_type": "tokyo_sortie_result_count",
+   "target_val": 10,
+   "score": 30,
+   "chest_tier": 0,
+   "chest_rewards": []
+  },
+  {
+   "weekly_id": "wk_recruit_5",
+   "part": "task",
+   "condition_type": "recruit_count",
+   "target_val": 5,
+   "score": 25,
+   "chest_tier": 0,
+   "chest_rewards": []
+  },
+  {
+   "weekly_id": "wk_level_5",
+   "part": "task",
+   "condition_type": "character_level_up_count",
+   "target_val": 5,
+   "score": 25,
+   "chest_tier": 0,
+   "chest_rewards": []
+  },
+  {
+   "weekly_id": "wk_patrol_5",
+   "part": "task",
+   "condition_type": "patrol_claim_count",
+   "target_val": 5,
+   "score": 20,
+   "chest_tier": 0,
+   "chest_rewards": []
+  },
+  {
+   "weekly_id": "wk_chest_1",
+   "part": "chest",
+   "condition_type": "weekly_score",
+   "target_val": 50,
+   "score": 50,
+   "chest_tier": 1,
+   "chest_rewards": [
+    {
+     "item_id": "supply-coin",
+     "count": 1200
+    },
+    {
+     "item_id": "training-manual",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "weekly_id": "wk_chest_2",
+   "part": "chest",
+   "condition_type": "weekly_score",
+   "target_val": 100,
+   "score": 100,
+   "chest_tier": 2,
+   "chest_rewards": [
+    {
+     "item_id": "target-ticket",
+     "count": 1
+    },
+    {
+     "item_id": "recovery-capsule",
+     "count": 2
+    }
+   ]
+  }
+ ]
+}

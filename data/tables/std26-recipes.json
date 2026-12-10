@@ -1,0 +1,92 @@
+{
+ "table": "道具合成與卡牌融合配方表",
+ "std_no": [
+  26
+ ],
+ "note": "12/10 補齊 P1 標準表；直接對齊 src/core/chefStove.ts 與 src/core/fusion.ts",
+ "rows": [
+  {
+   "recipe_id": "stove-hot-soup",
+   "station": "chef_stove",
+   "input_items": [
+    {
+     "item_id": "canned-ration",
+     "count": 2
+    },
+    {
+     "item_id": "medkit",
+     "count": 1
+    }
+   ],
+   "output_item": {
+    "item_id": "stove-hot-soup",
+    "count": 1
+   },
+   "success_rate": 1.0
+  },
+  {
+   "recipe_id": "stove-energy-bento",
+   "station": "chef_stove",
+   "input_items": [
+    {
+     "item_id": "canned-ration",
+     "count": 1
+    },
+    {
+     "item_id": "salvage-gear",
+     "count": 3
+    }
+   ],
+   "output_item": {
+    "item_id": "stove-energy-bento",
+    "count": 1
+   },
+   "success_rate": 1.0
+  },
+  {
+   "recipe_id": "fusion-r-3",
+   "station": "card_fusion",
+   "input_items": [
+    {
+     "item_id": "dupcard-R",
+     "count": 3
+    }
+   ],
+   "output_item": {
+    "item_id": "pool-R-or-SR",
+    "count": 1
+   },
+   "success_rate": 0.15
+  },
+  {
+   "recipe_id": "fusion-sr-3",
+   "station": "card_fusion",
+   "input_items": [
+    {
+     "item_id": "dupcard-SR",
+     "count": 3
+    }
+   ],
+   "output_item": {
+    "item_id": "pool-SR-or-SSR",
+    "count": 1
+   },
+   "success_rate": 0.1
+  },
+  {
+   "recipe_id": "fusion-target-5",
+   "station": "card_fusion",
+   "input_items": [
+    {
+     "item_id": "dupcard-same-rarity",
+     "count": 5
+    }
+   ],
+   "output_item": {
+    "item_id": "selected-same-rarity",
+    "count": 1
+   },
+   "success_rate": 1.0
+  }
+ ]
+}

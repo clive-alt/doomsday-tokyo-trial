@@ -1,0 +1,34 @@
+{
+ "table": "敏感詞過濾庫與預設稱號表",
+ "std_no": [
+  45
+ ],
+ "note": "12/10 補齊 P1 標準表；供改名檢查與個人檔案使用",
+ "rows": [
+  {
+   "entry_id": "filter_default",
+   "regex_blacklists": [
+    "admin",
+    "gm_",
+    "official",
+    "fuck",
+    "shit",
+    "操你",
+    "幹你"
+   ],
+   "default_avatar_ids": [
+    "chef",
+    "baseball-student",
+    "arcade-geek",
+    "weather-observer",
+    "herbalist"
+   ],
+   "default_titles": [
+    "東京倖存者",
+    "轉輪好手",
+    "營地大廚",
+    "晴空塔先鋒"
+   ]
+  }
+ ]
+}

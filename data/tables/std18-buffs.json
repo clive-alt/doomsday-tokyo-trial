@@ -1,0 +1,72 @@
+{
+ "table": "Buff/Debuff 狀態效果表",
+ "std_no": [
+  18
+ ],
+ "note": "12/10 補齊 P1 標準表；對齊現有戰鬥增益、控場、治療與緩速效果",
+ "rows": [
+  {
+   "status_id": "weapon_aura",
+   "name": "武器強化",
+   "effect_type": "buff_atk",
+   "value": 0.35,
+   "duration": 15,
+   "tick_rate": 0,
+   "stack_rule": "refresh"
+  },
+  {
+   "status_id": "turbo_dash",
+   "name": "渦輪衝刺",
+   "effect_type": "buff_speed",
+   "value": 0.4,
+   "duration": 10,
+   "tick_rate": 0,
+   "stack_rule": "refresh"
+  },
+  {
+   "status_id": "hoop_pin",
+   "name": "呼啦圈定身",
+   "effect_type": "debuff_stun",
+   "value": 1,
+   "duration": 3,
+   "tick_rate": 0,
+   "stack_rule": "refresh"
+  },
+  {
+   "status_id": "lamp_blind",
+   "name": "強光致盲",
+   "effect_type": "debuff_blind",
+   "value": 1,
+   "duration": 3.5,
+   "tick_rate": 0,
+   "stack_rule": "refresh"
+  },
+  {
+   "status_id": "frost_slow",
+   "name": "急凍減速",
+   "effect_type": "debuff_slow",
+   "value": 0.45,
+   "duration": 4,
+   "tick_rate": 0,
+   "stack_rule": "refresh"
+  },
+  {
+   "status_id": "leader_regen",
+   "name": "隊長持續回血",
+   "effect_type": "hot_heal",
+   "value": 0.012,
+   "duration": 999,
+   "tick_rate": 1,
+   "stack_rule": "unique"
+  },
+  {
+   "status_id": "cry_recover",
+   "name": "紅血躲哭回血",
+   "effect_type": "hot_heal",
+   "value": 0.035,
+   "duration": 10,
+   "tick_rate": 1,
+   "stack_rule": "unique"
+  }
+ ]
+}

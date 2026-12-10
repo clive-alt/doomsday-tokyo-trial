@@ -1,0 +1,249 @@
+{
+ "table": "戰令（Battle Pass）免費付費線表",
+ "std_no": [
+  32
+ ],
+ "note": "12/10 補齊 P1 標準表；20 階東京首季戰令",
+ "rows": [
+  {
+   "bp_level": 1,
+   "points_needed": 100,
+   "free_reward": {
+    "item_id": "supply-coin",
+    "count": 400
+   },
+   "premium_reward": {
+    "item_id": "diamond",
+    "count": 40
+   }
+  },
+  {
+   "bp_level": 2,
+   "points_needed": 200,
+   "free_reward": {
+    "item_id": "training-manual",
+    "count": 6
+   },
+   "premium_reward": {
+    "item_id": "diamond",
+    "count": 40
+   }
+  },
+  {
+   "bp_level": 3,
+   "points_needed": 300,
+   "free_reward": {
+    "item_id": "supply-coin",
+    "count": 400
+   },
+   "premium_reward": {
+    "item_id": "diamond",
+    "count": 40
+   }
+  },
+  {
+   "bp_level": 4,
+   "points_needed": 400,
+   "free_reward": {
+    "item_id": "training-manual",
+    "count": 6
+   },
+   "premium_reward": {
+    "item_id": "diamond",
+    "count": 40
+   }
+  },
+  {
+   "bp_level": 5,
+   "points_needed": 500,
+   "free_reward": {
+    "item_id": "supply-coin",
+    "count": 400
+   },
+   "premium_reward": {
+    "item_id": "target-ticket",
+    "count": 2
+   }
+  },
+  {
+   "bp_level": 6,
+   "points_needed": 600,
+   "free_reward": {
+    "item_id": "training-manual",
+    "count": 6
+   },
+   "premium_reward": {
+    "item_id": "diamond",
+    "count": 40
+   }
+  },
+  {
+   "bp_level": 7,
+   "points_needed": 700,
+   "free_reward": {
+    "item_id": "supply-coin",
+    "count": 400
+   },
+   "premium_reward": {
+    "item_id": "diamond",
+    "count": 40
+   }
+  },
+  {
+   "bp_level": 8,
+   "points_needed": 800,
+   "free_reward": {
+    "item_id": "training-manual",
+    "count": 6
+   },
+   "premium_reward": {
+    "item_id": "diamond",
+    "count": 40
+   }
+  },
+  {
+   "bp_level": 9,
+   "points_needed": 900,
+   "free_reward": {
+    "item_id": "supply-coin",
+    "count": 400
+   },
+   "premium_reward": {
+    "item_id": "diamond",
+    "count": 40
+   }
+  },
+  {
+   "bp_level": 10,
+   "points_needed": 1000,
+   "free_reward": {
+    "item_id": "training-manual",
+    "count": 6
+   },
+   "premium_reward": {
+    "item_id": "target-ticket",
+    "count": 2
+   }
+  },
+  {
+   "bp_level": 11,
+   "points_needed": 1100,
+   "free_reward": {
+    "item_id": "supply-coin",
+    "count": 400
+   },
+   "premium_reward": {
+    "item_id": "diamond",
+    "count": 40
+   }
+  },
+  {
+   "bp_level": 12,
+   "points_needed": 1200,
+   "free_reward": {
+    "item_id": "training-manual",
+    "count": 6
+   },
+   "premium_reward": {
+    "item_id": "diamond",
+    "count": 40
+   }
+  },
+  {
+   "bp_level": 13,
+   "points_needed": 1300,
+   "free_reward": {
+    "item_id": "supply-coin",
+    "count": 400
+   },
+   "premium_reward": {
+    "item_id": "diamond",
+    "count": 40
+   }
+  },
+  {
+   "bp_level": 14,
+   "points_needed": 1400,
+   "free_reward": {
+    "item_id": "training-manual",
+    "count": 6
+   },
+   "premium_reward": {
+    "item_id": "diamond",
+    "count": 40
+   }
+  },
+  {
+   "bp_level": 15,
+   "points_needed": 1500,
+   "free_reward": {
+    "item_id": "supply-coin",
+    "count": 400
+   },
+   "premium_reward": {
+    "item_id": "target-ticket",
+    "count": 2
+   }
+  },
+  {
+   "bp_level": 16,
+   "points_needed": 1600,
+   "free_reward": {
+    "item_id": "training-manual",
+    "count": 6
+   },
+   "premium_reward": {
+    "item_id": "diamond",
+    "count": 40
+   }
+  },
+  {
+   "bp_level": 17,
+   "points_needed": 1700,
+   "free_reward": {
+    "item_id": "supply-coin",
+    "count": 400
+   },
+   "premium_reward": {
+    "item_id": "diamond",
+    "count": 40
+   }
+  },
+  {
+   "bp_level": 18,
+   "points_needed": 1800,
+   "free_reward": {
+    "item_id": "training-manual",
+    "count": 6
+   },
+   "premium_reward": {
+    "item_id": "diamond",
+    "count": 40
+   }
+  },
+  {
+   "bp_level": 19,
+   "points_needed": 1900,
+   "free_reward": {
+    "item_id": "supply-coin",
+    "count": 400
+   },
+   "premium_reward": {
+    "item_id": "diamond",
+    "count": 40
+   }
+  },
+  {
+   "bp_level": 20,
+   "points_needed": 2000,
+   "free_reward": {
+    "item_id": "training-manual",
+    "count": 6
+   },
+   "premium_reward": {
+    "item_id": "target-ticket",
+    "count": 2
+   }
+  }
+ ]
+}

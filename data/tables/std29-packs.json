@@ -1,0 +1,75 @@
+{
+ "table": "禮包內容物與性價比倍率表",
+ "std_no": [
+  29
+ ],
+ "note": "12/10 補齊 P1 標準表；payment_enabled=false（未開真實金流）",
+ "rows": [
+  {
+   "pack_id": "pack_first_charge",
+   "name": "首儲破冰禮包",
+   "trigger": "first_purchase",
+   "price_usd": 0.99,
+   "value_ratio_display": "600%",
+   "payment_enabled": false,
+   "item_bundle": [
+    {
+     "item_id": "diamond",
+     "count": 120
+    },
+    {
+     "item_id": "target-ticket",
+     "count": 3
+    },
+    {
+     "item_id": "recovery-capsule",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "pack_id": "pack_shibuya_clear",
+   "name": "澀谷突破補給箱",
+   "trigger": "stage_clear_shibuya",
+   "price_usd": 4.99,
+   "value_ratio_display": "450%",
+   "payment_enabled": false,
+   "item_bundle": [
+    {
+     "item_id": "diamond",
+     "count": 320
+    },
+    {
+     "item_id": "supply-coin",
+     "count": 5000
+    },
+    {
+     "item_id": "training-manual",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "pack_id": "pack_weekly_supply",
+   "name": "每週養成特惠包",
+   "trigger": "weekly_limit_1",
+   "price_usd": 9.99,
+   "value_ratio_display": "380%",
+   "payment_enabled": false,
+   "item_bundle": [
+    {
+     "item_id": "diamond",
+     "count": 680
+    },
+    {
+     "item_id": "target-ticket",
+     "count": 5
+    },
+    {
+     "item_id": "badge-silver",
+     "count": 4
+    }
+   ]
+  }
+ ]
+}

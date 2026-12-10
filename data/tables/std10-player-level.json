@@ -1,0 +1,109 @@
+{
+ "table": "玩家帳號等級與體力上限表",
+ "std_no": [
+  10
+ ],
+ "note": "12/10 補齊 P1 標準表；對齊體力基礎上限 60，隨玩家等級漸進擴充上限",
+ "rows": [
+  {
+   "player_level": 1,
+   "max_energy": 60,
+   "exp_needed": 100
+  },
+  {
+   "player_level": 2,
+   "max_energy": 62,
+   "exp_needed": 400
+  },
+  {
+   "player_level": 3,
+   "max_energy": 64,
+   "exp_needed": 900
+  },
+  {
+   "player_level": 4,
+   "max_energy": 66,
+   "exp_needed": 1600
+  },
+  {
+   "player_level": 5,
+   "max_energy": 68,
+   "exp_needed": 2500
+  },
+  {
+   "player_level": 6,
+   "max_energy": 70,
+   "exp_needed": 3600
+  },
+  {
+   "player_level": 7,
+   "max_energy": 72,
+   "exp_needed": 4900
+  },
+  {
+   "player_level": 8,
+   "max_energy": 74,
+   "exp_needed": 6400
+  },
+  {
+   "player_level": 9,
+   "max_energy": 76,
+   "exp_needed": 8100
+  },
+  {
+   "player_level": 10,
+   "max_energy": 78,
+   "exp_needed": 10000
+  },
+  {
+   "player_level": 11,
+   "max_energy": 80,
+   "exp_needed": 12100
+  },
+  {
+   "player_level": 12,
+   "max_energy": 82,
+   "exp_needed": 14400
+  },
+  {
+   "player_level": 13,
+   "max_energy": 84,
+   "exp_needed": 16900
+  },
+  {
+   "player_level": 14,
+   "max_energy": 86,
+   "exp_needed": 19600
+  },
+  {
+   "player_level": 15,
+   "max_energy": 88,
+   "exp_needed": 22500
+  },
+  {
+   "player_level": 16,
+   "max_energy": 90,
+   "exp_needed": 25600
+  },
+  {
+   "player_level": 17,
+   "max_energy": 92,
+   "exp_needed": 28900
+  },
+  {
+   "player_level": 18,
+   "max_energy": 94,
+   "exp_needed": 32400
+  },
+  {
+   "player_level": 19,
+   "max_energy": 96,
+   "exp_needed": 36100
+  },
+  {
+   "player_level": 20,
+   "max_energy": 98,
+   "exp_needed": 40000
+  }
+ ]
+}

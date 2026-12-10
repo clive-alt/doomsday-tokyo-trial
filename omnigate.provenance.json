@@ -1,8 +1,8 @@
 {
   "schema": "omnigate.provenance/1",
-  "builtAt": "2026-12-10T05:23:37.757Z",
+  "builtAt": "2026-12-10T05:31:55.901Z",
   "build": {
-    "fingerprint": "ed4697ee0810ae572e91cf750d219562fe2af691172f682eb0e7a3cd842c7571",
+    "fingerprint": "97977ba3ceea86f2479f4f57f374384e2dd15e3076ce409402526c2aeadbeb7c",
     "fileCount": 257,
     "files": [
       {
@@ -11,14 +11,14 @@
         "size": 75434
       },
       {
-        "path": "assets/a1206-BnR5JMRy.js",
-        "sha256": "f99774b3b80018deede1bbbe01dd5d34bf36d254d1475d2663b70e0c0596eb95",
+        "path": "assets/a1206-DF9x6_vY.js",
+        "sha256": "17bce74e8c4c0919c1ce6ecfec45d3b090c16b0fd652b3dc8568d0cac23efb1b",
         "size": 1260665
       },
       {
-        "path": "assets/a1207GameBoot-D7-ABm1I.js",
-        "sha256": "e0c00b9eacf361adf46c1e7fa4a1759135b4d60fb560806e0c2fbe77fab74ad3",
-        "size": 499335
+        "path": "assets/a1207GameBoot-DQ2tTana.js",
+        "sha256": "042256d032a8a8e7a1531501173acd49be9891a3b8fdc3def659f40bdd168e81",
+        "size": 499723
       },
       {
         "path": "assets/candidates/a-1206-camp/actors/arcade-geek/camp.atlas.json",
@@ -1086,8 +1086,8 @@
         "size": 6599
       },
       {
-        "path": "assets/index-hqqhwJ2E.js",
-        "sha256": "6861f3aec8ae39ba9c0f8fe4b64a8ada81130b2d2fe15fb9b1e084be9f9a3c52",
+        "path": "assets/index-CACwiP5I.js",
+        "sha256": "b378a513bb0a1fa7b17e7e843c9fbebe8eade1101e142971cd02f01854311e0c",
         "size": 17598
       },
       {
@@ -1096,8 +1096,8 @@
         "size": 779
       },
       {
-        "path": "assets/serverLink-DlLHO4vU.js",
-        "sha256": "3fdc9ab5aaaf6f491659fb1db44ebcdb83cc3caa799f46c0f0eeb485a316bb06",
+        "path": "assets/serverLink-0PG4GotC.js",
+        "sha256": "be7b7f090b08105d3df659a44a433804a4b3c03dd7250cf834a07438a5770174",
         "size": 11302
       },
       {
@@ -1282,7 +1282,7 @@
       },
       {
         "path": "index.html",
-        "sha256": "234e60e421bc571c4a092caad7f5c8c3bccbc20387a6fae0ac26b0eb2ccd1816",
+        "sha256": "41ab7ff323ba87131ef9691a952deb3be8c5a8e245a3a4e3180b49034e202d68",
         "size": 1603
       },
       {
@@ -1294,7 +1294,7 @@
   },
   "source": {
     "path": "../source",
-    "fingerprint": "381867768433e1c67975b1e367088bb8790e72a547807230ad7910ed2648a2b2",
+    "fingerprint": "ef147a12ad77fdf4ee361ef1847c7bcd2e752096eb9b1e40f4e15c72a344a3d9",
     "fileCount": 1295,
     "copiedFrom": ".",
     "items": [
