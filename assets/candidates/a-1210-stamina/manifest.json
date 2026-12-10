@@ -1,0 +1,30 @@
+{
+  "workOrder": "ART-1210-STAMINA",
+  "assets": [
+    {
+      "filename": "stamina_icon.png",
+      "usage": "體力，營地頂欄體力膠囊左側（36–44 px）",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "filename": "meal_noon.png",
+      "usage": "午餐補給，營地入口按鈕（84–100 px）",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "filename": "meal_eve.png",
+      "usage": "晚餐補給，營地入口按鈕（84–100 px）",
+      "width": 128,
+      "height": 128
+    }
+  ],
+  "styleReferences": [
+    "public/assets/candidates/a-1206/items/canned-ration.png",
+    "public/assets/candidates/a-1206/items/medkit.png",
+    "public/assets/candidates/a-1206/items/recovery-capsule.png",
+    "public/assets/candidates/a-1209-prog/manual_training.png",
+    "public/assets/candidates/a-1209-prog/ticket_supply.png"
+  ]
+}

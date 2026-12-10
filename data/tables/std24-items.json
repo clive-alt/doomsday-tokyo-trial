@@ -3,119 +3,169 @@
  "std_no": [
   24
  ],
- "note": "背包沒有堆疊上限（max_stack=0 表示不限）；目前沒有販賣回收（sell_price=0）",
+ "note": "背包沒有堆疊上限（max_stack=0 表示不限）；目前沒有販賣回收（sell_price=0）；stamina＝背包使用時回復的體力（12/10），daily_use_limit=0 表示不限",
  "rows": [
   {
    "item_id": "medkit",
    "name": "急救包",
    "item_type": "consumable",
    "max_stack": 0,
-   "sell_price": 0
+   "sell_price": 0,
+   "stamina": 0,
+   "daily_use_limit": 0
   },
   {
    "item_id": "canned-ration",
    "name": "營地罐頭",
    "item_type": "consumable",
    "max_stack": 0,
-   "sell_price": 0
+   "sell_price": 0,
+   "stamina": 2,
+   "daily_use_limit": 5
   },
   {
    "item_id": "recovery-capsule",
    "name": "外星急救膠囊",
    "item_type": "consumable",
    "max_stack": 0,
-   "sell_price": 0
+   "sell_price": 0,
+   "stamina": 30,
+   "daily_use_limit": 0
+  },
+  {
+   "item_id": "stove-hot-soup",
+   "name": "小鍋熱湯",
+   "item_type": "consumable",
+   "max_stack": 0,
+   "sell_price": 0,
+   "stamina": 0,
+   "daily_use_limit": 0
+  },
+  {
+   "item_id": "stove-energy-bento",
+   "name": "能量便當",
+   "item_type": "consumable",
+   "max_stack": 0,
+   "sell_price": 0,
+   "stamina": 0,
+   "daily_use_limit": 0
   },
   {
    "item_id": "alien-crystal",
    "name": "外星結晶",
    "item_type": "resource",
    "max_stack": 0,
-   "sell_price": 0
+   "sell_price": 0,
+   "stamina": 0,
+   "daily_use_limit": 0
   },
   {
    "item_id": "salvage-gear",
    "name": "廢齒輪與銅線",
    "item_type": "material",
    "max_stack": 0,
-   "sell_price": 0
+   "sell_price": 0,
+   "stamina": 0,
+   "daily_use_limit": 0
   },
   {
    "item_id": "spare-battery",
    "name": "備用電池",
    "item_type": "material",
    "max_stack": 0,
-   "sell_price": 0
+   "sell_price": 0,
+   "stamina": 0,
+   "daily_use_limit": 0
   },
   {
    "item_id": "tokyo-ticket",
    "name": "東京紀念車票",
    "item_type": "collection",
    "max_stack": 0,
-   "sell_price": 0
+   "sell_price": 0,
+   "stamina": 0,
+   "daily_use_limit": 0
   },
   {
    "item_id": "tokyo-charm",
    "name": "東京塔形御守",
    "item_type": "collection",
    "max_stack": 0,
-   "sell_price": 0
+   "sell_price": 0,
+   "stamina": 0,
+   "daily_use_limit": 0
   },
   {
    "item_id": "gatekeeper-seal",
    "name": "驗票閘王印記",
    "item_type": "boss",
    "max_stack": 0,
-   "sell_price": 0
+   "sell_price": 0,
+   "stamina": 0,
+   "daily_use_limit": 0
   },
   {
    "item_id": "supply-coin",
    "name": "物資券",
    "item_type": "resource",
    "max_stack": 0,
-   "sell_price": 0
+   "sell_price": 0,
+   "stamina": 0,
+   "daily_use_limit": 0
   },
   {
    "item_id": "training-manual",
    "name": "訓練手冊",
    "item_type": "resource",
    "max_stack": 0,
-   "sell_price": 0
+   "sell_price": 0,
+   "stamina": 0,
+   "daily_use_limit": 0
   },
   {
    "item_id": "target-ticket",
    "name": "指定招募券",
    "item_type": "ticket",
    "max_stack": 0,
-   "sell_price": 0
+   "sell_price": 0,
+   "stamina": 0,
+   "daily_use_limit": 0
   },
   {
    "item_id": "badge-bronze",
    "name": "突破徽章・銅",
    "item_type": "material",
    "max_stack": 0,
-   "sell_price": 0
+   "sell_price": 0,
+   "stamina": 0,
+   "daily_use_limit": 0
   },
   {
    "item_id": "badge-silver",
    "name": "突破徽章・銀",
    "item_type": "material",
    "max_stack": 0,
-   "sell_price": 0
+   "sell_price": 0,
+   "stamina": 0,
+   "daily_use_limit": 0
   },
   {
    "item_id": "badge-gold",
    "name": "突破徽章・金",
    "item_type": "material",
    "max_stack": 0,
-   "sell_price": 0
+   "sell_price": 0,
+   "stamina": 0,
+   "daily_use_limit": 0
   },
   {
    "item_id": "badge-platinum",
    "name": "突破徽章・白金",
    "item_type": "material",
    "max_stack": 0,
-   "sell_price": 0
+   "sell_price": 0,
+   "stamina": 0,
+   "daily_use_limit": 0
   }
  ]
 }

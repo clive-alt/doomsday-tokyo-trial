@@ -36,6 +36,14 @@
    "hard_cap": 0,
    "source": "商城（鑽石）",
    "sink": "指定池"
+  },
+  {
+   "currency_id": "stamina",
+   "name": "體力",
+   "currency_type": "energy",
+   "hard_cap": 120,
+   "source": "自然每 10 分鐘 +1（上限 60）、免費餐 12:00／18:00 各 +20、罐頭 +2、膠囊 +30",
+   "sink": "出征：遭遇戰 6／小 Boss 8／章末 10"
   }
  ]
 }

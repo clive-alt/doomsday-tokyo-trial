@@ -3,7 +3,7 @@
  "std_no": [
   14
  ],
- "note": "不耗體力（stamina_cost=0）；每關 5 分鐘、三星評分；wave_ids＝場地波數×普通怪比例",
+ "note": "12/10 體力（候選）：stamina_cost＝重刷價；stamina_cost_first＝首通前（新手段免費）；戰敗／中途退出退到淨扣 1。每關 5 分鐘、三星評分；wave_ids＝場地波數×普通怪比例",
  "rows": [
   {
    "stage_id": "shibuya-approach",
@@ -14,7 +14,8 @@
    "target_id": "tokyo_elite_shibuya",
    "wave_ids": "5x[walker:75,runner:20,brute:5]",
    "waves": 5,
-   "stamina_cost": 0,
+   "stamina_cost": 6,
+   "stamina_cost_first": 0,
    "time_limit_s": 300,
    "unlock": "無"
   },
@@ -27,7 +28,8 @@
    "target_id": "tokyo_shibuya",
    "wave_ids": "5x[walker:65,runner:30,brute:5]",
    "waves": 5,
-   "stamina_cost": 0,
+   "stamina_cost": 8,
+   "stamina_cost_first": 0,
    "time_limit_s": 300,
    "unlock": "前一關 ≥1 星"
   },
@@ -40,7 +42,8 @@
    "target_id": "tokyo_elite_shinjuku",
    "wave_ids": "6x[walker:45,runner:50,brute:5]",
    "waves": 6,
-   "stamina_cost": 0,
+   "stamina_cost": 6,
+   "stamina_cost_first": 6,
    "time_limit_s": 300,
    "unlock": "前一關 ≥1 星"
   },
@@ -53,7 +56,8 @@
    "target_id": "tokyo_shinjuku",
    "wave_ids": "6x[walker:45,runner:45,brute:10]",
    "waves": 6,
-   "stamina_cost": 0,
+   "stamina_cost": 8,
+   "stamina_cost_first": 8,
    "time_limit_s": 300,
    "unlock": "前一關 ≥1 星"
   },
@@ -66,7 +70,8 @@
    "target_id": "tokyo_elite_akihabara",
    "wave_ids": "6x[walker:50,runner:37,brute:13]",
    "waves": 6,
-   "stamina_cost": 0,
+   "stamina_cost": 6,
+   "stamina_cost_first": 6,
    "time_limit_s": 300,
    "unlock": "前一關 ≥1 星"
   },
@@ -79,7 +84,8 @@
    "target_id": "tokyo_akihabara",
    "wave_ids": "6x[walker:50,runner:35,brute:15]",
    "waves": 6,
-   "stamina_cost": 0,
+   "stamina_cost": 8,
+   "stamina_cost_first": 8,
    "time_limit_s": 300,
    "unlock": "前一關 ≥1 星"
   },
@@ -92,7 +98,8 @@
    "target_id": "tokyo_elite_asakusa",
    "wave_ids": "7x[walker:50,runner:20,brute:30]",
    "waves": 7,
-   "stamina_cost": 0,
+   "stamina_cost": 6,
+   "stamina_cost_first": 6,
    "time_limit_s": 300,
    "unlock": "前一關 ≥1 星"
   },
@@ -105,7 +112,8 @@
    "target_id": "tokyo_asakusa",
    "wave_ids": "7x[walker:55,runner:15,brute:30]",
    "waves": 7,
-   "stamina_cost": 0,
+   "stamina_cost": 8,
+   "stamina_cost_first": 8,
    "time_limit_s": 300,
    "unlock": "前一關 ≥1 星"
   },
@@ -118,7 +126,8 @@
    "target_id": "tokyo_elite_skytree",
    "wave_ids": "7x[walker:40,runner:34,brute:26]",
    "waves": 7,
-   "stamina_cost": 0,
+   "stamina_cost": 6,
+   "stamina_cost_first": 6,
    "time_limit_s": 300,
    "unlock": "前一關 ≥1 星"
   },
@@ -131,7 +140,8 @@
    "target_id": "tokyo_skytree",
    "wave_ids": "7x[walker:42,runner:33,brute:25]",
    "waves": 7,
-   "stamina_cost": 0,
+   "stamina_cost": 10,
+   "stamina_cost_first": 10,
    "time_limit_s": 300,
    "unlock": "前一關 ≥1 星"
   }
