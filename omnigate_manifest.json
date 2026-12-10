@@ -1,17 +1,17 @@
 {
   "schema_version": "1.1",
   "submission_info": {
-    "filled_by": "OmniGate 試填（模擬沒有原始碼的開發方 AI，只看建置與實玩）",
-    "date": "2026-12-09"
+    "filled_by": "Claude（AI 代填，依原始碼與 12/10 線上實拍）",
+    "date": "2026-12-10"
   },
   "project_meta": {
     "game_name_zh": "末日轉輪：倖存者小隊",
     "game_name_en": "Doomsday Wheel Squad",
     "project_code": "ANT-9242",
-    "app_version": "0.1.0+9242",
+    "app_version": "0.1.0+1210-r5",
     "project_scale": "casual_h5",
-    "has_backend": false,
-    "core_loop": "營地整隊→東京出征選段→自動前進打殭屍、機會命運轉輪給增益→限時擊敗頭目拿星與結晶→回營地招募角色升星",
+    "has_backend": true,
+    "core_loop": "營地整隊→東京出征選段（扣體力）→自動前進打殭屍、機會命運轉輪給增益→限時擊敗頭目拿星與結晶→回營地招募、升星、合成補給、融合卡牌",
     "target_platforms": [
       "h5_mobile"
     ],
@@ -521,7 +521,7 @@
           "evidence": [
             {
               "type": "file",
-              "path": "assets/a1207GameBoot-Bxf4aiL2.js"
+              "path": "assets/a1207GameBoot-QRfoU4RP.js"
             }
           ],
           "notes": "檔名帶雜湊"
@@ -568,9 +568,32 @@
       "id": "M5_MAIL_BAG_RED",
       "parts": {
         "bag": {
-          "status": "in_progress"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "step",
+              "label": "背包"
+            },
+            {
+              "type": "screenshot",
+              "name": "tour-bag"
+            }
+          ]
         },
         "red_dot": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "screenshot",
+              "name": "home"
+            }
+          ],
+          "notes": "營地任務、七日登入圖示有紅點"
+        },
+        "mail": {
+          "status": "not_started"
+        },
+        "cdk": {
           "status": "not_started"
         }
       }
@@ -620,7 +643,17 @@
       "id": "M5_LIVEOPS_OPEN",
       "parts": {
         "daily_login": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "step",
+              "label": "七日登入"
+            },
+            {
+              "type": "screenshot",
+              "name": "tour-weekly"
+            }
+          ]
         },
         "free_draw_cd": {
           "status": "not_started"
@@ -638,6 +671,28 @@
             }
           ],
           "notes": "營地巡邏放置收益"
+        },
+        "stamina_meal": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "step",
+              "label": "體力／午餐補給"
+            },
+            {
+              "type": "screenshot",
+              "name": "tour-stamina"
+            }
+          ]
+        },
+        "carnival_7d": {
+          "status": "not_started"
+        },
+        "rank_race": {
+          "status": "not_started"
+        },
+        "newbie_banner": {
+          "status": "not_started"
         }
       }
     },
@@ -645,6 +700,22 @@
       "id": "M5_LIVEOPS_CYCLE",
       "parts": {
         "cycle_plan": {
+          "status": "not_started",
+          "notes": "沒有限時／節慶活動系統"
+        },
+        "comeback": {
+          "status": "not_started"
+        },
+        "mini_game": {
+          "status": "not_started"
+        },
+        "drop_exchange": {
+          "status": "not_started"
+        },
+        "server_goal": {
+          "status": "not_started"
+        },
+        "event_states": {
           "status": "not_started"
         }
       }
@@ -653,6 +724,33 @@
       "id": "M5_SOCIAL_CHAT",
       "parts": {
         "share": {
+          "status": "not_started"
+        },
+        "uid_copy": {
+          "status": "not_started"
+        },
+        "leaderboard": {
+          "status": "not_started"
+        },
+        "chat": {
+          "status": "not_started"
+        },
+        "profile_custom": {
+          "status": "not_started"
+        },
+        "friends_gift": {
+          "status": "not_started"
+        },
+        "search_block": {
+          "status": "not_started"
+        },
+        "like_rank": {
+          "status": "not_started"
+        },
+        "community_follow": {
+          "status": "not_started"
+        },
+        "share_invite": {
           "status": "not_started"
         }
       }
@@ -684,17 +782,52 @@
       "id": "M5_QUESTS",
       "parts": {
         "main_quest": {
-          "status": "in_progress",
-          "notes": "只有關卡路線解鎖下一站，沒有任務列表"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "step",
+              "label": "任務"
+            },
+            {
+              "type": "screenshot",
+              "name": "tour-quest"
+            }
+          ]
         },
         "daily_weekly": {
-          "status": "not_started"
+          "status": "in_progress",
+          "evidence": [
+            {
+              "type": "step",
+              "label": "任務"
+            },
+            {
+              "type": "screenshot",
+              "name": "tour-quest"
+            }
+          ],
+          "notes": "每日任務＋活躍寶箱已做；每週任務沒做"
         },
         "achievements": {
           "status": "not_started"
         },
         "quest_claim": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "step",
+              "label": "任務"
+            },
+            {
+              "type": "screenshot",
+              "name": "tour-quest"
+            },
+            {
+              "type": "screenshot",
+              "name": "home"
+            }
+          ],
+          "notes": "任務頁有領取鍵，營地圖示有紅點"
         }
       }
     },
@@ -736,6 +869,77 @@
         },
         "guest_recovery": {
           "status": "not_started"
+        }
+      }
+    },
+    {
+      "id": "M5_IAP_CORE",
+      "parts": {
+        "tiers": {
+          "status": "not_started",
+          "notes": "商城只有測試鑽石，尚未開付款與儲值檔位"
+        },
+        "receipt": {
+          "status": "not_started",
+          "notes": "商城只有測試鑽石，尚未開付款與儲值檔位"
+        },
+        "pay_lock": {
+          "status": "not_started",
+          "notes": "商城只有測試鑽石，尚未開付款與儲值檔位"
+        }
+      }
+    },
+    {
+      "id": "M5_IAP_PACKS",
+      "parts": {
+        "first_pack": {
+          "status": "not_started"
+        },
+        "monthly": {
+          "status": "not_started"
+        },
+        "battle_pass": {
+          "status": "not_started"
+        },
+        "trigger_pack": {
+          "status": "not_started"
+        }
+      }
+    },
+    {
+      "id": "M6_ADMIN_ACCESS",
+      "parts": {
+        "declared": {
+          "status": "in_progress",
+          "notes": "12/10 測試服後台 https://doomsday-admin.poller1117.workers.dev/（Cloudflare Worker＋D1 doomsday-staging，ENV=staging）。三組帳號 SUPER／OPS／VIEWER 與測試玩家 UID 待私下交給驗收負責人，網域待核准"
+        },
+        "https": {
+          "status": "in_progress",
+          "notes": "只走 HTTPS；登入 Cookie dd_admin 有 HttpOnly、Secure、SameSite=Strict（tests/server.test.ts）"
+        },
+        "login_ok": {
+          "status": "in_progress",
+          "notes": "伺服器帳密登入（PBKDF2-SHA256、會話存資料庫）；12/10 Owner 以瀏覽器實際登入成功，並對測試玩家補發鑽石 3（錢包流水與伺服器日誌都有原因記號與改前改後）"
+        },
+        "wrong_pass": {
+          "status": "in_progress",
+          "notes": "12/10 線上實測：錯誤密碼與不存在帳號都回 401 BAD_LOGIN"
+        },
+        "deep_link": {
+          "status": "in_progress",
+          "notes": "12/10 線上實測：未登入、假 Cookie、偽造 Access 標頭呼叫後台 API 都回 401；前端未登入只顯示登入頁"
+        },
+        "logout": {
+          "status": "in_progress",
+          "notes": "12/10 線上實測：按登出後回登入頁，後台 API 回 401，資料庫會話標記作廢"
+        },
+        "lockout": {
+          "status": "in_progress",
+          "notes": "12/10 線上實測：連續 5 次錯誤後第 6 次回 429 LOCKED，鎖 15 分鐘"
+        },
+        "mfa_ip": {
+          "status": "not_started",
+          "notes": "沒有二步驗證與 IP 白名單（12/10 為了讓 OmniGate 自動登入，拿掉 Cloudflare Access）"
         }
       }
     }
@@ -819,6 +1023,107 @@
         {
           "type": "screenshot",
           "name": "tour-patrol"
+        }
+      ]
+    },
+    {
+      "name": "體力與午晚餐補給",
+      "category": "liveops",
+      "evidence": [
+        {
+          "type": "step",
+          "label": "體力／午餐補給"
+        },
+        {
+          "type": "screenshot",
+          "name": "tour-stamina"
+        }
+      ],
+      "notes": "上限 60，12:00／18:00 免費餐；出征扣體力（第 1 段免費）"
+    },
+    {
+      "name": "七日登入",
+      "category": "liveops",
+      "evidence": [
+        {
+          "type": "step",
+          "label": "七日登入"
+        },
+        {
+          "type": "screenshot",
+          "name": "tour-weekly"
+        }
+      ],
+      "notes": "每日一格，第 7 天 SSR 角色卡，不循環"
+    },
+    {
+      "name": "主線任務",
+      "category": "quest",
+      "evidence": [
+        {
+          "type": "step",
+          "label": "任務"
+        },
+        {
+          "type": "screenshot",
+          "name": "tour-quest"
+        }
+      ]
+    },
+    {
+      "name": "每日任務與活躍寶箱",
+      "category": "quest",
+      "evidence": [
+        {
+          "type": "step",
+          "label": "任務"
+        },
+        {
+          "type": "screenshot",
+          "name": "tour-quest"
+        }
+      ]
+    },
+    {
+      "name": "商城（鑽石抽卡與道具）",
+      "category": "monetization",
+      "evidence": [
+        {
+          "type": "step",
+          "label": "商城"
+        },
+        {
+          "type": "screenshot",
+          "name": "tour-shop"
+        }
+      ],
+      "notes": "只有測試發放的 300 鑽石，沒有任何付款入口（src/a1209Shop.ts:9）"
+    },
+    {
+      "name": "廚師爐合成補給",
+      "category": "growth",
+      "evidence": [
+        {
+          "type": "step",
+          "label": "廚師爐"
+        },
+        {
+          "type": "screenshot",
+          "name": "tour-stove"
+        }
+      ]
+    },
+    {
+      "name": "卡牌融合",
+      "category": "growth",
+      "evidence": [
+        {
+          "type": "step",
+          "label": "卡牌融合"
+        },
+        {
+          "type": "screenshot",
+          "name": "tour-fusion"
         }
       ]
     }
@@ -954,5 +1259,134 @@
       "content_days": 1,
       "content_days_method": "東京 5 段關卡、每段 4–5 分鐘，加營地巡邏重玩；目前沒有日常任務或活動延長內容"
     }
+  },
+  "_unknowns": [
+    {
+      "field": "M5_IAP_CORE／M5_IAP_PACKS 儲值檔位與定價",
+      "reason": "商城標示「試驗值，未定價前不開付款」，沒有正式定價來源"
+    },
+    {
+      "field": "M5_LIVEOPS_CYCLE 活動排程",
+      "reason": "找不到任何營運活動排程文件或程式"
+    },
+    {
+      "field": "M5_SOCIAL_CHAT 排行榜／社群",
+      "reason": "原始碼與建置都找不到排行榜、分享、好友功能"
+    },
+    {
+      "field": "project_meta.target_markets",
+      "reason": "未定，維持空陣列"
+    },
+    {
+      "field": "admin 帳密與測試玩家",
+      "reason": "依規定不寫進檔案：SUPER／OPS／VIEWER 帳密與測試玩家 UID 由開發方私下交給驗收負責人；網域 doomsday-admin.poller1117.workers.dev 待核准"
+    }
+  ],
+  "admin": {
+    "url": "https://doomsday-admin.poller1117.workers.dev/",
+    "environment": "staging",
+    "mfa": "沒有二步驗證與 IP 白名單；伺服器端連續登錯 5 次鎖 15 分鐘，會話閒置 30 分鐘、最長 12 小時失效",
+    "roles": [
+      {
+        "role": "super_admin",
+        "account": "SUPER"
+      },
+      {
+        "role": "ops",
+        "account": "OPS"
+      },
+      {
+        "role": "cs_viewer",
+        "account": "VIEWER"
+      }
+    ],
+    "login": {
+      "path": "/",
+      "user": "#em",
+      "pass": "#pw",
+      "submit": "#login button[type=submit]",
+      "success": "!!document.querySelector('#logout')",
+      "logout": [
+        {
+          "do": "click",
+          "selector": "#logout"
+        },
+        {
+          "do": "wait",
+          "selector": "#login"
+        }
+      ]
+    },
+    "pages": {
+      "player_lookup": {
+        "path": "/#/players/{{uid}}",
+        "expect": {
+          "selector": "#pd .card",
+          "contains": "{{uid}}"
+        }
+      },
+      "report_active": {
+        "path": "/#/data",
+        "expect": {
+          "selector": ".tabs"
+        }
+      },
+      "report_revenue": {
+        "path": "/#/data/orders"
+      }
+    },
+    "actions": {
+      "grant": {
+        "steps": [
+          {
+            "do": "navigate",
+            "path": "/#/players/{{uid}}"
+          },
+          {
+            "do": "click",
+            "selector": "#adj",
+            "timeoutMs": 12000
+          },
+          {
+            "do": "select",
+            "selector": ".modal select[name=cur]",
+            "value": "diamond"
+          },
+          {
+            "do": "select",
+            "selector": ".modal select[name=dir]",
+            "value": "1"
+          },
+          {
+            "do": "fill",
+            "selector": ".modal input[name=n]",
+            "value": "{{amount}}"
+          },
+          {
+            "do": "fill",
+            "selector": ".modal input[name=reason]",
+            "value": "{{token}}"
+          },
+          {
+            "do": "fill",
+            "selector": ".modal input[name=confirm]",
+            "value": "{{uid}}"
+          },
+          {
+            "do": "click",
+            "selector": ".modal button[type=submit]",
+            "afterMs": 2000
+          }
+        ],
+        "verify": {
+          "path": "/#/players/{{uid}}",
+          "contains": "{{token}}"
+        }
+      }
+    },
+    "audit": {
+      "path": "/#/data/audit"
+    },
+    "lockout_test": true
   }
 }

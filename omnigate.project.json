@@ -117,6 +117,14 @@
         "name": "battle-start"
       },
       {
+        "do": "sleep",
+        "ms": 20000
+      },
+      {
+        "do": "screenshot",
+        "name": "battle-progress"
+      },
+      {
         "do": "wait",
         "name": "battle",
         "label": "第 1 段結算寫入",
@@ -323,6 +331,230 @@
       {
         "do": "screenshot",
         "name": "tour-codex"
+      },
+      {
+        "do": "navigate"
+      },
+      {
+        "do": "sleep",
+        "ms": 9000
+      },
+      {
+        "do": "tap",
+        "label": "訪客開始",
+        "fx": 0.49,
+        "fy": 0.507,
+        "optional": true
+      },
+      {
+        "do": "sleep",
+        "ms": 5000
+      },
+      {
+        "do": "tap",
+        "label": "體力／午餐補給",
+        "fx": 0.44,
+        "fy": 0.203,
+        "optional": true
+      },
+      {
+        "do": "sleep",
+        "ms": 2500
+      },
+      {
+        "do": "screenshot",
+        "name": "tour-stamina"
+      },
+      {
+        "do": "navigate"
+      },
+      {
+        "do": "sleep",
+        "ms": 9000
+      },
+      {
+        "do": "tap",
+        "label": "訪客開始",
+        "fx": 0.49,
+        "fy": 0.507,
+        "optional": true
+      },
+      {
+        "do": "sleep",
+        "ms": 5000
+      },
+      {
+        "do": "tap",
+        "label": "任務",
+        "fx": 0.583,
+        "fy": 0.203,
+        "optional": true
+      },
+      {
+        "do": "sleep",
+        "ms": 2500
+      },
+      {
+        "do": "screenshot",
+        "name": "tour-quest"
+      },
+      {
+        "do": "navigate"
+      },
+      {
+        "do": "sleep",
+        "ms": 9000
+      },
+      {
+        "do": "tap",
+        "label": "訪客開始",
+        "fx": 0.49,
+        "fy": 0.507,
+        "optional": true
+      },
+      {
+        "do": "sleep",
+        "ms": 5000
+      },
+      {
+        "do": "tap",
+        "label": "七日登入",
+        "fx": 0.744,
+        "fy": 0.203,
+        "optional": true
+      },
+      {
+        "do": "sleep",
+        "ms": 2500
+      },
+      {
+        "do": "screenshot",
+        "name": "tour-weekly"
+      },
+      {
+        "do": "navigate"
+      },
+      {
+        "do": "sleep",
+        "ms": 9000
+      },
+      {
+        "do": "tap",
+        "label": "訪客開始",
+        "fx": 0.49,
+        "fy": 0.507,
+        "optional": true
+      },
+      {
+        "do": "sleep",
+        "ms": 5000
+      },
+      {
+        "do": "tap",
+        "label": "商城",
+        "fx": 0.902,
+        "fy": 0.203,
+        "optional": true
+      },
+      {
+        "do": "sleep",
+        "ms": 2500
+      },
+      {
+        "do": "screenshot",
+        "name": "tour-shop"
+      },
+      {
+        "do": "navigate"
+      },
+      {
+        "do": "sleep",
+        "ms": 9000
+      },
+      {
+        "do": "tap",
+        "label": "訪客開始",
+        "fx": 0.49,
+        "fy": 0.507,
+        "optional": true
+      },
+      {
+        "do": "sleep",
+        "ms": 5000
+      },
+      {
+        "do": "tap",
+        "label": "廚師爐",
+        "fx": 0.667,
+        "fy": 0.647,
+        "optional": true
+      },
+      {
+        "do": "sleep",
+        "ms": 6000
+      },
+      {
+        "do": "screenshot",
+        "name": "tour-stove"
+      },
+      {
+        "do": "navigate"
+      },
+      {
+        "do": "sleep",
+        "ms": 9000
+      },
+      {
+        "do": "tap",
+        "label": "訪客開始",
+        "fx": 0.49,
+        "fy": 0.507,
+        "optional": true
+      },
+      {
+        "do": "sleep",
+        "ms": 5000
+      },
+      {
+        "do": "tap",
+        "label": "背包",
+        "fx": 0.8125,
+        "fy": 0.845,
+        "optional": true
+      },
+      {
+        "do": "sleep",
+        "ms": 2500
+      },
+      {
+        "do": "screenshot",
+        "name": "tour-bag"
+      },
+      {
+        "do": "tap",
+        "label": "卡夾分頁",
+        "fx": 0.738,
+        "fy": 0.338,
+        "optional": true
+      },
+      {
+        "do": "sleep",
+        "ms": 1500
+      },
+      {
+        "do": "tap",
+        "label": "卡牌融合",
+        "fx": 0.818,
+        "fy": 0.805,
+        "optional": true
+      },
+      {
+        "do": "sleep",
+        "ms": 2500
+      },
+      {
+        "do": "screenshot",
+        "name": "tour-fusion"
       }
     ]
   },
@@ -337,14 +569,14 @@
     "pageUrl": "location.pathname+location.search"
   },
   "expect": {
-    "releaseMarker": "9242",
+    "releaseMarker": "1210-r5",
     "firstStageId": "shibuya-approach",
     "stageTimeLimitMs": 300000
   },
   "_sources": {
-    "build.dir": "share/pages-publish-9242-1208（GitHub Pages repo，已上線）",
-    "build.compareWith": "share/release-9242-r1/dist（附 omnigate.provenance.json，來源快照在 ../source）",
-    "run.host + mountPath": "src/core/publicRelease9242.ts:4-6（只在 https＋正式網域＋/doomsday-tokyo-trial/ 套正式設定）；網域寫死在建置 assets/index-DZuzjbHE.js",
+    "build.dir": "share/pages-doomsday-tokyo（GitHub Pages repo，12/10 r5 修 OmniGate 阻斷項後上線）",
+    "build.compareWith": "share/release-1210-r5/publish（Ant/scripts/release-build.mjs 產出，附 omnigate.provenance.json；來源快照 ../source）",
+    "run.host + mountPath": "src/core/publicRelease9242.ts:4-6（只在 https＋正式網域＋/doomsday-tokyo-trial/ 套正式設定）；網域寫死在建置 assets/index-BEdSBr1a.js",
     "存檔命名空間 a1208-batchroles": "src/core/publicRelease9242.ts:13（正式旗標含 batchroles=1）＋ src/a1206Roster.ts:58",
     "camp.seen 鍵": "src/scenes/CampScene.ts:52",
     "bag 鍵與 runs": "src/a1206.ts:14、185-189（commitBag）",
@@ -354,11 +586,16 @@
     "路線選單選擇器": "src/scenes/tokyoTenRoutePicker.ts:73（確認出征 .launch）、94（.stage-card[data-stage]）",
     "第 1 段 id": "src/core/tokyoTenStages.ts:9",
     "關卡時限 300 秒": "src/core/tokyoStages.ts:2",
-    "版本標記 9242": "share/pages-build-9242-1208/index.html:6",
     "除錯掛勾名稱": "src/scenes/CampScene.ts:240、RoadGameScene.ts:1093、1095、1547",
     "不用 r4test 的理由": "src/scenes/RoadGameScene.ts:447-448：r4test 會讓敵人傷害 ×6，改變玩法，正式驗收不可用",
-    "build.sourceSnapshot": "Ant/scripts/release-build.mjs 產出的 share/release-9242-r1/source；以指紋核對真偽",
-    "訪客開始點擊位置": "12/09 r4 起正式網域每次載入都先顯示「選擇進入方式」（src/scenes/BootScene.ts:89，guestPlaytestOn 只在本機為真）；按鈕中心取自實拍截圖，相對畫布 (0.49, 0.507)"
+    "build.sourceSnapshot": "Ant/scripts/release-build.mjs 產出的 share/release-1210-r5/source；以指紋核對真偽",
+    "訪客開始點擊位置": "12/09 r4 起正式網域每次載入都先顯示「選擇進入方式」（src/scenes/BootScene.ts:89，guestPlaytestOn 只在本機為真）；按鈕中心取自實拍截圖，相對畫布 (0.49, 0.507)",
+    "版本標記": "index.html:5 <meta name=\"doomsday-release\">，由 scripts/release-build.mjs:80-81 在發布建置時寫入（本版 1210-r5）",
+    "新巡覽點擊位置": "12/10 在線上 r4 實拍量測（畫布相對座標）：頂列 午餐補給(0.44,0.203)／任務(0.583,0.203)／七日登入(0.744,0.203)／商城(0.902,0.203)；廚師爐(0.667,0.647，src/scenes/CampScene.ts:56 STOVE_1210，點後廚師先走過去約 3 秒)；背包(0.8125,0.845)→卡夾(0.738,0.338)→卡牌融合(0.818,0.805，src/ui1208/bagPage.ts:118)",
+    "battle-progress": "開戰 20 秒後補拍，給 M2 打擊回饋與核心互動引用",
+    "版本標記 1210-r5": "index.html:5（%VITE_DOOM_RELEASE_ID%）＋ scripts/release-build.mjs:81",
+    "除錯掛勾": "12/10 起 window.__campScene／__camp／__bgm 只在本機（127.0.0.1／localhost）掛：src/scenes/CampScene.ts:292-293、src/a1206Music.ts:49；__r4log／__r4units 本來就只在本機",
+    "結算一筆": "12/10 起通關掉落＋養成材料同一個 runId 一次入袋：src/scenes/RoadGameScene.ts settleResultLoot、src/a1206.ts onVictory(stageRun, extra)；tests/settleOnce.test.ts"
   },
-  "filledBy": "Claude（AI 代填，2026-12-09）線上交件：release-9242-r2"
+  "filledBy": "Claude（AI 代填，2026-12-10）線上交件：release-1210-r4"
 }

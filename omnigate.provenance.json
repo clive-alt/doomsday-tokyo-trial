@@ -1,8 +1,8 @@
 {
   "schema": "omnigate.provenance/1",
-  "builtAt": "2026-12-10T01:21:44.900Z",
+  "builtAt": "2026-12-10T02:48:03.856Z",
   "build": {
-    "fingerprint": "924c1134389e4ff8789824606002dccf8f6fb1ee7bff8076ce6219f2d6c2abd8",
+    "fingerprint": "a88580a3920e602e5c7d5024e04847aa9825367316bf4b785b3927f3767b1d53",
     "fileCount": 1018,
     "files": [
       {
@@ -11,14 +11,14 @@
         "size": 75434
       },
       {
-        "path": "assets/a1206-DqmEOW-_.js",
-        "sha256": "446fc824729b13569ed791be94d6d832a5edcf11bd0a653851ef8e5e49a484c9",
-        "size": 1258746
+        "path": "assets/a1206-BLeE778v.js",
+        "sha256": "c8eb221dc464627f767224877e186e46f89f431362f9adbc8c9d28536160b0ce",
+        "size": 1258814
       },
       {
-        "path": "assets/a1207GameBoot-DkIxQLAU.js",
-        "sha256": "504515e9608b6e552a0e3310608647af3cfaa617dc32cefe1ced624742cc3946",
-        "size": 469623
+        "path": "assets/a1207GameBoot-QRfoU4RP.js",
+        "sha256": "615a5a5fa2f2114f878cbbaacb636cf1083857a6b10073d6e39b1ff216f12d19",
+        "size": 469676
       },
       {
         "path": "assets/art/bg_road.png",
@@ -4921,8 +4921,8 @@
         "size": 6599
       },
       {
-        "path": "assets/index-CW9b0Hql.js",
-        "sha256": "8550cf5e53f85266f4c15839c5efa32fb8b0b233ed93f690e37a94144c5856d2",
+        "path": "assets/index-BEdSBr1a.js",
+        "sha256": "9e9a65fbb9a0728a0d1504d09d8247dc0bb2d876c83c24a0df7664b0ca9737ae",
         "size": 14071
       },
       {
@@ -4931,8 +4931,8 @@
         "size": 779
       },
       {
-        "path": "assets/serverLink-B3jrbFk8.js",
-        "sha256": "654dc442b7f1a41a5521cb6ecd9c41f14a66785fdd0ec1dca32d07631327d8f5",
+        "path": "assets/serverLink-DTk3002P.js",
+        "sha256": "e0d2bdc851126870afef3c846eb00dd177ed36916f2f94853705ef24dd29dabd",
         "size": 11302
       },
       {
@@ -5087,8 +5087,8 @@
       },
       {
         "path": "index.html",
-        "sha256": "64850225c2db7f28a041dc0ffcb282f3d8c955ea57da9f9d654640374c274038",
-        "size": 1548
+        "sha256": "236902d2b760aaf2b7d2855b135b0467f24ce5c3bcdd6a5094f452e259149d37",
+        "size": 1603
       },
       {
         "path": "og-image.jpg",
@@ -5099,8 +5099,8 @@
   },
   "source": {
     "path": "../source",
-    "fingerprint": "7102ae49b9d2340a5bdcf967cacff7e46b8aa7aae0842cd2d19bfd3c59b730ae",
-    "fileCount": 1228,
+    "fingerprint": "1f670a9828104b61fa13b104a639d939e9a668ac96ea8ebae2fa9e76f1fb1af3",
+    "fileCount": 1229,
     "copiedFrom": ".",
     "items": [
       "index.html",
