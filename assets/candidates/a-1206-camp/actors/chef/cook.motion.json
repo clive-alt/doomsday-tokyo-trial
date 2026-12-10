@@ -1,0 +1,160 @@
+{
+  "id": "chef",
+  "clip": "cook",
+  "facing": "right",
+  "flipXForLeft": true,
+  "cellSizePx": [
+    224,
+    192
+  ],
+  "anchorPx": [
+    112,
+    173
+  ],
+  "phaserOrigin": [
+    0.5,
+    0.9010416666666666
+  ],
+  "soleLineY": 172,
+  "campDisplayScale": 0.6755,
+  "loop": true,
+  "repeat": -1,
+  "durationMs": 940,
+  "frameDurationMs": [
+    140,
+    130,
+    140,
+    160,
+    230,
+    140
+  ],
+  "rootDxPx": 0,
+  "frames": [
+    {
+      "name": "cook_00",
+      "durationMs": 140,
+      "feet": {
+        "far": {
+          "solePx": [
+            127,
+            172
+          ],
+          "planted": true
+        },
+        "near": {
+          "solePx": [
+            97,
+            172
+          ],
+          "planted": true
+        }
+      },
+      "phase": "stir-in"
+    },
+    {
+      "name": "cook_01",
+      "durationMs": 130,
+      "feet": {
+        "far": {
+          "solePx": [
+            127,
+            172
+          ],
+          "planted": true
+        },
+        "near": {
+          "solePx": [
+            97,
+            172
+          ],
+          "planted": true
+        }
+      },
+      "phase": "stir-sweep"
+    },
+    {
+      "name": "cook_02",
+      "durationMs": 140,
+      "feet": {
+        "far": {
+          "solePx": [
+            127,
+            172
+          ],
+          "planted": true
+        },
+        "near": {
+          "solePx": [
+            97,
+            172
+          ],
+          "planted": true
+        }
+      },
+      "phase": "scoop"
+    },
+    {
+      "name": "cook_03",
+      "durationMs": 160,
+      "feet": {
+        "far": {
+          "solePx": [
+            127,
+            172
+          ],
+          "planted": true
+        },
+        "near": {
+          "solePx": [
+            97,
+            172
+          ],
+          "planted": true
+        }
+      },
+      "phase": "lift"
+    },
+    {
+      "name": "cook_04",
+      "durationMs": 230,
+      "feet": {
+        "far": {
+          "solePx": [
+            127,
+            172
+          ],
+          "planted": true
+        },
+        "near": {
+          "solePx": [
+            97,
+            172
+          ],
+          "planted": true
+        }
+      },
+      "phase": "smell-smile"
+    },
+    {
+      "name": "cook_05",
+      "durationMs": 140,
+      "feet": {
+        "far": {
+          "solePx": [
+            127,
+            172
+          ],
+          "planted": true
+        },
+        "near": {
+          "solePx": [
+            97,
+            172
+          ],
+          "planted": true
+        }
+      },
+      "phase": "return"
+    }
+  ]
+}

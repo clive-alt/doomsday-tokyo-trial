@@ -1,0 +1,157 @@
+{
+  "frames": {
+    "cook_00": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 224,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 224,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 224,
+        "h": 192
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9010416666666666
+      }
+    },
+    "cook_01": {
+      "frame": {
+        "x": 224,
+        "y": 0,
+        "w": 224,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 224,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 224,
+        "h": 192
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9010416666666666
+      }
+    },
+    "cook_02": {
+      "frame": {
+        "x": 448,
+        "y": 0,
+        "w": 224,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 224,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 224,
+        "h": 192
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9010416666666666
+      }
+    },
+    "cook_03": {
+      "frame": {
+        "x": 0,
+        "y": 192,
+        "w": 224,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 224,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 224,
+        "h": 192
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9010416666666666
+      }
+    },
+    "cook_04": {
+      "frame": {
+        "x": 224,
+        "y": 192,
+        "w": 224,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 224,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 224,
+        "h": 192
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9010416666666666
+      }
+    },
+    "cook_05": {
+      "frame": {
+        "x": 448,
+        "y": 192,
+        "w": 224,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 224,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 224,
+        "h": 192
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9010416666666666
+      }
+    }
+  },
+  "meta": {
+    "image": "chef-cook.atlas.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 672,
+      "h": 384
+    },
+    "scale": "1"
+  }
+}

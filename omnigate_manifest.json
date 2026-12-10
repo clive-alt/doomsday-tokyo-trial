@@ -2,13 +2,50 @@
   "schema_version": "1.1",
   "submission_info": {
     "filled_by": "Claude（AI 代填，依原始碼與 12/10 線上實拍）",
-    "date": "2026-12-10"
+    "date": "2026-12-10",
+    "runtime_tables_count": 34,
+    "runtime_tables_sha256_prefix": {
+      "std01-units.json": "81a81c92acdf03fb",
+      "std02-level-cost.json": "65913ae25c610628",
+      "std03-star.json": "9a339a4fc6046a3a",
+      "std09-skills.json": "7e378b9e51ac7140",
+      "std10-player-level.json": "e6ae240cc8d828fb",
+      "std12-enemies.json": "b087812da6bddcc7",
+      "std13-bosses.json": "9bca6edcb7fc1ad0",
+      "std14-stages.json": "a30a7c9cd336a627",
+      "std17-formula.json": "de498f900bc3cbc0",
+      "std18-buffs.json": "e268b114c6820368",
+      "std19-stage-drop.json": "50effdc660f2edc3",
+      "std20-wheel.json": "a34470e2950005b2",
+      "std21-gacha-rates.json": "dd0aa818bc94ba25",
+      "std22-gacha-pity.json": "23c73209b872ee90",
+      "std24-items.json": "5201a5ee2342d391",
+      "std25-currency.json": "59b020466b9664da",
+      "std26-recipes.json": "6b3ae59c5a0a500c",
+      "std27-shop.json": "1ef5d52841f8a45f",
+      "std28-iap-sku.json": "5563f2af85ed2a7b",
+      "std29-packs.json": "8210bf667b71cbbe",
+      "std31-pass.json": "cc005c9f3d8ef831",
+      "std32-battle-pass.json": "ee3b0c61c3f943e5",
+      "std33-main-quest.json": "a4be08efc9f530e6",
+      "std34-daily.json": "d2fce9d6b5a37f49",
+      "std35-weekly.json": "376ff5acc3e9aad5",
+      "std36-achievements.json": "7892e5a794be0b0f",
+      "std37-signin.json": "68f65c13015c6131",
+      "std38-afk.json": "469904cf882286ea",
+      "std38-patrol.json": "b58b7d01535e7a30",
+      "std39-unlock.json": "91c71f546762bd78",
+      "std40-ftue.json": "cd7333a4c73e8eeb",
+      "std43-i18n.json": "996927f54bd9b7e3",
+      "std44-error.json": "262d8a7b5f4ac9e4",
+      "std45-profanity-titles.json": "c358d517d4ceb9b1"
+    }
   },
   "project_meta": {
     "game_name_zh": "末日轉輪：倖存者小隊",
     "game_name_en": "Doomsday Wheel Squad",
     "project_code": "ANT-9242",
-    "app_version": "0.1.0+1210-r5",
+    "app_version": "0.1.0+1210-r8",
     "project_scale": "casual_h5",
     "has_backend": true,
     "core_loop": "營地整隊→東京出征選段（扣體力）→自動前進打殭屍、機會命運轉輪給增益→限時擊敗頭目拿星與結晶→回營地招募、升星、合成補給、融合卡牌",
@@ -164,7 +201,14 @@
           ]
         },
         "hp_tween": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/ui1208/battleHud.ts"
+            }
+          ],
+          "notes": "血條扣減緩動殘影已實作"
         }
       }
     },
@@ -265,8 +309,14 @@
           ]
         },
         "shop": {
-          "status": "not_started",
-          "notes": "本版無商店"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/ui1208/shopPage.ts"
+            }
+          ],
+          "notes": "抽卡／道具／儲值三分頁商城"
         },
         "random_acq": {
           "status": "completed",
@@ -282,11 +332,24 @@
           ]
         },
         "quest": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/ui1208/questPage.ts"
+            }
+          ],
+          "notes": "主線＋每日任務與活躍寶箱頁"
         },
         "bag": {
-          "status": "in_progress",
-          "notes": "巡防哨站有背包資訊列，無獨立背包畫面"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/ui1208/bagPage.ts"
+            }
+          ],
+          "notes": "獨立道具／卡夾背包含使用與翻頁"
         },
         "settings": {
           "status": "completed",
@@ -328,7 +391,14 @@
           ]
         },
         "red_dot": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/ui1208/campHud.ts"
+            }
+          ],
+          "notes": "任務／七日／編隊／信箱／免費餐紅點"
         }
       }
     },
@@ -336,7 +406,14 @@
       "id": "M3_BTN_3STATE",
       "parts": {
         "pressed": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/ui1208/kit.ts"
+            }
+          ],
+          "notes": "installPressFeedback 全場景按下回饋"
         },
         "disabled": {
           "status": "completed",
@@ -386,8 +463,14 @@
           ]
         },
         "progress": {
-          "status": "not_started",
-          "notes": "只有文字『載入中』，沒有進度條"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/ui1208/login.ts"
+            }
+          ],
+          "notes": "載入頁真實百分比進度條"
         }
       }
     },
@@ -395,8 +478,14 @@
       "id": "M3_CONFIRM_MODAL",
       "parts": {
         "confirm": {
-          "status": "not_started",
-          "notes": "招募直接執行，沒有二次確認"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/ui1208/shopPage.ts"
+            }
+          ],
+          "notes": "商城／招募／暫停退出皆有二次確認彈窗"
         },
         "reward_popup": {
           "status": "completed",
@@ -422,8 +511,14 @@
       "id": "M3_NUM_FORMAT",
       "parts": {
         "abbrev": {
-          "status": "not_started",
-          "notes": "目前數值都很小"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/ui1208/kit.ts"
+            }
+          ],
+          "notes": "fmtBig 大數縮寫"
         }
       }
     },
@@ -431,7 +526,14 @@
       "id": "M3_SAFE_AREA",
       "parts": {
         "safe_area": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "index.html"
+            }
+          ],
+          "notes": "viewport-fit=cover + env(safe-area-inset-*)"
         },
         "aspect": {
           "status": "completed",
@@ -458,11 +560,28 @@
       "id": "M3_I18N_OVERFLOW",
       "parts": {
         "i18n_text": {
-          "status": "not_started",
-          "notes": "只有繁中"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/core/i18n.ts"
+            },
+            {
+              "type": "file",
+              "path": "data/tables/std43-i18n.json"
+            }
+          ],
+          "notes": "執行時載入 std43-i18n.json 字典並支援回退繁中"
         },
         "autofit": {
-          "status": "in_progress"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/ui1208/kit.ts"
+            }
+          ],
+          "notes": "uiText maxWidth 自動縮字＋泰文／東南亞行高補償"
         }
       }
     },
@@ -473,7 +592,14 @@
           "status": "in_progress"
         },
         "colorblind": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "public/assets/candidates/ui-1210-icons/role-attack.png"
+            }
+          ],
+          "notes": "4 種定位各自獨立形狀徽章＋文字標示"
         }
       }
     },
@@ -509,7 +635,14 @@
       "id": "M5_RECONNECT_LOCK",
       "parts": {
         "debounce": {
-          "status": "in_progress"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/ui1208/kit.ts"
+            }
+          ],
+          "notes": "250ms 防連點＋關鍵交易 busy 鎖定"
         }
       }
     },
@@ -591,10 +724,32 @@
           "notes": "營地任務、七日登入圖示有紅點"
         },
         "mail": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/ui1208/mailPage.ts"
+            },
+            {
+              "type": "file",
+              "path": "src/core/mailbox.ts"
+            }
+          ],
+          "notes": "營地信箱＋單筆／一鍵領取＋紅點"
         },
         "cdk": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/core/socialHub.ts"
+            },
+            {
+              "type": "file",
+              "path": "src/ui1208/socialHubPage.ts"
+            }
+          ],
+          "notes": "兌換碼入口＋去重入包"
         }
       }
     },
@@ -612,11 +767,28 @@
           "notes": "普攻自動、轉輪每 5 秒自動轉"
         },
         "speed": {
-          "status": "not_started",
-          "notes": "只顯示 x1.0"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/scenes/RoadGameScene.ts"
+            }
+          ],
+          "notes": "1x／2x 倍速與場景時鐘同步"
         },
         "sweep": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/core/sweep.ts"
+            },
+            {
+              "type": "file",
+              "path": "src/ui1208/socialHubPage.ts"
+            }
+          ],
+          "notes": "已通關關卡快速掃蕩（扣體力＋結算掉落）"
         },
         "fail_guide": {
           "status": "completed",
@@ -656,7 +828,18 @@
           ]
         },
         "free_draw_cd": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/core/liveopsHub.ts"
+            },
+            {
+              "type": "file",
+              "path": "src/ui1208/liveopsPage.ts"
+            }
+          ],
+          "notes": "每日免費抽 24 小時冷卻與領取"
         },
         "online_chest": {
           "status": "completed",
@@ -686,10 +869,28 @@
           ]
         },
         "carnival_7d": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/core/liveopsHub.ts"
+            },
+            {
+              "type": "file",
+              "path": "src/ui1208/liveopsPage.ts"
+            }
+          ],
+          "notes": "新手 7 日狂歡目標"
         },
         "rank_race": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/ui1208/liveopsPage.ts"
+            }
+          ],
+          "notes": "開服衝榜賽"
         },
         "newbie_banner": {
           "status": "not_started"
@@ -700,11 +901,24 @@
       "id": "M5_LIVEOPS_CYCLE",
       "parts": {
         "cycle_plan": {
-          "status": "not_started",
-          "notes": "沒有限時／節慶活動系統"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/ui1208/liveopsPage.ts"
+            }
+          ],
+          "notes": "四週循環排程展示"
         },
         "comeback": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/ui1208/liveopsPage.ts"
+            }
+          ],
+          "notes": "老兵回流活動規則"
         },
         "mini_game": {
           "status": "not_started"
@@ -716,7 +930,14 @@
           "status": "not_started"
         },
         "event_states": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/core/liveopsHub.ts"
+            }
+          ],
+          "notes": "upcoming / active / ended 三態判定"
         }
       }
     },
@@ -724,22 +945,65 @@
       "id": "M5_SOCIAL_CHAT",
       "parts": {
         "share": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/ui1208/socialHubPage.ts"
+            }
+          ],
+          "notes": "戰績分享與複製連結"
         },
         "uid_copy": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/ui1208/socialHubPage.ts"
+            }
+          ],
+          "notes": "UID 一鍵複製"
         },
         "leaderboard": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/ui1208/socialHubPage.ts"
+            }
+          ],
+          "notes": "東京推進週榜"
         },
         "chat": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/core/socialHub.ts"
+            },
+            {
+              "type": "file",
+              "path": "src/ui1208/socialHubPage.ts"
+            }
+          ],
+          "notes": "營地聊天室＋敏感詞過濾＋檢舉"
         },
         "profile_custom": {
           "status": "not_started"
         },
         "friends_gift": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/core/socialHub.ts"
+            },
+            {
+              "type": "file",
+              "path": "src/ui1208/socialHubPage.ts"
+            }
+          ],
+          "notes": "好友列表與每日互贈體力"
         },
         "search_block": {
           "status": "not_started"
@@ -748,10 +1012,28 @@
           "status": "not_started"
         },
         "community_follow": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/core/socialHub.ts"
+            },
+            {
+              "type": "file",
+              "path": "src/ui1208/socialHubPage.ts"
+            }
+          ],
+          "notes": "Discord/LINE/FB 追蹤領獎"
         },
         "share_invite": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/ui1208/socialHubPage.ts"
+            }
+          ],
+          "notes": "分享連結帶專屬邀請碼參數"
         }
       }
     },
@@ -841,8 +1123,18 @@
           "status": "not_started"
         },
         "codex_reward": {
-          "status": "not_started",
-          "notes": "圖鑑只顯示擁有狀態，沒有收集獎勵"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/core/codexRewards.ts"
+            },
+            {
+              "type": "file",
+              "path": "src/ui1208/socialHubPage.ts"
+            }
+          ],
+          "notes": "圖鑑收集度里程碑獎勵"
         },
         "battle_stats": {
           "status": "not_started"
@@ -865,10 +1157,28 @@
           "status": "not_started"
         },
         "cs_diag": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/core/socialHub.ts"
+            },
+            {
+              "type": "file",
+              "path": "src/ui1208/socialHubPage.ts"
+            }
+          ],
+          "notes": "聯絡客服自動帶 UID／版本／裝置診斷"
         },
         "guest_recovery": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/ui1208/socialHubPage.ts"
+            }
+          ],
+          "notes": "遊客帳號找回指引與 UID 保留"
         }
       }
     },
@@ -876,16 +1186,38 @@
       "id": "M5_IAP_CORE",
       "parts": {
         "tiers": {
-          "status": "not_started",
-          "notes": "商城只有測試鑽石，尚未開付款與儲值檔位"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/ui1208/shopPage.ts"
+            },
+            {
+              "type": "file",
+              "path": "data/tables/std28-iap-sku.json"
+            }
+          ],
+          "notes": "6 檔直儲前端介面（未開真實扣款）"
         },
         "receipt": {
-          "status": "not_started",
-          "notes": "商城只有測試鑽石，尚未開付款與儲值檔位"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/ui1208/shopPage.ts"
+            }
+          ],
+          "notes": "查單／掉單補單前端入口與伺服器驗單框架"
         },
         "pay_lock": {
-          "status": "not_started",
-          "notes": "商城只有測試鑽石，尚未開付款與儲值檔位"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/ui1208/shopPage.ts"
+            }
+          ],
+          "notes": "付款按鈕 busy 防重複點擊鎖定"
         }
       }
     },
@@ -893,16 +1225,48 @@
       "id": "M5_IAP_PACKS",
       "parts": {
         "first_pack": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/ui1208/liveopsPage.ts"
+            }
+          ],
+          "notes": "首儲破冰禮包介面"
         },
         "monthly": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/ui1208/liveopsPage.ts"
+            }
+          ],
+          "notes": "30 日月卡介面"
         },
         "battle_pass": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/core/liveopsHub.ts"
+            },
+            {
+              "type": "file",
+              "path": "src/ui1208/liveopsPage.ts"
+            }
+          ],
+          "notes": "東京首季戰令免費線實領＋付費線預覽"
         },
         "trigger_pack": {
-          "status": "not_started"
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/ui1208/liveopsPage.ts"
+            }
+          ],
+          "notes": "澀谷突破情境觸發禮包"
         }
       }
     },
@@ -940,6 +1304,175 @@
         "mfa_ip": {
           "status": "not_started",
           "notes": "沒有二步驗證與 IP 白名單（12/10 為了讓 OmniGate 自動登入，拿掉 Cloudflare Access）"
+        }
+      }
+    },
+    {
+      "id": "M9_TRACKING",
+      "parts": {
+        "analytics_sdk": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/core/analytics.ts"
+            }
+          ],
+          "notes": "統一埋點客戶端送出 /api/events"
+        }
+      }
+    },
+    {
+      "id": "M9_EVENTS",
+      "parts": {
+        "app_launch": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/core/analytics.ts"
+            }
+          ],
+          "notes": "已接入 app_launch 事件上報"
+        },
+        "user_register": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/core/analytics.ts"
+            }
+          ],
+          "notes": "已接入 user_register 事件上報"
+        },
+        "user_login": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/core/analytics.ts"
+            }
+          ],
+          "notes": "已接入 user_login 事件上報"
+        },
+        "ftue_step": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/core/analytics.ts"
+            }
+          ],
+          "notes": "已接入 ftue_step 事件上報"
+        },
+        "stage_enter": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/core/analytics.ts"
+            }
+          ],
+          "notes": "已接入 stage_enter 事件上報"
+        },
+        "stage_finish": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/core/analytics.ts"
+            }
+          ],
+          "notes": "已接入 stage_finish 事件上報"
+        },
+        "res_download_start": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/core/analytics.ts"
+            }
+          ],
+          "notes": "已接入 res_download_start 事件上報"
+        },
+        "res_download_finish": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/core/analytics.ts"
+            }
+          ],
+          "notes": "已接入 res_download_finish 事件上報"
+        },
+        "gacha_draw": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/core/analytics.ts"
+            }
+          ],
+          "notes": "已接入 gacha_draw 事件上報"
+        },
+        "shop_open": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/core/analytics.ts"
+            }
+          ],
+          "notes": "已接入 shop_open 事件上報"
+        },
+        "iap_initiate": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/core/analytics.ts"
+            }
+          ],
+          "notes": "已接入 iap_initiate 事件上報"
+        },
+        "social_share": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/core/analytics.ts"
+            }
+          ],
+          "notes": "已接入 social_share 事件上報"
+        },
+        "client_error": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/core/analytics.ts"
+            }
+          ],
+          "notes": "已接入 client_error 事件上報"
+        }
+      }
+    },
+    {
+      "id": "M8_WEB_TECH",
+      "parts": {
+        "first_load": {
+          "status": "completed",
+          "evidence": [
+            {
+              "type": "file",
+              "path": "src/core/assetUrl.ts"
+            },
+            {
+              "type": "file",
+              "path": "deploy/wrangler-assets.toml"
+            }
+          ],
+          "notes": "無損分包：Core 首包 25.50 MB（≤ 30 MB），其餘 5 組 804 檔分包已部署於 https://doomsday-assets.poller1117.workers.dev（HTTP 200 + CORS *）"
         }
       }
     }
