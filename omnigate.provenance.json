@@ -1,8 +1,8 @@
 {
   "schema": "omnigate.provenance/1",
-  "builtAt": "2026-12-10T05:31:55.901Z",
+  "builtAt": "2026-12-10T05:35:36.619Z",
   "build": {
-    "fingerprint": "97977ba3ceea86f2479f4f57f374384e2dd15e3076ce409402526c2aeadbeb7c",
+    "fingerprint": "25f2459b778f71dbc5273e2166037d9acc6d497eb5deea52b1f7bb22bff111a5",
     "fileCount": 257,
     "files": [
       {
@@ -11,14 +11,14 @@
         "size": 75434
       },
       {
-        "path": "assets/a1206-DF9x6_vY.js",
-        "sha256": "17bce74e8c4c0919c1ce6ecfec45d3b090c16b0fd652b3dc8568d0cac23efb1b",
+        "path": "assets/a1206-B7yXJhLn.js",
+        "sha256": "aa0270c6fe16ad7d73ce3ca46fe362100f34112119c478746d248eca0d12f651",
         "size": 1260665
       },
       {
-        "path": "assets/a1207GameBoot-DQ2tTana.js",
-        "sha256": "042256d032a8a8e7a1531501173acd49be9891a3b8fdc3def659f40bdd168e81",
-        "size": 499723
+        "path": "assets/a1207GameBoot-B42HW64z.js",
+        "sha256": "55c77fd89c7c11b5789b635b16a7e42da9b3d5ce79289eaec284696dce2898d6",
+        "size": 498190
       },
       {
         "path": "assets/candidates/a-1206-camp/actors/arcade-geek/camp.atlas.json",
@@ -1086,9 +1086,9 @@
         "size": 6599
       },
       {
-        "path": "assets/index-CACwiP5I.js",
-        "sha256": "b378a513bb0a1fa7b17e7e843c9fbebe8eade1101e142971cd02f01854311e0c",
-        "size": 17598
+        "path": "assets/index-B1h6FGBR.js",
+        "sha256": "1772a7a6953e6aa1487ea50c942569363b8b3bba562497a739975d3d87f47893",
+        "size": 17599
       },
       {
         "path": "assets/rolldown-runtime-BLXQ4ufn.js",
@@ -1096,8 +1096,8 @@
         "size": 779
       },
       {
-        "path": "assets/serverLink-0PG4GotC.js",
-        "sha256": "be7b7f090b08105d3df659a44a433804a4b3c03dd7250cf834a07438a5770174",
+        "path": "assets/serverLink-CoK5Mn73.js",
+        "sha256": "98b3c6610c02c1e837e9b0161669e8e5f624be4a3d5ab82950b8f0f18a2fa2e9",
         "size": 11302
       },
       {
@@ -1282,8 +1282,8 @@
       },
       {
         "path": "index.html",
-        "sha256": "41ab7ff323ba87131ef9691a952deb3be8c5a8e245a3a4e3180b49034e202d68",
-        "size": 1603
+        "sha256": "6c5826f7e732edc496867f1d37c29693cfe2563834f1ba790d6e3767b4685f2c",
+        "size": 1604
       },
       {
         "path": "og-image.jpg",
@@ -1294,7 +1294,7 @@
   },
   "source": {
     "path": "../source",
-    "fingerprint": "ef147a12ad77fdf4ee361ef1847c7bcd2e752096eb9b1e40f4e15c72a344a3d9",
+    "fingerprint": "f3eb8163c8cee0fb450159f0093cdccf73a2f50beae804c1036fb07f7c712af7",
     "fileCount": 1295,
     "copiedFrom": ".",
     "items": [
