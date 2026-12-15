@@ -1,8 +1,8 @@
 {
   "schema": "omnigate.provenance/1",
-  "builtAt": "2026-12-15T15:23:34.377Z",
+  "builtAt": "2026-12-15T16:57:42.885Z",
   "build": {
-    "fingerprint": "e2b3a8ffe74706cf79a94a2be69278cedb452df430b43b32655190c1fad9ca85",
+    "fingerprint": "c831b82807447ee0317f8ab15a9236fa5514b6ea81b0c8cb9b77ed40106f1024",
     "fileCount": 297,
     "files": [
       {
@@ -11,14 +11,14 @@
         "size": 75434
       },
       {
-        "path": "assets/a1206-C1_jbJi9.js",
-        "sha256": "230a733f25eaaa0b6bdfe4fe447f429f96c340c7641bd5b0b91be567c75d2899",
-        "size": 1268288
+        "path": "assets/a1206-CRohhNY4.js",
+        "sha256": "3ec520cbe6853e0acb03f35fb338a663257ab4793e3e2582280dd8fda5920bfb",
+        "size": 1267931
       },
       {
-        "path": "assets/a1207GameBoot-DTyVlNgX.js",
-        "sha256": "ea0d148171ba3116a72856d4916f31a59f3a5045009201c794103de3622e2101",
-        "size": 525809
+        "path": "assets/a1207GameBoot-BaS8_PRz.js",
+        "sha256": "1bda0cd9b9d02932221b3aa396e50ee4e60825a524dc55af3cbaf9ae7dd64929",
+        "size": 503099
       },
       {
         "path": "assets/candidates/a-1206-camp/actors/arcade-geek/camp.atlas.json",
@@ -1106,14 +1106,14 @@
         "size": 19009
       },
       {
-        "path": "assets/charProgression-Cb4jZBVg.js",
-        "sha256": "c85ce52e68b60b78df8af2a14856de862f506dfb6f8f992e7894de349a9e87a9",
-        "size": 6599
+        "path": "assets/charProgression-CZpbo195.js",
+        "sha256": "55b73328fe9a2e616ffd55c2b4ff64d9e956b91917029ce0f89860f7fb708638",
+        "size": 6592
       },
       {
-        "path": "assets/index-Bn4zfWpu.js",
-        "sha256": "9bbc39c7187dd46160c4f73568b6938a1e947958eaf58a16f1d38174be6c8684",
-        "size": 17647
+        "path": "assets/index-CY0oNcsR.js",
+        "sha256": "0928263aa38a0267a0883698ae0c9acfbdf32e3bb47479acdb6d09c73b69561e",
+        "size": 19744
       },
       {
         "path": "assets/rolldown-runtime-BLXQ4ufn.js",
@@ -1121,9 +1121,9 @@
         "size": 779
       },
       {
-        "path": "assets/serverLink-o1nY-Gpa.js",
-        "sha256": "e3eefccca3c4e4b105f18409d7c9085b20ba1a3d2026caef1af73db4dd1ee804",
-        "size": 14581
+        "path": "assets/serverLink-BzPvR8ZL.js",
+        "sha256": "b1befb6b09ec2f2ebe884feaaec2e4c5a5e3d6b473b197b552e4391569a76c6f",
+        "size": 51321
       },
       {
         "path": "assets/ui-1211-kit/kit/cost-slot-parchment.png",
@@ -1482,8 +1482,8 @@
       },
       {
         "path": "index.html",
-        "sha256": "8579c01136486b1b9420f93f9d4d771a687e6aa3d954eff1d7ca68292389e686",
-        "size": 1597
+        "sha256": "5133b47ab373e6d56ba2c19b49955dc833bc53aac87b238b60ede6f0b7204d24",
+        "size": 1588
       },
       {
         "path": "og-image.jpg",
@@ -1494,8 +1494,8 @@
   },
   "source": {
     "path": "../source",
-    "fingerprint": "20df4a9e6a8d8c93d359a6505a440b31ce99056047ce9193d313abd79170d5a4",
-    "fileCount": 1339,
+    "fingerprint": "a1c11ea0b1254acc4dddf4373d5b040b6bd01603740d7e5898b4ff0fff54ec1d",
+    "fileCount": 1346,
     "copiedFrom": ".",
     "items": [
       "index.html",
@@ -1525,6 +1525,8 @@
   },
   "buildCommand": "npm run build -- --outDir <dist> --emptyOutDir",
   "env": {
-    "VITE_ASSET_CDN_BASE": "https://doomsday-assets.poller1117.workers.dev"
+    "VITE_ASSET_CDN_BASE": "https://doomsday-assets.poller1117.workers.dev",
+    "VITE_DOOM_PUBLIC_RELEASE_HOST": "clive-alt.github.io",
+    "VITE_DOOM_RELEASE_ID": "1216-r28"
   }
 }
