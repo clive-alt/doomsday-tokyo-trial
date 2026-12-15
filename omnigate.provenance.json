@@ -1,9 +1,9 @@
 {
   "schema": "omnigate.provenance/1",
-  "builtAt": "2026-12-10T06:37:47.450Z",
+  "builtAt": "2026-12-15T15:23:34.377Z",
   "build": {
-    "fingerprint": "7456d9c763cbaea2809668c9fb15bda4459dbd9ce9c6ca48614fd48f73279277",
-    "fileCount": 262,
+    "fingerprint": "e2b3a8ffe74706cf79a94a2be69278cedb452df430b43b32655190c1fad9ca85",
+    "fileCount": 297,
     "files": [
       {
         "path": "apple-touch-icon.png",
@@ -11,14 +11,14 @@
         "size": 75434
       },
       {
-        "path": "assets/a1206-x7jpXn7o.js",
-        "sha256": "2af3234db3112c48a009a1caef4846acbbecf7d14d2dc254eee3a96b0241728f",
-        "size": 1260892
+        "path": "assets/a1206-C1_jbJi9.js",
+        "sha256": "230a733f25eaaa0b6bdfe4fe447f429f96c340c7641bd5b0b91be567c75d2899",
+        "size": 1268288
       },
       {
-        "path": "assets/a1207GameBoot-3Xp55wHU.js",
-        "sha256": "25d4f98be658c106e7275a4f6210c28e41316f1df67fbb99fd654462e2b4cac8",
-        "size": 505551
+        "path": "assets/a1207GameBoot-DTyVlNgX.js",
+        "sha256": "ea0d148171ba3116a72856d4916f31a59f3a5045009201c794103de3622e2101",
+        "size": 525809
       },
       {
         "path": "assets/candidates/a-1206-camp/actors/arcade-geek/camp.atlas.json",
@@ -1111,9 +1111,9 @@
         "size": 6599
       },
       {
-        "path": "assets/index-DRGZHpeh.js",
-        "sha256": "e72039ebde8cc7aef4ccc1ea041917d72cb1f5f2c4d07fcbabd80633205a8149",
-        "size": 17599
+        "path": "assets/index-Bn4zfWpu.js",
+        "sha256": "9bbc39c7187dd46160c4f73568b6938a1e947958eaf58a16f1d38174be6c8684",
+        "size": 17647
       },
       {
         "path": "assets/rolldown-runtime-BLXQ4ufn.js",
@@ -1121,9 +1121,184 @@
         "size": 779
       },
       {
-        "path": "assets/serverLink-DD7iTfrQ.js",
-        "sha256": "7242bc3fe251eebd177079cadc5867b00f404b0479250ba555f588f69acf17bd",
-        "size": 11302
+        "path": "assets/serverLink-o1nY-Gpa.js",
+        "sha256": "e3eefccca3c4e4b105f18409d7c9085b20ba1a3d2026caef1af73db4dd1ee804",
+        "size": 14581
+      },
+      {
+        "path": "assets/ui-1211-kit/kit/cost-slot-parchment.png",
+        "sha256": "af21182e39f236910de92e2449644e2cd8c86203464b5e5530e030728d3e11d9",
+        "size": 52275
+      },
+      {
+        "path": "assets/ui-1211-kit/kit/footer-return-btn.png",
+        "sha256": "a3e6ec4eccd0c9c3a911ceb3f26537b5e875ed46f5ce59936a1e85785021b62e",
+        "size": 43505
+      },
+      {
+        "path": "assets/ui-1211-kit/kit/modal-dialog-frame.png",
+        "sha256": "1a4a5b76506f480bbe6c36f089984c48ace06bdd38fb323d1f5cd721d776ae9b",
+        "size": 289525
+      },
+      {
+        "path": "assets/ui-1211-kit/kit/reward-banner-gold.png",
+        "sha256": "a50e02ea15e0571d1f3686f779035d865a4379fd5ca65399e337ac9064ed0835",
+        "size": 120527
+      },
+      {
+        "path": "assets/ui-1211-kit/kit/tab-btn-active.png",
+        "sha256": "01d5d5b892d54a692b09136c026c7c1e1e60d55dcf2e41e1a1b685a4390abb84",
+        "size": 17639
+      },
+      {
+        "path": "assets/ui-1211-kit/kit/tab-btn-idle.png",
+        "sha256": "0ece20e169568e247715b032aedd1cf8304cb98a8c9b245259b25df5faa3ddb3",
+        "size": 18839
+      },
+      {
+        "path": "assets/ui-1211-kit/kit/toast-pill-bg.png",
+        "sha256": "34e70b58e9a346e5a036863ab32b3e68968ce2c6761c8dd79e3a5d48b2a0249c",
+        "size": 47897
+      },
+      {
+        "path": "assets/ui-1211-kit/kit/upgrade-card-panel.png",
+        "sha256": "1c286c9cc2a11c9799af38970e1dd6bc25127f5efd731cdf4e02345dee924b28",
+        "size": 146305
+      },
+      {
+        "path": "assets/ui-1211-kit/promo/gacha-stage-banner.png",
+        "sha256": "370ada523921ac3cc6d6faa9926c71a159a37ab11cf2087210bd3c22b406f857",
+        "size": 434793
+      },
+      {
+        "path": "assets/ui-1211-kit/promo/login-btn-apple.png",
+        "sha256": "376d1b3c4b2e58f8c516efd15157e44e7370c76d7cd94c54195726f482fbc29a",
+        "size": 64604
+      },
+      {
+        "path": "assets/ui-1211-kit/promo/login-btn-google.png",
+        "sha256": "17c14b93571c89ea6fd8d4c2cf2408cd3e097ddb10749ebf2ccc76d4ee870af1",
+        "size": 72021
+      },
+      {
+        "path": "assets/ui-1211-kit/promo/login-btn-guest.png",
+        "sha256": "52ca4ebf31a869c27d39172caddd64d2bba4ea8a05195a495dc969798477d989",
+        "size": 72756
+      },
+      {
+        "path": "assets/ui-1211-kit/promo/podium-top3.png",
+        "sha256": "1a558462e0e2f290df8742ade76949147097e3fe534998f5777e51781cc708b6",
+        "size": 207437
+      },
+      {
+        "path": "assets/ui-1211-kit/promo/promo-banner-firstpack.png",
+        "sha256": "2cacf5aef95223460dd2df4f6e73f54820757aa3a46738833676add914a3b6d4",
+        "size": 262925
+      },
+      {
+        "path": "assets/ui-1211-kit/type/cta_claim_all.png",
+        "sha256": "8eccceb61907be19fb526a0f880bf6146585afe67c6b2d42eecea527c5735c2f",
+        "size": 32539
+      },
+      {
+        "path": "assets/ui-1211-kit/type/cta_deploy.png",
+        "sha256": "ab313ffff7d4d389c9c1817072f998f9731ff089bf5eac2bf350470820e43437",
+        "size": 16785
+      },
+      {
+        "path": "assets/ui-1211-kit/type/cta_sortie.png",
+        "sha256": "169bb74244b08fe7c3b8e12a75f97dcaa9e5911944228853aa008553427aa47b",
+        "size": 15441
+      },
+      {
+        "path": "assets/ui-1211-kit/type/cta_upgrade.png",
+        "sha256": "3290def85a2b4af8d7c3bf76a508e4f0c6b4afb92e78f3381001c269e841cd92",
+        "size": 35166
+      },
+      {
+        "path": "assets/ui-1211-kit/type/stamp_retreat.png",
+        "sha256": "1327c3e3c8eb9a6cad47b3a46c0d0ee89c8d5f79d4f8dcb37514e6a6167478db",
+        "size": 61462
+      },
+      {
+        "path": "assets/ui-1211-kit/type/stamp_win.png",
+        "sha256": "ae100de33dc89d31b8e065e35c240218ad3fec519bd24a48cb4513c80f5c390e",
+        "size": 55054
+      },
+      {
+        "path": "assets/ui-1211-kit/type/title_bag.png",
+        "sha256": "5da51d5f88db1216fbe4c3ce787042e9b644bb32787d68022245a9d007fb3c28",
+        "size": 22480
+      },
+      {
+        "path": "assets/ui-1211-kit/type/title_camp.png",
+        "sha256": "09d6a51ef430edc2388089f02607342967b80186e62c797ebd9d7504c6747558",
+        "size": 12654
+      },
+      {
+        "path": "assets/ui-1211-kit/type/title_codex.png",
+        "sha256": "1aabe5d21063508833d3ea2dcd3454321f8961317109b1c8be28f18d56f5c4c3",
+        "size": 21958
+      },
+      {
+        "path": "assets/ui-1211-kit/type/title_liveops.png",
+        "sha256": "ac4c1a758c5233247f646b0b1d6986aaaf2441f65c73b6ff5d85fc937d0074c5",
+        "size": 13206
+      },
+      {
+        "path": "assets/ui-1211-kit/type/title_mail.png",
+        "sha256": "841b98fffbec2de5aae561a94af9dace74a34bbf1fd214938e281ec14439f4cc",
+        "size": 12584
+      },
+      {
+        "path": "assets/ui-1211-kit/type/title_patrol.png",
+        "sha256": "1c082b449bbd907c743bd7f14682ccf5b3349d59e7d09b3b81c266361344d16c",
+        "size": 26199
+      },
+      {
+        "path": "assets/ui-1211-kit/type/title_quests.png",
+        "sha256": "ff99ff16948b72efa0babcd8ddb4d2920ca9ae3a55e8fe6e993fe5b28513ab47",
+        "size": 12826
+      },
+      {
+        "path": "assets/ui-1211-kit/type/title_radio.png",
+        "sha256": "17c1d7eefc2b9635a5df884869574308f361cc819e4829b499f2708081b33c0d",
+        "size": 31949
+      },
+      {
+        "path": "assets/ui-1211-kit/type/title_role.png",
+        "sha256": "5095fdd6a329f86fcc9be45b650ef9b15d076ce10099a5b56de4062608cd93b0",
+        "size": 23787
+      },
+      {
+        "path": "assets/ui-1211-kit/type/title_shop.png",
+        "sha256": "f1d67ff1c92d6dcac0d0f17e3df7043929ac7305be5d78d595318f6dfe908fde",
+        "size": 13109
+      },
+      {
+        "path": "assets/ui-1211-kit/type/title_social.png",
+        "sha256": "ff94fbd8cc4902dc32f8f7133b9d68b5f27e31c843e92f24ee83508724f618dc",
+        "size": 12329
+      },
+      {
+        "path": "assets/ui-1211-kit/type/title_stamina.png",
+        "sha256": "7ba506b73fc0ad775cecae094bfbdc1aeee1a1dd931f1f9c193e5ed42ddcce07",
+        "size": 11203
+      },
+      {
+        "path": "assets/ui-1211-kit/type/title_stove.png",
+        "sha256": "5edabc21de2480c60443d0424c1c47e62b953f1558d687ec4aaff2912b19904d",
+        "size": 18588
+      },
+      {
+        "path": "assets/ui-1211-kit/type/title_team.png",
+        "sha256": "c4999ebc4b3a47a57e638e644d1b04de191fc9d0bb25321175e9b99e41484468",
+        "size": 14698
+      },
+      {
+        "path": "assets/ui-1211-kit/type/title_weekly.png",
+        "sha256": "b7c341de76e6e548b71bd504a01e99c1f181b4bad2a17c5686889efc5c306216",
+        "size": 17687
       },
       {
         "path": "data/tables/std01-units.json",
@@ -1307,8 +1482,8 @@
       },
       {
         "path": "index.html",
-        "sha256": "f82add476dca9d5759ec713bbd066b2b21876de6e50ffd87cf0c914843472c66",
-        "size": 1604
+        "sha256": "8579c01136486b1b9420f93f9d4d771a687e6aa3d954eff1d7ca68292389e686",
+        "size": 1597
       },
       {
         "path": "og-image.jpg",
@@ -1319,8 +1494,8 @@
   },
   "source": {
     "path": "../source",
-    "fingerprint": "78f70c5257603057f9c35c59d42d1ca1c4f007189062a600bffc2f23ce9b7181",
-    "fileCount": 1301,
+    "fingerprint": "20df4a9e6a8d8c93d359a6505a440b31ce99056047ce9193d313abd79170d5a4",
+    "fileCount": 1339,
     "copiedFrom": ".",
     "items": [
       "index.html",
@@ -1350,7 +1525,6 @@
   },
   "buildCommand": "npm run build -- --outDir <dist> --emptyOutDir",
   "env": {
-    "VITE_DOOM_PUBLIC_RELEASE_HOST": "clive-alt.github.io",
     "VITE_ASSET_CDN_BASE": "https://doomsday-assets.poller1117.workers.dev"
   }
 }
