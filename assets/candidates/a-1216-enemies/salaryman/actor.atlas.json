@@ -1,0 +1,397 @@
+{
+  "frames": {
+    "salaryman-walk-00": {
+      "frame": {
+        "x": 1158,
+        "y": 349,
+        "w": 323,
+        "h": 323
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 704,
+        "h": 416
+      },
+      "spriteSourceSize": {
+        "x": 131,
+        "y": 37,
+        "w": 323,
+        "h": 323
+      },
+      "pivot": {
+        "x": 0.375,
+        "y": 0.8653846153846154
+      }
+    },
+    "salaryman-walk-01": {
+      "frame": {
+        "x": 1292,
+        "y": 4,
+        "w": 211,
+        "h": 319
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 704,
+        "h": 416
+      },
+      "spriteSourceSize": {
+        "x": 183,
+        "y": 41,
+        "w": 211,
+        "h": 319
+      },
+      "pivot": {
+        "x": 0.375,
+        "y": 0.8653846153846154
+      }
+    },
+    "salaryman-walk-02": {
+      "frame": {
+        "x": 318,
+        "y": 4,
+        "w": 301,
+        "h": 340
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 704,
+        "h": 416
+      },
+      "spriteSourceSize": {
+        "x": 133,
+        "y": 20,
+        "w": 301,
+        "h": 340
+      },
+      "pivot": {
+        "x": 0.375,
+        "y": 0.8653846153846154
+      }
+    },
+    "salaryman-walk-03": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 310,
+        "h": 341
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 704,
+        "h": 416
+      },
+      "spriteSourceSize": {
+        "x": 122,
+        "y": 19,
+        "w": 310,
+        "h": 341
+      },
+      "pivot": {
+        "x": 0.375,
+        "y": 0.8653846153846154
+      }
+    },
+    "salaryman-attack-00": {
+      "frame": {
+        "x": 295,
+        "y": 349,
+        "w": 285,
+        "h": 330
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 704,
+        "h": 416
+      },
+      "spriteSourceSize": {
+        "x": 132,
+        "y": 30,
+        "w": 285,
+        "h": 330
+      },
+      "pivot": {
+        "x": 0.375,
+        "y": 0.8653846153846154
+      }
+    },
+    "salaryman-attack-01": {
+      "frame": {
+        "x": 417,
+        "y": 684,
+        "w": 357,
+        "h": 319
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 704,
+        "h": 416
+      },
+      "spriteSourceSize": {
+        "x": 82,
+        "y": 41,
+        "w": 357,
+        "h": 319
+      },
+      "pivot": {
+        "x": 0.375,
+        "y": 0.8653846153846154
+      }
+    },
+    "salaryman-attack-02": {
+      "frame": {
+        "x": 778,
+        "y": 684,
+        "w": 354,
+        "h": 309
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 704,
+        "h": 416
+      },
+      "spriteSourceSize": {
+        "x": 112,
+        "y": 51,
+        "w": 354,
+        "h": 309
+      },
+      "pivot": {
+        "x": 0.375,
+        "y": 0.8653846153846154
+      }
+    },
+    "salaryman-attack-03": {
+      "frame": {
+        "x": 1136,
+        "y": 684,
+        "w": 356,
+        "h": 306
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 704,
+        "h": 416
+      },
+      "spriteSourceSize": {
+        "x": 40,
+        "y": 54,
+        "w": 356,
+        "h": 306
+      },
+      "pivot": {
+        "x": 0.375,
+        "y": 0.8653846153846154
+      }
+    },
+    "salaryman-attack-04": {
+      "frame": {
+        "x": 4,
+        "y": 349,
+        "w": 287,
+        "h": 331
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 704,
+        "h": 416
+      },
+      "spriteSourceSize": {
+        "x": 137,
+        "y": 29,
+        "w": 287,
+        "h": 331
+      },
+      "pivot": {
+        "x": 0.375,
+        "y": 0.8653846153846154
+      }
+    },
+    "salaryman-hit-00": {
+      "frame": {
+        "x": 874,
+        "y": 349,
+        "w": 280,
+        "h": 328
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 704,
+        "h": 416
+      },
+      "spriteSourceSize": {
+        "x": 159,
+        "y": 32,
+        "w": 280,
+        "h": 328
+      },
+      "pivot": {
+        "x": 0.375,
+        "y": 0.8653846153846154
+      }
+    },
+    "salaryman-hit-01": {
+      "frame": {
+        "x": 623,
+        "y": 4,
+        "w": 322,
+        "h": 337
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 704,
+        "h": 416
+      },
+      "spriteSourceSize": {
+        "x": 134,
+        "y": 23,
+        "w": 322,
+        "h": 337
+      },
+      "pivot": {
+        "x": 0.375,
+        "y": 0.8653846153846154
+      }
+    },
+    "salaryman-hit-02": {
+      "frame": {
+        "x": 584,
+        "y": 349,
+        "w": 286,
+        "h": 329
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 704,
+        "h": 416
+      },
+      "spriteSourceSize": {
+        "x": 142,
+        "y": 31,
+        "w": 286,
+        "h": 329
+      },
+      "pivot": {
+        "x": 0.375,
+        "y": 0.8653846153846154
+      }
+    },
+    "salaryman-down-00": {
+      "frame": {
+        "x": 949,
+        "y": 4,
+        "w": 339,
+        "h": 333
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 704,
+        "h": 416
+      },
+      "spriteSourceSize": {
+        "x": 158,
+        "y": 27,
+        "w": 339,
+        "h": 333
+      },
+      "pivot": {
+        "x": 0.375,
+        "y": 0.8653846153846154
+      }
+    },
+    "salaryman-down-01": {
+      "frame": {
+        "x": 4,
+        "y": 684,
+        "w": 409,
+        "h": 322
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 704,
+        "h": 416
+      },
+      "spriteSourceSize": {
+        "x": 196,
+        "y": 19,
+        "w": 409,
+        "h": 322
+      },
+      "pivot": {
+        "x": 0.375,
+        "y": 0.8653846153846154
+      }
+    },
+    "salaryman-down-02": {
+      "frame": {
+        "x": 4,
+        "y": 1010,
+        "w": 434,
+        "h": 279
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 704,
+        "h": 416
+      },
+      "spriteSourceSize": {
+        "x": 189,
+        "y": 80,
+        "w": 434,
+        "h": 279
+      },
+      "pivot": {
+        "x": 0.375,
+        "y": 0.8653846153846154
+      }
+    },
+    "salaryman-down-03": {
+      "frame": {
+        "x": 442,
+        "y": 1010,
+        "w": 440,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 704,
+        "h": 416
+      },
+      "spriteSourceSize": {
+        "x": 206,
+        "y": 136,
+        "w": 440,
+        "h": 224
+      },
+      "pivot": {
+        "x": 0.375,
+        "y": 0.8653846153846154
+      }
+    }
+  },
+  "meta": {
+    "image": "actor.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1507,
+      "h": 1293
+    },
+    "scale": "1"
+  }
+}
