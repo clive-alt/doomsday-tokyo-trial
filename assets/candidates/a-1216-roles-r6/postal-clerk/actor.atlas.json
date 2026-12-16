@@ -1,0 +1,1284 @@
+{
+  "frames": {
+    "postal-clerk-idle-00": {
+      "frame": {
+        "x": 1368,
+        "y": 2,
+        "w": 149,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 57,
+        "y": 86,
+        "w": 149,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-idle-01": {
+      "frame": {
+        "x": 456,
+        "y": 2,
+        "w": 151,
+        "h": 223
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 56,
+        "y": 84,
+        "w": 151,
+        "h": 223
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-idle-02": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 149,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 57,
+        "y": 83,
+        "w": 149,
+        "h": 224
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-idle-03": {
+      "frame": {
+        "x": 609,
+        "y": 2,
+        "w": 149,
+        "h": 223
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 57,
+        "y": 84,
+        "w": 149,
+        "h": 223
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-walk-00": {
+      "frame": {
+        "x": 153,
+        "y": 2,
+        "w": 147,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 65,
+        "y": 83,
+        "w": 147,
+        "h": 224
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-walk-01": {
+      "frame": {
+        "x": 1221,
+        "y": 451,
+        "w": 143,
+        "h": 219
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 68,
+        "y": 88,
+        "w": 143,
+        "h": 219
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-walk-02": {
+      "frame": {
+        "x": 772,
+        "y": 673,
+        "w": 143,
+        "h": 217
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 68,
+        "y": 90,
+        "w": 143,
+        "h": 217
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-walk-03": {
+      "frame": {
+        "x": 1366,
+        "y": 451,
+        "w": 147,
+        "h": 219
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 65,
+        "y": 88,
+        "w": 147,
+        "h": 219
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-walk-04": {
+      "frame": {
+        "x": 760,
+        "y": 2,
+        "w": 148,
+        "h": 222
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 64,
+        "y": 85,
+        "w": 148,
+        "h": 222
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-walk-05": {
+      "frame": {
+        "x": 1515,
+        "y": 451,
+        "w": 148,
+        "h": 219
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 88,
+        "w": 148,
+        "h": 219
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-walk-06": {
+      "frame": {
+        "x": 465,
+        "y": 673,
+        "w": 145,
+        "h": 218
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 69,
+        "y": 89,
+        "w": 145,
+        "h": 218
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-walk-07": {
+      "frame": {
+        "x": 2,
+        "y": 451,
+        "w": 145,
+        "h": 220
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 68,
+        "y": 87,
+        "w": 145,
+        "h": 220
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-attack-00": {
+      "frame": {
+        "x": 1519,
+        "y": 2,
+        "w": 149,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 57,
+        "y": 86,
+        "w": 149,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-attack-01": {
+      "frame": {
+        "x": 149,
+        "y": 451,
+        "w": 154,
+        "h": 220
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 50,
+        "y": 87,
+        "w": 154,
+        "h": 220
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-attack-02": {
+      "frame": {
+        "x": 917,
+        "y": 673,
+        "w": 159,
+        "h": 217
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 42,
+        "y": 90,
+        "w": 159,
+        "h": 217
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-attack-03": {
+      "frame": {
+        "x": 172,
+        "y": 894,
+        "w": 161,
+        "h": 214
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 39,
+        "y": 93,
+        "w": 161,
+        "h": 214
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-attack-04": {
+      "frame": {
+        "x": 1078,
+        "y": 673,
+        "w": 153,
+        "h": 217
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 54,
+        "y": 90,
+        "w": 153,
+        "h": 217
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-attack-05": {
+      "frame": {
+        "x": 910,
+        "y": 2,
+        "w": 154,
+        "h": 222
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 85,
+        "w": 154,
+        "h": 222
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-attack-06": {
+      "frame": {
+        "x": 2,
+        "y": 228,
+        "w": 158,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 86,
+        "w": 158,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-attack-07": {
+      "frame": {
+        "x": 2,
+        "y": 673,
+        "w": 154,
+        "h": 219
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 88,
+        "w": 154,
+        "h": 219
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-attack-08": {
+      "frame": {
+        "x": 162,
+        "y": 228,
+        "w": 146,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 86,
+        "w": 146,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-attack-09": {
+      "frame": {
+        "x": 310,
+        "y": 228,
+        "w": 149,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 57,
+        "y": 86,
+        "w": 149,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-skill-00": {
+      "frame": {
+        "x": 461,
+        "y": 228,
+        "w": 149,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 57,
+        "y": 86,
+        "w": 149,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-skill-01": {
+      "frame": {
+        "x": 1233,
+        "y": 673,
+        "w": 158,
+        "h": 217
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 47,
+        "y": 90,
+        "w": 158,
+        "h": 217
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-skill-02": {
+      "frame": {
+        "x": 335,
+        "y": 894,
+        "w": 166,
+        "h": 214
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 37,
+        "y": 93,
+        "w": 166,
+        "h": 214
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-skill-03": {
+      "frame": {
+        "x": 670,
+        "y": 894,
+        "w": 170,
+        "h": 212
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 31,
+        "y": 95,
+        "w": 170,
+        "h": 212
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-skill-04": {
+      "frame": {
+        "x": 1393,
+        "y": 673,
+        "w": 160,
+        "h": 217
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 43,
+        "y": 90,
+        "w": 160,
+        "h": 217
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-skill-05": {
+      "frame": {
+        "x": 1066,
+        "y": 2,
+        "w": 147,
+        "h": 222
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 85,
+        "w": 147,
+        "h": 222
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-skill-06": {
+      "frame": {
+        "x": 302,
+        "y": 2,
+        "w": 152,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 83,
+        "w": 152,
+        "h": 224
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-skill-07": {
+      "frame": {
+        "x": 612,
+        "y": 228,
+        "w": 155,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 86,
+        "w": 155,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-skill-08": {
+      "frame": {
+        "x": 305,
+        "y": 451,
+        "w": 150,
+        "h": 220
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 87,
+        "w": 150,
+        "h": 220
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-skill-09": {
+      "frame": {
+        "x": 769,
+        "y": 228,
+        "w": 144,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 86,
+        "w": 144,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-skill-10": {
+      "frame": {
+        "x": 915,
+        "y": 228,
+        "w": 148,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 60,
+        "y": 86,
+        "w": 148,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-skill-11": {
+      "frame": {
+        "x": 1065,
+        "y": 228,
+        "w": 149,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 57,
+        "y": 86,
+        "w": 149,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-hit-00": {
+      "frame": {
+        "x": 1216,
+        "y": 228,
+        "w": 149,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 57,
+        "y": 86,
+        "w": 149,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-hit-01": {
+      "frame": {
+        "x": 612,
+        "y": 673,
+        "w": 158,
+        "h": 218
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 44,
+        "y": 89,
+        "w": 158,
+        "h": 218
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-hit-02": {
+      "frame": {
+        "x": 503,
+        "y": 894,
+        "w": 165,
+        "h": 214
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 33,
+        "y": 93,
+        "w": 165,
+        "h": 214
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-hit-03": {
+      "frame": {
+        "x": 158,
+        "y": 673,
+        "w": 153,
+        "h": 219
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 51,
+        "y": 88,
+        "w": 153,
+        "h": 219
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-down-00": {
+      "frame": {
+        "x": 1367,
+        "y": 228,
+        "w": 149,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 57,
+        "y": 86,
+        "w": 149,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-down-01": {
+      "frame": {
+        "x": 1555,
+        "y": 673,
+        "w": 157,
+        "h": 217
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 46,
+        "y": 90,
+        "w": 157,
+        "h": 217
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-down-02": {
+      "frame": {
+        "x": 842,
+        "y": 894,
+        "w": 164,
+        "h": 211
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 35,
+        "y": 96,
+        "w": 164,
+        "h": 211
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-down-03": {
+      "frame": {
+        "x": 2,
+        "y": 894,
+        "w": 168,
+        "h": 216
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 157,
+        "y": 91,
+        "w": 168,
+        "h": 216
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-down-04": {
+      "frame": {
+        "x": 1008,
+        "y": 894,
+        "w": 191,
+        "h": 208
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 128,
+        "y": 99,
+        "w": 191,
+        "h": 208
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-down-05": {
+      "frame": {
+        "x": 1405,
+        "y": 894,
+        "w": 199,
+        "h": 152
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 111,
+        "y": 155,
+        "w": 199,
+        "h": 152
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-down-06": {
+      "frame": {
+        "x": 1201,
+        "y": 894,
+        "w": 202,
+        "h": 155
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 107,
+        "y": 152,
+        "w": 202,
+        "h": 155
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-camp-00": {
+      "frame": {
+        "x": 1215,
+        "y": 2,
+        "w": 151,
+        "h": 222
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 55,
+        "y": 85,
+        "w": 151,
+        "h": 222
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-camp-01": {
+      "frame": {
+        "x": 457,
+        "y": 451,
+        "w": 150,
+        "h": 220
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 56,
+        "y": 87,
+        "w": 150,
+        "h": 220
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-camp-02": {
+      "frame": {
+        "x": 313,
+        "y": 673,
+        "w": 150,
+        "h": 219
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 56,
+        "y": 88,
+        "w": 150,
+        "h": 219
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-camp-03": {
+      "frame": {
+        "x": 609,
+        "y": 451,
+        "w": 151,
+        "h": 220
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 55,
+        "y": 87,
+        "w": 151,
+        "h": 220
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-camp-04": {
+      "frame": {
+        "x": 1518,
+        "y": 228,
+        "w": 153,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 54,
+        "y": 86,
+        "w": 153,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-camp-05": {
+      "frame": {
+        "x": 762,
+        "y": 451,
+        "w": 152,
+        "h": 220
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 55,
+        "y": 87,
+        "w": 152,
+        "h": 220
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-camp-06": {
+      "frame": {
+        "x": 916,
+        "y": 451,
+        "w": 150,
+        "h": 220
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 57,
+        "y": 87,
+        "w": 150,
+        "h": 220
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "postal-clerk-camp-07": {
+      "frame": {
+        "x": 1068,
+        "y": 451,
+        "w": 151,
+        "h": 220
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 56,
+        "y": 87,
+        "w": 151,
+        "h": 220
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    }
+  },
+  "meta": {
+    "image": "actor.png",
+    "size": {
+      "w": 1714,
+      "h": 1112
+    },
+    "scale": "1"
+  }
+}

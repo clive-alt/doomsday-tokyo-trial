@@ -1,0 +1,1284 @@
+{
+  "frames": {
+    "lion-dancer-idle-00": {
+      "frame": {
+        "x": 1242,
+        "y": 809,
+        "w": 241,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 27,
+        "y": 47,
+        "w": 241,
+        "h": 260
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-idle-01": {
+      "frame": {
+        "x": 1462,
+        "y": 544,
+        "w": 243,
+        "h": 261
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 25,
+        "y": 46,
+        "w": 243,
+        "h": 261
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-idle-02": {
+      "frame": {
+        "x": 2,
+        "y": 277,
+        "w": 246,
+        "h": 265
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 22,
+        "y": 42,
+        "w": 246,
+        "h": 265
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-idle-03": {
+      "frame": {
+        "x": 2,
+        "y": 544,
+        "w": 243,
+        "h": 263
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 25,
+        "y": 44,
+        "w": 243,
+        "h": 263
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-walk-00": {
+      "frame": {
+        "x": 1162,
+        "y": 2,
+        "w": 251,
+        "h": 268
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 17,
+        "y": 39,
+        "w": 251,
+        "h": 268
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-walk-01": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 249,
+        "h": 273
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 21,
+        "y": 34,
+        "w": 249,
+        "h": 273
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-walk-02": {
+      "frame": {
+        "x": 253,
+        "y": 2,
+        "w": 246,
+        "h": 272
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 29,
+        "y": 35,
+        "w": 246,
+        "h": 272
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-walk-03": {
+      "frame": {
+        "x": 741,
+        "y": 277,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 39,
+        "y": 43,
+        "w": 240,
+        "h": 264
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-walk-04": {
+      "frame": {
+        "x": 2,
+        "y": 1334,
+        "w": 236,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 43,
+        "y": 49,
+        "w": 236,
+        "h": 258
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-walk-05": {
+      "frame": {
+        "x": 247,
+        "y": 544,
+        "w": 240,
+        "h": 263
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 38,
+        "y": 44,
+        "w": 240,
+        "h": 263
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-walk-06": {
+      "frame": {
+        "x": 1415,
+        "y": 2,
+        "w": 246,
+        "h": 266
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 28,
+        "y": 41,
+        "w": 246,
+        "h": 266
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-walk-07": {
+      "frame": {
+        "x": 909,
+        "y": 2,
+        "w": 251,
+        "h": 269
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 19,
+        "y": 38,
+        "w": 251,
+        "h": 269
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-attack-00": {
+      "frame": {
+        "x": 1485,
+        "y": 809,
+        "w": 241,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 27,
+        "y": 47,
+        "w": 241,
+        "h": 260
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-attack-01": {
+      "frame": {
+        "x": 2,
+        "y": 809,
+        "w": 246,
+        "h": 261
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 19,
+        "y": 46,
+        "w": 246,
+        "h": 261
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-attack-02": {
+      "frame": {
+        "x": 983,
+        "y": 277,
+        "w": 254,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 43,
+        "w": 254,
+        "h": 264
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-attack-03": {
+      "frame": {
+        "x": 250,
+        "y": 809,
+        "w": 241,
+        "h": 261
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 21,
+        "y": 46,
+        "w": 241,
+        "h": 261
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-attack-04": {
+      "frame": {
+        "x": 704,
+        "y": 2,
+        "w": 203,
+        "h": 270
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 85,
+        "y": 68,
+        "w": 203,
+        "h": 270
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-attack-05": {
+      "frame": {
+        "x": 501,
+        "y": 2,
+        "w": 201,
+        "h": 272
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 94,
+        "y": 71,
+        "w": 201,
+        "h": 272
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-attack-06": {
+      "frame": {
+        "x": 1663,
+        "y": 2,
+        "w": 202,
+        "h": 265
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 86,
+        "y": 62,
+        "w": 202,
+        "h": 265
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-attack-07": {
+      "frame": {
+        "x": 730,
+        "y": 1072,
+        "w": 217,
+        "h": 259
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 64,
+        "y": 54,
+        "w": 217,
+        "h": 259
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-attack-08": {
+      "frame": {
+        "x": 240,
+        "y": 1334,
+        "w": 232,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 42,
+        "y": 49,
+        "w": 232,
+        "h": 258
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-attack-09": {
+      "frame": {
+        "x": 2,
+        "y": 1072,
+        "w": 240,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 30,
+        "y": 47,
+        "w": 240,
+        "h": 260
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-skill-00": {
+      "frame": {
+        "x": 489,
+        "y": 544,
+        "w": 241,
+        "h": 263
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 27,
+        "y": 44,
+        "w": 241,
+        "h": 263
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-skill-01": {
+      "frame": {
+        "x": 493,
+        "y": 809,
+        "w": 245,
+        "h": 261
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 22,
+        "y": 46,
+        "w": 245,
+        "h": 261
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-skill-02": {
+      "frame": {
+        "x": 949,
+        "y": 1072,
+        "w": 246,
+        "h": 259
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 16,
+        "y": 48,
+        "w": 246,
+        "h": 259
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-skill-03": {
+      "frame": {
+        "x": 717,
+        "y": 1334,
+        "w": 247,
+        "h": 257
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 14,
+        "y": 50,
+        "w": 247,
+        "h": 257
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-skill-04": {
+      "frame": {
+        "x": 188,
+        "y": 1594,
+        "w": 179,
+        "h": 215
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 94,
+        "y": 92,
+        "w": 179,
+        "h": 215
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-skill-05": {
+      "frame": {
+        "x": 561,
+        "y": 1594,
+        "w": 186,
+        "h": 207
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 94,
+        "y": 100,
+        "w": 186,
+        "h": 207
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-skill-06": {
+      "frame": {
+        "x": 947,
+        "y": 1594,
+        "w": 196,
+        "h": 205
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 94,
+        "y": 104,
+        "w": 196,
+        "h": 205
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-skill-07": {
+      "frame": {
+        "x": 749,
+        "y": 1594,
+        "w": 196,
+        "h": 207
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 94,
+        "y": 100,
+        "w": 196,
+        "h": 207
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-skill-08": {
+      "frame": {
+        "x": 369,
+        "y": 1594,
+        "w": 190,
+        "h": 211
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 94,
+        "y": 96,
+        "w": 190,
+        "h": 211
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-skill-09": {
+      "frame": {
+        "x": 2,
+        "y": 1594,
+        "w": 184,
+        "h": 217
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 94,
+        "y": 90,
+        "w": 184,
+        "h": 217
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-skill-10": {
+      "frame": {
+        "x": 966,
+        "y": 1334,
+        "w": 240,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 32,
+        "y": 51,
+        "w": 240,
+        "h": 256
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-skill-11": {
+      "frame": {
+        "x": 474,
+        "y": 1334,
+        "w": 241,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 27,
+        "y": 49,
+        "w": 241,
+        "h": 258
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-hit-00": {
+      "frame": {
+        "x": 244,
+        "y": 1072,
+        "w": 241,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 27,
+        "y": 47,
+        "w": 241,
+        "h": 260
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-hit-01": {
+      "frame": {
+        "x": 740,
+        "y": 809,
+        "w": 252,
+        "h": 261
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 15,
+        "y": 46,
+        "w": 252,
+        "h": 261
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-hit-02": {
+      "frame": {
+        "x": 1239,
+        "y": 277,
+        "w": 255,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 43,
+        "w": 255,
+        "h": 264
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-hit-03": {
+      "frame": {
+        "x": 1197,
+        "y": 1072,
+        "w": 247,
+        "h": 259
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 22,
+        "y": 48,
+        "w": 247,
+        "h": 259
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-down-00": {
+      "frame": {
+        "x": 487,
+        "y": 1072,
+        "w": 241,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 27,
+        "y": 47,
+        "w": 241,
+        "h": 260
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-down-01": {
+      "frame": {
+        "x": 1208,
+        "y": 1334,
+        "w": 247,
+        "h": 255
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 19,
+        "y": 52,
+        "w": 247,
+        "h": 255
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-down-02": {
+      "frame": {
+        "x": 1457,
+        "y": 1334,
+        "w": 250,
+        "h": 250
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 57,
+        "w": 250,
+        "h": 250
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-down-03": {
+      "frame": {
+        "x": 1707,
+        "y": 544,
+        "w": 154,
+        "h": 226
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 221,
+        "y": 81,
+        "w": 154,
+        "h": 226
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-down-04": {
+      "frame": {
+        "x": 1687,
+        "y": 1072,
+        "w": 162,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 200,
+        "y": 86,
+        "w": 162,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-down-05": {
+      "frame": {
+        "x": 1145,
+        "y": 1594,
+        "w": 190,
+        "h": 189
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 163,
+        "y": 118,
+        "w": 190,
+        "h": 189
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-down-06": {
+      "frame": {
+        "x": 1337,
+        "y": 1594,
+        "w": 209,
+        "h": 175
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 139,
+        "y": 132,
+        "w": 209,
+        "h": 175
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-camp-00": {
+      "frame": {
+        "x": 994,
+        "y": 809,
+        "w": 246,
+        "h": 261
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 20,
+        "y": 46,
+        "w": 246,
+        "h": 261
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-camp-01": {
+      "frame": {
+        "x": 250,
+        "y": 277,
+        "w": 245,
+        "h": 265
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 22,
+        "y": 42,
+        "w": 245,
+        "h": 265
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-camp-02": {
+      "frame": {
+        "x": 497,
+        "y": 277,
+        "w": 242,
+        "h": 265
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 27,
+        "y": 42,
+        "w": 242,
+        "h": 265
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-camp-03": {
+      "frame": {
+        "x": 732,
+        "y": 544,
+        "w": 240,
+        "h": 263
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 31,
+        "y": 44,
+        "w": 240,
+        "h": 263
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-camp-04": {
+      "frame": {
+        "x": 1446,
+        "y": 1072,
+        "w": 239,
+        "h": 259
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 33,
+        "y": 48,
+        "w": 239,
+        "h": 259
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-camp-05": {
+      "frame": {
+        "x": 974,
+        "y": 544,
+        "w": 239,
+        "h": 263
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 31,
+        "y": 44,
+        "w": 239,
+        "h": 263
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-camp-06": {
+      "frame": {
+        "x": 1496,
+        "y": 277,
+        "w": 241,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 27,
+        "y": 43,
+        "w": 241,
+        "h": 264
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    },
+    "lion-dancer-camp-07": {
+      "frame": {
+        "x": 1215,
+        "y": 544,
+        "w": 245,
+        "h": 263
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 22,
+        "y": 44,
+        "w": 245,
+        "h": 263
+      },
+      "anchor": {
+        "x": 0.3416666666666667,
+        "y": 0.8315217391304348
+      }
+    }
+  },
+  "meta": {
+    "image": "actor.png",
+    "size": {
+      "w": 1867,
+      "h": 1813
+    },
+    "scale": "1"
+  }
+}

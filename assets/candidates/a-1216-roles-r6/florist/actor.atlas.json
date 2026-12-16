@@ -1,0 +1,1284 @@
+{
+  "frames": {
+    "florist-idle-00": {
+      "frame": {
+        "x": 611,
+        "y": 229,
+        "w": 153,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 94,
+        "y": 86,
+        "w": 153,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-idle-01": {
+      "frame": {
+        "x": 769,
+        "y": 2,
+        "w": 156,
+        "h": 223
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 92,
+        "y": 84,
+        "w": 156,
+        "h": 223
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-idle-02": {
+      "frame": {
+        "x": 153,
+        "y": 2,
+        "w": 154,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 94,
+        "y": 83,
+        "w": 154,
+        "h": 224
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-idle-03": {
+      "frame": {
+        "x": 2,
+        "y": 229,
+        "w": 151,
+        "h": 222
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 94,
+        "y": 85,
+        "w": 151,
+        "h": 222
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-walk-00": {
+      "frame": {
+        "x": 1052,
+        "y": 453,
+        "w": 145,
+        "h": 220
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 105,
+        "y": 87,
+        "w": 145,
+        "h": 220
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-walk-01": {
+      "frame": {
+        "x": 309,
+        "y": 2,
+        "w": 146,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 110,
+        "y": 83,
+        "w": 146,
+        "h": 224
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-walk-02": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 149,
+        "h": 225
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 112,
+        "y": 82,
+        "w": 149,
+        "h": 225
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-walk-03": {
+      "frame": {
+        "x": 457,
+        "y": 2,
+        "w": 158,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 105,
+        "y": 83,
+        "w": 158,
+        "h": 224
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-walk-04": {
+      "frame": {
+        "x": 1199,
+        "y": 453,
+        "w": 157,
+        "h": 220
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 103,
+        "y": 87,
+        "w": 157,
+        "h": 220
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-walk-05": {
+      "frame": {
+        "x": 927,
+        "y": 2,
+        "w": 154,
+        "h": 223
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 100,
+        "y": 84,
+        "w": 154,
+        "h": 223
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-walk-06": {
+      "frame": {
+        "x": 617,
+        "y": 2,
+        "w": 150,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 98,
+        "y": 83,
+        "w": 150,
+        "h": 224
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-walk-07": {
+      "frame": {
+        "x": 1083,
+        "y": 2,
+        "w": 147,
+        "h": 223
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 100,
+        "y": 84,
+        "w": 147,
+        "h": 223
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-attack-00": {
+      "frame": {
+        "x": 766,
+        "y": 229,
+        "w": 149,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 94,
+        "y": 86,
+        "w": 149,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-attack-01": {
+      "frame": {
+        "x": 789,
+        "y": 676,
+        "w": 146,
+        "h": 219
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 85,
+        "y": 88,
+        "w": 146,
+        "h": 219
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-attack-02": {
+      "frame": {
+        "x": 1100,
+        "y": 898,
+        "w": 138,
+        "h": 217
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 80,
+        "y": 90,
+        "w": 138,
+        "h": 217
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-attack-03": {
+      "frame": {
+        "x": 617,
+        "y": 898,
+        "w": 166,
+        "h": 218
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 90,
+        "y": 89,
+        "w": 166,
+        "h": 218
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-attack-04": {
+      "frame": {
+        "x": 937,
+        "y": 676,
+        "w": 180,
+        "h": 219
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 113,
+        "y": 88,
+        "w": 180,
+        "h": 219
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-attack-05": {
+      "frame": {
+        "x": 2,
+        "y": 676,
+        "w": 181,
+        "h": 220
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 113,
+        "y": 87,
+        "w": 181,
+        "h": 220
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-attack-06": {
+      "frame": {
+        "x": 785,
+        "y": 898,
+        "w": 164,
+        "h": 218
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 113,
+        "y": 89,
+        "w": 164,
+        "h": 218
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-attack-07": {
+      "frame": {
+        "x": 185,
+        "y": 676,
+        "w": 156,
+        "h": 220
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 105,
+        "y": 87,
+        "w": 156,
+        "h": 220
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-attack-08": {
+      "frame": {
+        "x": 917,
+        "y": 229,
+        "w": 151,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 96,
+        "y": 86,
+        "w": 151,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-attack-09": {
+      "frame": {
+        "x": 1070,
+        "y": 229,
+        "w": 149,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 94,
+        "y": 86,
+        "w": 149,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-skill-00": {
+      "frame": {
+        "x": 1221,
+        "y": 229,
+        "w": 149,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 94,
+        "y": 86,
+        "w": 149,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-skill-01": {
+      "frame": {
+        "x": 343,
+        "y": 676,
+        "w": 150,
+        "h": 220
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 89,
+        "y": 87,
+        "w": 150,
+        "h": 220
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-skill-02": {
+      "frame": {
+        "x": 951,
+        "y": 898,
+        "w": 147,
+        "h": 218
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 81,
+        "y": 89,
+        "w": 147,
+        "h": 218
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-skill-03": {
+      "frame": {
+        "x": 319,
+        "y": 1119,
+        "w": 145,
+        "h": 215
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 76,
+        "y": 92,
+        "w": 145,
+        "h": 215
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-skill-04": {
+      "frame": {
+        "x": 1240,
+        "y": 898,
+        "w": 142,
+        "h": 217
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 92,
+        "y": 90,
+        "w": 142,
+        "h": 217
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-skill-05": {
+      "frame": {
+        "x": 1119,
+        "y": 676,
+        "w": 141,
+        "h": 219
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 104,
+        "y": 88,
+        "w": 141,
+        "h": 219
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-skill-06": {
+      "frame": {
+        "x": 2,
+        "y": 453,
+        "w": 140,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 113,
+        "y": 86,
+        "w": 140,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-skill-07": {
+      "frame": {
+        "x": 495,
+        "y": 676,
+        "w": 144,
+        "h": 220
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 113,
+        "y": 87,
+        "w": 144,
+        "h": 220
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-skill-08": {
+      "frame": {
+        "x": 1262,
+        "y": 676,
+        "w": 143,
+        "h": 219
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 110,
+        "y": 88,
+        "w": 143,
+        "h": 219
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-skill-09": {
+      "frame": {
+        "x": 641,
+        "y": 676,
+        "w": 146,
+        "h": 220
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 103,
+        "y": 87,
+        "w": 146,
+        "h": 220
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-skill-10": {
+      "frame": {
+        "x": 144,
+        "y": 453,
+        "w": 148,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 98,
+        "y": 86,
+        "w": 148,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-skill-11": {
+      "frame": {
+        "x": 294,
+        "y": 453,
+        "w": 149,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 94,
+        "y": 86,
+        "w": 149,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-hit-00": {
+      "frame": {
+        "x": 445,
+        "y": 453,
+        "w": 149,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 94,
+        "y": 86,
+        "w": 149,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-hit-01": {
+      "frame": {
+        "x": 2,
+        "y": 898,
+        "w": 154,
+        "h": 219
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 81,
+        "y": 88,
+        "w": 154,
+        "h": 219
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-hit-02": {
+      "frame": {
+        "x": 158,
+        "y": 1119,
+        "w": 159,
+        "h": 216
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 71,
+        "y": 91,
+        "w": 159,
+        "h": 216
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-hit-03": {
+      "frame": {
+        "x": 158,
+        "y": 898,
+        "w": 153,
+        "h": 219
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 87,
+        "y": 88,
+        "w": 153,
+        "h": 219
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-down-00": {
+      "frame": {
+        "x": 596,
+        "y": 453,
+        "w": 149,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 94,
+        "y": 86,
+        "w": 149,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-down-01": {
+      "frame": {
+        "x": 2,
+        "y": 1119,
+        "w": 154,
+        "h": 217
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 83,
+        "y": 90,
+        "w": 154,
+        "h": 217
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-down-02": {
+      "frame": {
+        "x": 466,
+        "y": 1119,
+        "w": 157,
+        "h": 211
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 72,
+        "y": 96,
+        "w": 157,
+        "h": 211
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-down-03": {
+      "frame": {
+        "x": 625,
+        "y": 1119,
+        "w": 165,
+        "h": 204
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 171,
+        "y": 103,
+        "w": 165,
+        "h": 204
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-down-04": {
+      "frame": {
+        "x": 792,
+        "y": 1119,
+        "w": 170,
+        "h": 196
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 143,
+        "y": 111,
+        "w": 170,
+        "h": 196
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-down-05": {
+      "frame": {
+        "x": 964,
+        "y": 1119,
+        "w": 187,
+        "h": 182
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 124,
+        "y": 125,
+        "w": 187,
+        "h": 182
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-down-06": {
+      "frame": {
+        "x": 1153,
+        "y": 1119,
+        "w": 198,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 117,
+        "y": 147,
+        "w": 198,
+        "h": 160
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-camp-00": {
+      "frame": {
+        "x": 313,
+        "y": 898,
+        "w": 147,
+        "h": 219
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 94,
+        "y": 88,
+        "w": 147,
+        "h": 219
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-camp-01": {
+      "frame": {
+        "x": 155,
+        "y": 229,
+        "w": 147,
+        "h": 222
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 96,
+        "y": 85,
+        "w": 147,
+        "h": 222
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-camp-02": {
+      "frame": {
+        "x": 1232,
+        "y": 2,
+        "w": 150,
+        "h": 223
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 96,
+        "y": 84,
+        "w": 150,
+        "h": 223
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-camp-03": {
+      "frame": {
+        "x": 304,
+        "y": 229,
+        "w": 153,
+        "h": 222
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 96,
+        "y": 85,
+        "w": 153,
+        "h": 222
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-camp-04": {
+      "frame": {
+        "x": 462,
+        "y": 898,
+        "w": 153,
+        "h": 219
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 94,
+        "y": 88,
+        "w": 153,
+        "h": 219
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-camp-05": {
+      "frame": {
+        "x": 747,
+        "y": 453,
+        "w": 153,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 91,
+        "y": 86,
+        "w": 153,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-camp-06": {
+      "frame": {
+        "x": 459,
+        "y": 229,
+        "w": 150,
+        "h": 222
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 91,
+        "y": 85,
+        "w": 150,
+        "h": 222
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    },
+    "florist-camp-07": {
+      "frame": {
+        "x": 902,
+        "y": 453,
+        "w": 148,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 91,
+        "y": 86,
+        "w": 148,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.3333333333333333,
+        "y": 0.8315217391304348
+      }
+    }
+  },
+  "meta": {
+    "image": "actor.png",
+    "size": {
+      "w": 1407,
+      "h": 1338
+    },
+    "scale": "1"
+  }
+}

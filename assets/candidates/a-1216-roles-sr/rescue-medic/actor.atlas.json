@@ -1,0 +1,1236 @@
+{
+  "frames": {
+    "rescue-medic-idle-00": {
+      "frame": {
+        "x": 1509,
+        "y": 2,
+        "w": 163,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 86,
+        "w": 163,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-idle-01": {
+      "frame": {
+        "x": 327,
+        "y": 2,
+        "w": 165,
+        "h": 223
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 43,
+        "y": 84,
+        "w": 165,
+        "h": 223
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-idle-02": {
+      "frame": {
+        "x": 494,
+        "y": 2,
+        "w": 166,
+        "h": 223
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 42,
+        "y": 84,
+        "w": 166,
+        "h": 223
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-idle-03": {
+      "frame": {
+        "x": 828,
+        "y": 2,
+        "w": 164,
+        "h": 222
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 44,
+        "y": 85,
+        "w": 164,
+        "h": 222
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-walk-00": {
+      "frame": {
+        "x": 335,
+        "y": 676,
+        "w": 165,
+        "h": 218
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 90,
+        "w": 165,
+        "h": 218
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-walk-01": {
+      "frame": {
+        "x": 2,
+        "y": 454,
+        "w": 165,
+        "h": 220
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 47,
+        "y": 87,
+        "w": 165,
+        "h": 220
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-walk-02": {
+      "frame": {
+        "x": 2,
+        "y": 231,
+        "w": 163,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 47,
+        "y": 86,
+        "w": 163,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-walk-03": {
+      "frame": {
+        "x": 169,
+        "y": 454,
+        "w": 163,
+        "h": 220
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 47,
+        "y": 87,
+        "w": 163,
+        "h": 220
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-walk-04": {
+      "frame": {
+        "x": 1611,
+        "y": 454,
+        "w": 163,
+        "h": 218
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 90,
+        "w": 163,
+        "h": 218
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-walk-05": {
+      "frame": {
+        "x": 334,
+        "y": 454,
+        "w": 165,
+        "h": 220
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 42,
+        "y": 87,
+        "w": 165,
+        "h": 220
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-walk-06": {
+      "frame": {
+        "x": 994,
+        "y": 2,
+        "w": 167,
+        "h": 222
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 40,
+        "y": 85,
+        "w": 167,
+        "h": 222
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-walk-07": {
+      "frame": {
+        "x": 501,
+        "y": 454,
+        "w": 167,
+        "h": 220
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 42,
+        "y": 87,
+        "w": 167,
+        "h": 220
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-attack-00": {
+      "frame": {
+        "x": 167,
+        "y": 231,
+        "w": 163,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 86,
+        "w": 163,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-attack-01": {
+      "frame": {
+        "x": 502,
+        "y": 676,
+        "w": 171,
+        "h": 218
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 31,
+        "y": 89,
+        "w": 171,
+        "h": 218
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-attack-02": {
+      "frame": {
+        "x": 513,
+        "y": 897,
+        "w": 172,
+        "h": 214
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 24,
+        "y": 93,
+        "w": 172,
+        "h": 214
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-attack-03": {
+      "frame": {
+        "x": 163,
+        "y": 2,
+        "w": 162,
+        "h": 226
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 68,
+        "y": 87,
+        "w": 162,
+        "h": 226
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-attack-04": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 159,
+        "h": 227
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 75,
+        "y": 86,
+        "w": 159,
+        "h": 227
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-attack-05": {
+      "frame": {
+        "x": 662,
+        "y": 2,
+        "w": 164,
+        "h": 223
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 63,
+        "y": 88,
+        "w": 164,
+        "h": 223
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-attack-06": {
+      "frame": {
+        "x": 670,
+        "y": 454,
+        "w": 163,
+        "h": 220
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 51,
+        "y": 87,
+        "w": 163,
+        "h": 220
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-attack-07": {
+      "frame": {
+        "x": 332,
+        "y": 231,
+        "w": 163,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 86,
+        "w": 163,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-skill-00": {
+      "frame": {
+        "x": 835,
+        "y": 454,
+        "w": 155,
+        "h": 220
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 86,
+        "w": 155,
+        "h": 220
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-skill-01": {
+      "frame": {
+        "x": 992,
+        "y": 454,
+        "w": 152,
+        "h": 220
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 86,
+        "w": 152,
+        "h": 220
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-skill-02": {
+      "frame": {
+        "x": 1303,
+        "y": 454,
+        "w": 149,
+        "h": 219
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 87,
+        "w": 149,
+        "h": 219
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-skill-03": {
+      "frame": {
+        "x": 675,
+        "y": 676,
+        "w": 146,
+        "h": 218
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 88,
+        "w": 146,
+        "h": 218
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-skill-04": {
+      "frame": {
+        "x": 823,
+        "y": 676,
+        "w": 152,
+        "h": 218
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 88,
+        "w": 152,
+        "h": 218
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-skill-05": {
+      "frame": {
+        "x": 977,
+        "y": 676,
+        "w": 153,
+        "h": 218
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 88,
+        "w": 153,
+        "h": 218
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-skill-06": {
+      "frame": {
+        "x": 1618,
+        "y": 676,
+        "w": 155,
+        "h": 217
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 90,
+        "w": 155,
+        "h": 217
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-skill-07": {
+      "frame": {
+        "x": 2,
+        "y": 897,
+        "w": 156,
+        "h": 217
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 89,
+        "w": 156,
+        "h": 217
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-skill-08": {
+      "frame": {
+        "x": 1132,
+        "y": 676,
+        "w": 156,
+        "h": 218
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 88,
+        "w": 156,
+        "h": 218
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-skill-09": {
+      "frame": {
+        "x": 1290,
+        "y": 676,
+        "w": 155,
+        "h": 218
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 88,
+        "w": 155,
+        "h": 218
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-skill-10": {
+      "frame": {
+        "x": 1454,
+        "y": 454,
+        "w": 155,
+        "h": 219
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 87,
+        "w": 155,
+        "h": 219
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-skill-11": {
+      "frame": {
+        "x": 1146,
+        "y": 454,
+        "w": 155,
+        "h": 220
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 86,
+        "w": 155,
+        "h": 220
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-hit-00": {
+      "frame": {
+        "x": 497,
+        "y": 231,
+        "w": 163,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 86,
+        "w": 163,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-hit-01": {
+      "frame": {
+        "x": 1163,
+        "y": 2,
+        "w": 175,
+        "h": 222
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 24,
+        "y": 85,
+        "w": 175,
+        "h": 222
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-hit-02": {
+      "frame": {
+        "x": 334,
+        "y": 897,
+        "w": 177,
+        "h": 215
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 92,
+        "w": 177,
+        "h": 215
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-hit-03": {
+      "frame": {
+        "x": 1447,
+        "y": 676,
+        "w": 169,
+        "h": 218
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 37,
+        "y": 89,
+        "w": 169,
+        "h": 218
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-down-00": {
+      "frame": {
+        "x": 662,
+        "y": 231,
+        "w": 163,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 86,
+        "w": 163,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-down-01": {
+      "frame": {
+        "x": 160,
+        "y": 897,
+        "w": 172,
+        "h": 216
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 31,
+        "y": 91,
+        "w": 172,
+        "h": 216
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-down-02": {
+      "frame": {
+        "x": 687,
+        "y": 897,
+        "w": 178,
+        "h": 209
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 17,
+        "y": 98,
+        "w": 178,
+        "h": 209
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-down-03": {
+      "frame": {
+        "x": 867,
+        "y": 897,
+        "w": 174,
+        "h": 205
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 149,
+        "y": 102,
+        "w": 174,
+        "h": 205
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-down-04": {
+      "frame": {
+        "x": 1043,
+        "y": 897,
+        "w": 212,
+        "h": 193
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 114,
+        "y": 114,
+        "w": 212,
+        "h": 193
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-down-05": {
+      "frame": {
+        "x": 1257,
+        "y": 897,
+        "w": 233,
+        "h": 162
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 96,
+        "y": 145,
+        "w": 233,
+        "h": 162
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-down-06": {
+      "frame": {
+        "x": 1492,
+        "y": 897,
+        "w": 235,
+        "h": 153
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 93,
+        "y": 154,
+        "w": 235,
+        "h": 153
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-camp-00": {
+      "frame": {
+        "x": 2,
+        "y": 676,
+        "w": 165,
+        "h": 219
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 88,
+        "w": 165,
+        "h": 219
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-camp-01": {
+      "frame": {
+        "x": 827,
+        "y": 231,
+        "w": 163,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 47,
+        "y": 86,
+        "w": 163,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-camp-02": {
+      "frame": {
+        "x": 992,
+        "y": 231,
+        "w": 163,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 47,
+        "y": 86,
+        "w": 163,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-camp-03": {
+      "frame": {
+        "x": 1157,
+        "y": 231,
+        "w": 163,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 47,
+        "y": 86,
+        "w": 163,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-camp-04": {
+      "frame": {
+        "x": 169,
+        "y": 676,
+        "w": 164,
+        "h": 219
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 88,
+        "w": 164,
+        "h": 219
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-camp-05": {
+      "frame": {
+        "x": 1322,
+        "y": 231,
+        "w": 165,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 42,
+        "y": 86,
+        "w": 165,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-camp-06": {
+      "frame": {
+        "x": 1340,
+        "y": 2,
+        "w": 167,
+        "h": 222
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 40,
+        "y": 85,
+        "w": 167,
+        "h": 222
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    },
+    "rescue-medic-camp-07": {
+      "frame": {
+        "x": 1489,
+        "y": 231,
+        "w": 166,
+        "h": 221
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 480,
+        "h": 368
+      },
+      "spriteSourceSize": {
+        "x": 42,
+        "y": 86,
+        "w": 166,
+        "h": 221
+      },
+      "anchor": {
+        "x": 0.27708333333333335,
+        "y": 0.8315217391304348
+      }
+    }
+  },
+  "meta": {
+    "image": "actor.png",
+    "size": {
+      "w": 1776,
+      "h": 1116
+    },
+    "scale": "1"
+  }
+}

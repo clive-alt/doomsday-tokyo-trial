@@ -1,0 +1,4305 @@
+{
+  "id": "stage-lighting-technician",
+  "title": "燈光師",
+  "sourceAntPath": "assets/candidates/a-1206-r3/roles/original-art-reference-only/末日轉輪_A_新職業臉型修訂.png",
+  "sourceCellRectPx": [
+    724,
+    0,
+    724,
+    724
+  ],
+  "nativeFacing": "right",
+  "flipXForLeft": true,
+  "cellPx": [
+    288,
+    256
+  ],
+  "footAnchorPx": [
+    131,
+    224
+  ],
+  "phaserOrigin": [
+    0.4548611111111111,
+    0.875
+  ],
+  "partsSourceScale": 0.275,
+  "clips": {
+    "idle": {
+      "durationMs": 920,
+      "loop": true,
+      "frames": [
+        {
+          "name": "idle_01",
+          "durationMs": 250,
+          "attachments": {
+            "nearPalm": [
+              112.85,
+              148.03
+            ],
+            "lampGrip": [
+              177.9,
+              111.62
+            ],
+            "lampSupport": [
+              120.0,
+              146.38
+            ],
+            "beamAngleDegClockwise": -9.0
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -2
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  147.775,
+                  172.025
+                ],
+                "clockwiseDeg": -0.031399009837082305,
+                "scale": 0.9987392236756458
+              },
+              "leg-near": {
+                "atPx": [
+                  117.8,
+                  172.025
+                ],
+                "clockwiseDeg": 0.1797339169974264,
+                "scale": 0.9949944816745554
+              },
+              "arm-far-base": {
+                "atPx": [
+                  167.6,
+                  131.825
+                ],
+                "clockwiseDeg": -32,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    159.6,
+                    125.82499999999999
+                  ],
+                  [
+                    167.6,
+                    131.825
+                  ],
+                  [
+                    179.2744430805757,
+                    118.53186723310122
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  129.625,
+                  120.6
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  133.475,
+                  111.24999999999999
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  99.65,
+                  122.52499999999999
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  179.2744430805757,
+                  118.53186723310122
+                ],
+                "clockwiseDeg": -27,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "idle_02",
+          "durationMs": 180,
+          "attachments": {
+            "nearPalm": [
+              113.8,
+              146.55
+            ],
+            "lampGrip": [
+              177.94,
+              111.55
+            ],
+            "lampSupport": [
+              120.89,
+              144.65
+            ],
+            "beamAngleDegClockwise": -9.0
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -2
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  147.775,
+                  171.025
+                ],
+                "clockwiseDeg": 0.38083792595152927,
+                "scale": 1.0155738587453946
+              },
+              "leg-near": {
+                "atPx": [
+                  117.8,
+                  171.025
+                ],
+                "clockwiseDeg": -0.32905469239103424,
+                "scale": 1.0093216996284542
+              },
+              "arm-far-base": {
+                "atPx": [
+                  167.6,
+                  131.30499999999998
+                ],
+                "clockwiseDeg": -32,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    159.6,
+                    124.82499999999999
+                  ],
+                  [
+                    167.6,
+                    131.30499999999998
+                  ],
+                  [
+                    179.32148088904614,
+                    118.45940208601692
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  129.625,
+                  119.6
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  133.475,
+                  110.24999999999999
+                ],
+                "clockwiseDeg": -1,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  99.65,
+                  121.52499999999999
+                ],
+                "clockwiseDeg": -2,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  179.32148088904614,
+                  118.45940208601692
+                ],
+                "clockwiseDeg": -27,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "idle_03",
+          "durationMs": 240,
+          "attachments": {
+            "nearPalm": [
+              114.74,
+              145.04
+            ],
+            "lampGrip": [
+              178.88,
+              112.05
+            ],
+            "lampSupport": [
+              121.75,
+              142.89
+            ],
+            "beamAngleDegClockwise": -8.0
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -2
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  147.775,
+                  170.025
+                ],
+                "clockwiseDeg": 0.7796109805782264,
+                "scale": 1.0324593504966888
+              },
+              "leg-near": {
+                "atPx": [
+                  117.8,
+                  170.025
+                ],
+                "clockwiseDeg": -0.823563334153723,
+                "scale": 1.0237262763392256
+              },
+              "arm-far-base": {
+                "atPx": [
+                  167.6,
+                  130.785
+                ],
+                "clockwiseDeg": -29,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    159.6,
+                    123.82499999999999
+                  ],
+                  [
+                    167.6,
+                    130.785
+                  ],
+                  [
+                    180.00125483751276,
+                    119.01984473306597
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  129.625,
+                  118.6
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  133.475,
+                  109.24999999999999
+                ],
+                "clockwiseDeg": -1,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  99.65,
+                  120.52499999999999
+                ],
+                "clockwiseDeg": -4,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  180.00125483751276,
+                  119.01984473306597
+                ],
+                "clockwiseDeg": -24,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "idle_04",
+          "durationMs": 250,
+          "attachments": {
+            "nearPalm": [
+              113.33,
+              146.79
+            ],
+            "lampGrip": [
+              178.25,
+              111.73
+            ],
+            "lampSupport": [
+              120.45,
+              145.02
+            ],
+            "beamAngleDegClockwise": -8.67
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -2
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  147.775,
+                  171.025
+                ],
+                "clockwiseDeg": 0.38083792595152927,
+                "scale": 1.0155738587453946
+              },
+              "leg-near": {
+                "atPx": [
+                  117.8,
+                  171.025
+                ],
+                "clockwiseDeg": -0.32905469239103424,
+                "scale": 1.0093216996284542
+              },
+              "arm-far-base": {
+                "atPx": [
+                  167.6,
+                  131.30499999999998
+                ],
+                "clockwiseDeg": -31,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    159.6,
+                    124.82499999999999
+                  ],
+                  [
+                    167.6,
+                    131.30499999999998
+                  ],
+                  [
+                    179.54388224645723,
+                    118.66592658132075
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  129.625,
+                  119.6
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  133.475,
+                  110.24999999999999
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  99.65,
+                  121.52499999999999
+                ],
+                "clockwiseDeg": -1,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  179.54388224645723,
+                  118.66592658132075
+                ],
+                "clockwiseDeg": -26,
+                "scale": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "walk": {
+      "durationMs": 840,
+      "loop": true,
+      "frames": [
+        {
+          "name": "walk_01",
+          "durationMs": 105,
+          "attachments": {
+            "nearPalm": [
+              108.52,
+              146.09
+            ],
+            "lampGrip": [
+              177.12,
+              108.51
+            ],
+            "lampSupport": [
+              115.85,
+              145.96
+            ],
+            "beamAngleDegClockwise": -9.33
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -5
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  147.6898766248083,
+                  172.59167652937262
+                ],
+                "clockwiseDeg": 12.233883296581457,
+                "scale": 0.9232268762006767
+              },
+              "leg-near": {
+                "atPx": [
+                  117.7331365849109,
+                  171.54556411571514
+                ],
+                "clockwiseDeg": -11.00456386037867,
+                "scale": 0.9109940409924334
+              },
+              "arm-far-base": {
+                "atPx": [
+                  169.12002990196464,
+                  132.83250686959747
+                ],
+                "clockwiseDeg": -39,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    161.12002990196464,
+                    126.83250686959745
+                  ],
+                  [
+                    169.12002990196464,
+                    132.83250686959747
+                  ],
+                  [
+                    179.08742809204634,
+                    118.2157023857044
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  131.34563973233784,
+                  120.5645773847652
+                ],
+                "clockwiseDeg": 2,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  135.5196047105297,
+                  111.35463621444129
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  101.32171816128813,
+                  121.44229231311951
+                ],
+                "clockwiseDeg": 12,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  179.08742809204634,
+                  118.2157023857044
+                ],
+                "clockwiseDeg": -34,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "walk_02",
+          "durationMs": 105,
+          "attachments": {
+            "nearPalm": [
+              109.9,
+              149.28
+            ],
+            "lampGrip": [
+              177.27,
+              112.1
+            ],
+            "lampSupport": [
+              117.22,
+              148.9
+            ],
+            "beamAngleDegClockwise": -8.33
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -3
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  147.1400629932253,
+                  174.86072533641624
+                ],
+                "clockwiseDeg": 4.22214225083339,
+                "scale": 0.798609318220363
+              },
+              "leg-near": {
+                "atPx": [
+                  117.20614268895696,
+                  173.29195504803403
+                ],
+                "clockwiseDeg": -4.978661463547162,
+                "scale": 0.9215264526663872
+              },
+              "arm-far-base": {
+                "atPx": [
+                  169.36677842012213,
+                  134.86291351332775
+                ],
+                "clockwiseDeg": -39,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    161.36677842012213,
+                    129.34291351332774
+                  ],
+                  [
+                    169.36677842012213,
+                    134.86291351332775
+                  ],
+                  [
+                    179.23294863574907,
+                    119.80764250028133
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  131.70631348722318,
+                  122.55630390585287
+                ],
+                "clockwiseDeg": 3,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  136.04037838689982,
+                  113.42061118743291
+                ],
+                "clockwiseDeg": 1,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  101.67164646718717,
+                  122.90989547187318
+                ],
+                "clockwiseDeg": 10,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  179.23294863574907,
+                  119.80764250028133
+                ],
+                "clockwiseDeg": -34,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "walk_03",
+          "durationMs": 105,
+          "attachments": {
+            "nearPalm": [
+              111.57,
+              147.8
+            ],
+            "lampGrip": [
+              177.12,
+              111.96
+            ],
+            "lampSupport": [
+              118.82,
+              146.65
+            ],
+            "beamAngleDegClockwise": -8.33
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -2
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  146.6898766248083,
+                  172.59167652937262
+                ],
+                "clockwiseDeg": -6.598873991593804,
+                "scale": 0.8345360551103799
+              },
+              "leg-near": {
+                "atPx": [
+                  116.7331365849109,
+                  171.54556411571514
+                ],
+                "clockwiseDeg": -0.9483738610431182,
+                "scale": 0.9924747802775792
+              },
+              "arm-far-base": {
+                "atPx": [
+                  168.12002990196464,
+                  132.83250686959747
+                ],
+                "clockwiseDeg": -36,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    160.12002990196464,
+                    126.83250686959745
+                  ],
+                  [
+                    168.12002990196464,
+                    132.83250686959747
+                  ],
+                  [
+                    178.83875255912017,
+                    118.75738752378089
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  130.34563973233784,
+                  120.5645773847652
+                ],
+                "clockwiseDeg": 2,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  134.5196047105297,
+                  111.35463621444129
+                ],
+                "clockwiseDeg": 1,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  100.32171816128813,
+                  121.44229231311951
+                ],
+                "clockwiseDeg": 4,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  178.83875255912017,
+                  118.75738752378089
+                ],
+                "clockwiseDeg": -31,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "walk_04",
+          "durationMs": 105,
+          "attachments": {
+            "nearPalm": [
+              116.53,
+              143.23
+            ],
+            "lampGrip": [
+              178.64,
+              110.63
+            ],
+            "lampSupport": [
+              123.51,
+              140.96
+            ],
+            "beamAngleDegClockwise": -8.67
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -3
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  148.23491096798014,
+                  170.31307312880227
+                ],
+                "clockwiseDeg": -9.177862534697356,
+                "scale": 0.9944019246215017
+              },
+              "leg-near": {
+                "atPx": [
+                  118.2644763056673,
+                  169.7899372458447
+                ],
+                "clockwiseDeg": 3.9940222802178407,
+                "scale": 1.0872753155583208
+              },
+              "arm-far-base": {
+                "atPx": [
+                  168.86441114060696,
+                  131.28648431869786
+                ],
+                "clockwiseDeg": -34,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    160.86441114060696,
+                    124.32648431869787
+                  ],
+                  [
+                    168.86441114060696,
+                    131.28648431869786
+                  ],
+                  [
+                    180.19307461359065,
+                    118.48525844318557
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  130.98516530192896,
+                  118.57914422854815
+                ],
+                "clockwiseDeg": 1,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  134.99775892846964,
+                  109.29776004361943
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  100.98113475722434,
+                  119.98071515876666
+                ],
+                "clockwiseDeg": -5,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  180.19307461359065,
+                  118.48525844318557
+                ],
+                "clockwiseDeg": -29,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "walk_05",
+          "durationMs": 105,
+          "attachments": {
+            "nearPalm": [
+              118.22,
+              140.84
+            ],
+            "lampGrip": [
+              180.04,
+              109.0
+            ],
+            "lampSupport": [
+              125.07,
+              138.21
+            ],
+            "beamAngleDegClockwise": -6.33
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -6
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  147.6898766248083,
+                  172.59167652937262
+                ],
+                "clockwiseDeg": -10.91981999456299,
+                "scale": 1.097273196499311
+              },
+              "leg-near": {
+                "atPx": [
+                  117.7331365849109,
+                  171.54556411571514
+                ],
+                "clockwiseDeg": 8.704289250955974,
+                "scale": 1.1211838182199882
+              },
+              "arm-far-base": {
+                "atPx": [
+                  169.12002990196464,
+                  132.83250686959747
+                ],
+                "clockwiseDeg": -30,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    161.12002990196464,
+                    126.83250686959745
+                  ],
+                  [
+                    169.12002990196464,
+                    132.83250686959747
+                  ],
+                  [
+                    181.25128487041286,
+                    119.95490410780594
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  131.34563973233784,
+                  120.5645773847652
+                ],
+                "clockwiseDeg": 2,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  135.5196047105297,
+                  111.35463621444129
+                ],
+                "clockwiseDeg": 1,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  101.32171816128813,
+                  121.44229231311951
+                ],
+                "clockwiseDeg": -8,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  181.25128487041286,
+                  119.95490410780594
+                ],
+                "clockwiseDeg": -25,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "walk_06",
+          "durationMs": 105,
+          "attachments": {
+            "nearPalm": [
+              116.29,
+              145.68
+            ],
+            "lampGrip": [
+              179.94,
+              112.39
+            ],
+            "lampSupport": [
+              123.35,
+              143.66
+            ],
+            "beamAngleDegClockwise": -5.67
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -4
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  147.1400629932253,
+                  174.86072533641624
+                ],
+                "clockwiseDeg": -7.567940611714145,
+                "scale": 1.0082660513422843
+              },
+              "leg-near": {
+                "atPx": [
+                  117.20614268895696,
+                  173.29195504803403
+                ],
+                "clockwiseDeg": 9.642688900788457,
+                "scale": 0.9852419113610916
+              },
+              "arm-far-base": {
+                "atPx": [
+                  169.36677842012213,
+                  134.86291351332775
+                ],
+                "clockwiseDeg": -31,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    161.36677842012213,
+                    129.34291351332774
+                  ],
+                  [
+                    169.36677842012213,
+                    134.86291351332775
+                  ],
+                  [
+                    181.23222049810647,
+                    121.32726486636595
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  131.70631348722318,
+                  122.55630390585287
+                ],
+                "clockwiseDeg": 3,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  136.04037838689982,
+                  113.42061118743291
+                ],
+                "clockwiseDeg": 1,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  101.67164646718717,
+                  122.90989547187318
+                ],
+                "clockwiseDeg": -3,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  181.23222049810647,
+                  121.32726486636595
+                ],
+                "clockwiseDeg": -26,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "walk_07",
+          "durationMs": 105,
+          "attachments": {
+            "nearPalm": [
+              112.55,
+              147.39
+            ],
+            "lampGrip": [
+              177.77,
+              112.28
+            ],
+            "lampSupport": [
+              119.76,
+              145.99
+            ],
+            "beamAngleDegClockwise": -7.67
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -2
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  146.6898766248083,
+                  172.59167652937262
+                ],
+                "clockwiseDeg": -1.317123213903999,
+                "scale": 0.9973943071843355
+              },
+              "leg-near": {
+                "atPx": [
+                  116.7331365849109,
+                  171.54556411571514
+                ],
+                "clockwiseDeg": 4.227857030325461,
+                "scale": 0.865855819964117
+              },
+              "arm-far-base": {
+                "atPx": [
+                  168.12002990196464,
+                  132.83250686959747
+                ],
+                "clockwiseDeg": -34,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    160.12002990196464,
+                    126.83250686959745
+                  ],
+                  [
+                    168.12002990196464,
+                    132.83250686959747
+                  ],
+                  [
+                    179.32343758408427,
+                    119.14003973221776
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  130.34563973233784,
+                  120.5645773847652
+                ],
+                "clockwiseDeg": 2,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  134.5196047105297,
+                  111.35463621444129
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  100.32171816128813,
+                  121.44229231311951
+                ],
+                "clockwiseDeg": 2,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  179.32343758408427,
+                  119.14003973221776
+                ],
+                "clockwiseDeg": -29,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "walk_08",
+          "durationMs": 105,
+          "attachments": {
+            "nearPalm": [
+              110.23,
+              145.05
+            ],
+            "lampGrip": [
+              177.71,
+              109.14
+            ],
+            "lampSupport": [
+              117.54,
+              144.41
+            ],
+            "beamAngleDegClockwise": -9.67
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -4
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  148.23491096798014,
+                  170.31307312880227
+                ],
+                "clockwiseDeg": 7.0101742990077085,
+                "scale": 0.9877623207149819
+              },
+              "leg-near": {
+                "atPx": [
+                  118.2644763056673,
+                  169.7899372458447
+                ],
+                "clockwiseDeg": -4.656443263184459,
+                "scale": 0.8767861361249158
+              },
+              "arm-far-base": {
+                "atPx": [
+                  168.86441114060696,
+                  131.28648431869786
+                ],
+                "clockwiseDeg": -37,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    160.86441114060696,
+                    124.32648431869787
+                  ],
+                  [
+                    168.86441114060696,
+                    131.28648431869786
+                  ],
+                  [
+                    179.50758467674694,
+                    117.90990564253372
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  130.98516530192896,
+                  118.57914422854815
+                ],
+                "clockwiseDeg": 1,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  134.99775892846964,
+                  109.29776004361943
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  100.98113475722434,
+                  119.98071515876666
+                ],
+                "clockwiseDeg": 8,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  179.50758467674694,
+                  117.90990564253372
+                ],
+                "clockwiseDeg": -32,
+                "scale": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "attack": {
+      "durationMs": 618,
+      "loop": false,
+      "frames": [
+        {
+          "name": "attack_01",
+          "durationMs": 100,
+          "attachments": {
+            "nearPalm": [
+              112.85,
+              148.03
+            ],
+            "lampGrip": [
+              177.9,
+              111.62
+            ],
+            "lampSupport": [
+              120.0,
+              146.38
+            ],
+            "beamAngleDegClockwise": -9.0
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -2
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  147.775,
+                  172.025
+                ],
+                "clockwiseDeg": -0.031399009837082305,
+                "scale": 0.9987392236756458
+              },
+              "leg-near": {
+                "atPx": [
+                  117.8,
+                  172.025
+                ],
+                "clockwiseDeg": 0.1797339169974264,
+                "scale": 0.9949944816745554
+              },
+              "arm-far-base": {
+                "atPx": [
+                  167.6,
+                  131.825
+                ],
+                "clockwiseDeg": -32,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    159.6,
+                    125.82499999999999
+                  ],
+                  [
+                    167.6,
+                    131.825
+                  ],
+                  [
+                    179.2744430805757,
+                    118.53186723310122
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  129.625,
+                  120.6
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  133.475,
+                  111.24999999999999
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  99.65,
+                  122.52499999999999
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  179.2744430805757,
+                  118.53186723310122
+                ],
+                "clockwiseDeg": -27,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "attack_02",
+          "durationMs": 105,
+          "attachments": {
+            "nearPalm": [
+              101.63,
+              156.16
+            ],
+            "lampGrip": [
+              174.43,
+              107.48
+            ],
+            "lampSupport": [
+              108.93,
+              155.39
+            ],
+            "beamAngleDegClockwise": -14.0
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -4
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  147.86851392892123,
+                  171.64413061241328
+                ],
+                "clockwiseDeg": 0.21700275425765453,
+                "scale": 1.0044671539937453
+              },
+              "leg-near": {
+                "atPx": [
+                  118.34890153238031,
+                  176.8492347379795
+                ],
+                "clockwiseDeg": 7.336108229029434,
+                "scale": 0.9834630448893372
+              },
+              "arm-far-base": {
+                "atPx": [
+                  159.4913198000784,
+                  128.1726227223378
+                ],
+                "clockwiseDeg": -17,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    151.4913198000784,
+                    124.09262272233778
+                  ],
+                  [
+                    159.4913198000784,
+                    128.1726227223378
+                  ],
+                  [
+                    174.4900638453704,
+                    116.57617166764788
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  121.06439567522779,
+                  124.15210633841524
+                ],
+                "clockwiseDeg": -10,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  123.23229506313896,
+                  114.2756083637334
+                ],
+                "clockwiseDeg": -3,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  91.87905602069569,
+                  131.25296538853
+                ],
+                "clockwiseDeg": 7,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  174.4900638453704,
+                  116.57617166764788
+                ],
+                "clockwiseDeg": -12,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "attack_03",
+          "durationMs": 75,
+          "attachments": {
+            "nearPalm": [
+              145.98,
+              117.33
+            ],
+            "lampGrip": [
+              190.02,
+              114.08
+            ],
+            "lampSupport": [
+              148.37,
+              110.39
+            ],
+            "beamAngleDegClockwise": 2.67
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -4
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  151.4165653629813,
+                  177.0091519320036
+                ],
+                "clockwiseDeg": -8.508522749596729,
+                "scale": 0.9720439594773572
+              },
+              "leg-near": {
+                "atPx": [
+                  122.20982267104387,
+                  170.26624407804624
+                ],
+                "clockwiseDeg": 2.7324391154262058,
+                "scale": 1.060699029196332
+              },
+              "arm-far-base": {
+                "atPx": [
+                  181.33123008975323,
+                  138.73330115654193
+                ],
+                "clockwiseDeg": -36,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    173.33123008975323,
+                    134.65330115654191
+                  ],
+                  [
+                    181.33123008975323,
+                    138.73330115654193
+                  ],
+                  [
+                    191.7373860271083,
+                    122.88552785530338
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  145.2998566567625,
+                  122.81930971408171
+                ],
+                "clockwiseDeg": 13,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  151.1544737643008,
+                  114.57501116756363
+                ],
+                "clockwiseDeg": 5,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  115.66008318521315,
+                  117.95206423483594
+                ],
+                "clockwiseDeg": -58,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  191.7373860271083,
+                  122.88552785530338
+                ],
+                "clockwiseDeg": -31,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "attack_04",
+          "durationMs": 92,
+          "attachments": {
+            "nearPalm": [
+              144.47,
+              122.93
+            ],
+            "lampGrip": [
+              191.87,
+              116.88
+            ],
+            "lampSupport": [
+              147.69,
+              116.34
+            ],
+            "beamAngleDegClockwise": 2.67
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -4
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  152.589878944737,
+                  177.6599381476296
+                ],
+                "clockwiseDeg": -7.7896711288599905,
+                "scale": 0.9506138016717017
+              },
+              "leg-near": {
+                "atPx": [
+                  123.16560412089325,
+                  171.94043851121768
+                ],
+                "clockwiseDeg": 4.336875562638921,
+                "scale": 1.0470477258929785
+              },
+              "arm-far-base": {
+                "atPx": [
+                  181.012995975402,
+                  139.60507864267515
+                ],
+                "clockwiseDeg": -30,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    173.012995975402,
+                    134.56507864267516
+                  ],
+                  [
+                    181.012995975402,
+                    139.60507864267515
+                  ],
+                  [
+                    193.08147011748048,
+                    125.82966823564979
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  144.5856981524007,
+                  123.71657697274917
+                ],
+                "clockwiseDeg": 11,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  150.1490269154449,
+                  115.27297743971322
+                ],
+                "clockwiseDeg": 4,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  114.79411601245712,
+                  119.88670966447401
+                ],
+                "clockwiseDeg": -51,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  193.08147011748048,
+                  125.82966823564979
+                ],
+                "clockwiseDeg": -25,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "attack_05",
+          "durationMs": 116,
+          "attachments": {
+            "nearPalm": [
+              129.64,
+              137.62
+            ],
+            "lampGrip": [
+              183.7,
+              112.14
+            ],
+            "lampSupport": [
+              135.5,
+              133.2
+            ],
+            "beamAngleDegClockwise": -4.33
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -3
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  150.02676918386115,
+                  174.36983428581775
+                ],
+                "clockwiseDeg": -4.6744271822053785,
+                "scale": 0.9899630005432806
+              },
+              "leg-near": {
+                "atPx": [
+                  120.16583310856109,
+                  171.7573408969567
+                ],
+                "clockwiseDeg": 1.9431009544959605,
+                "scale": 1.0205061545770293
+              },
+              "arm-far-base": {
+                "atPx": [
+                  173.83336680373785,
+                  134.41625589197014
+                ],
+                "clockwiseDeg": -33,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    165.83336680373785,
+                    129.37625589197015
+                  ],
+                  [
+                    173.83336680373785,
+                    134.41625589197014
+                  ],
+                  [
+                    185.16435224514862,
+                    120.02810907153015
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  136.4278194842943,
+                  121.55864520557972
+                ],
+                "clockwiseDeg": 5,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  141.0780752666381,
+                  112.57977438800035
+                ],
+                "clockwiseDeg": 2,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  106.399108604205,
+                  120.86382661054527
+                ],
+                "clockwiseDeg": -24,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  185.16435224514862,
+                  120.02810907153015
+                ],
+                "clockwiseDeg": -28,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "attack_06",
+          "durationMs": 130,
+          "attachments": {
+            "nearPalm": [
+              112.85,
+              148.03
+            ],
+            "lampGrip": [
+              177.9,
+              111.62
+            ],
+            "lampSupport": [
+              120.0,
+              146.38
+            ],
+            "beamAngleDegClockwise": -9.0
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -2
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  147.775,
+                  172.025
+                ],
+                "clockwiseDeg": -0.031399009837082305,
+                "scale": 0.9987392236756458
+              },
+              "leg-near": {
+                "atPx": [
+                  117.8,
+                  172.025
+                ],
+                "clockwiseDeg": 0.1797339169974264,
+                "scale": 0.9949944816745554
+              },
+              "arm-far-base": {
+                "atPx": [
+                  167.6,
+                  131.825
+                ],
+                "clockwiseDeg": -32,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    159.6,
+                    125.82499999999999
+                  ],
+                  [
+                    167.6,
+                    131.825
+                  ],
+                  [
+                    179.2744430805757,
+                    118.53186723310122
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  129.625,
+                  120.6
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  133.475,
+                  111.24999999999999
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  99.65,
+                  122.52499999999999
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  179.2744430805757,
+                  118.53186723310122
+                ],
+                "clockwiseDeg": -27,
+                "scale": 1
+              }
+            }
+          }
+        }
+      ],
+      "cueFrame": "attack_03"
+    },
+    "skill": {
+      "durationMs": 820,
+      "loop": false,
+      "frames": [
+        {
+          "name": "skill_01",
+          "durationMs": 140,
+          "attachments": {
+            "nearPalm": [
+              112.85,
+              148.03
+            ],
+            "lampGrip": [
+              177.9,
+              111.62
+            ],
+            "lampSupport": [
+              120.0,
+              146.38
+            ],
+            "beamAngleDegClockwise": -9.0
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -2
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  147.775,
+                  172.025
+                ],
+                "clockwiseDeg": -0.031399009837082305,
+                "scale": 0.9987392236756458
+              },
+              "leg-near": {
+                "atPx": [
+                  117.8,
+                  172.025
+                ],
+                "clockwiseDeg": 0.1797339169974264,
+                "scale": 0.9949944816745554
+              },
+              "arm-far-base": {
+                "atPx": [
+                  167.6,
+                  131.825
+                ],
+                "clockwiseDeg": -32,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    159.6,
+                    125.82499999999999
+                  ],
+                  [
+                    167.6,
+                    131.825
+                  ],
+                  [
+                    179.2744430805757,
+                    118.53186723310122
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  129.625,
+                  120.6
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  133.475,
+                  111.24999999999999
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  99.65,
+                  122.52499999999999
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  179.2744430805757,
+                  118.53186723310122
+                ],
+                "clockwiseDeg": -27,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "skill_02",
+          "durationMs": 115,
+          "attachments": {
+            "nearPalm": [
+              122.19,
+              142.2
+            ],
+            "lampGrip": [
+              176.59,
+              112.65
+            ],
+            "lampSupport": [
+              127.29,
+              136.92
+            ],
+            "beamAngleDegClockwise": -11.67
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -3
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  148.39556293711692,
+                  174.4457591166338
+                ],
+                "clockwiseDeg": -4.36607221363582,
+                "scale": 0.9855625305198054
+              },
+              "leg-near": {
+                "atPx": [
+                  118.53462686181683,
+                  177.05825250549486
+                ],
+                "clockwiseDeg": 6.057176853040041,
+                "scale": 0.961609577888817
+              },
+              "arm-far-base": {
+                "atPx": [
+                  164.14896992710996,
+                  132.91094740680407
+                ],
+                "clockwiseDeg": -25,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    156.14896992710996,
+                    127.39094740680407
+                  ],
+                  [
+                    164.14896992710996,
+                    132.91094740680407
+                  ],
+                  [
+                    177.36427242428724,
+                    120.68972488579169
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  125.83264509595341,
+                  124.79832349813577
+                ],
+                "clockwiseDeg": -5,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  128.853088488916,
+                  115.14835346139947
+                ],
+                "clockwiseDeg": -1,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  96.13948382544257,
+                  129.32849168082342
+                ],
+                "clockwiseDeg": -33,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  177.36427242428724,
+                  120.68972488579169
+                ],
+                "clockwiseDeg": -20,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "skill_03",
+          "durationMs": 115,
+          "attachments": {
+            "nearPalm": [
+              126.86,
+              122.82
+            ],
+            "lampGrip": [
+              170.5,
+              114.12
+            ],
+            "lampSupport": [
+              128.01,
+              115.57
+            ],
+            "beamAngleDegClockwise": -18.0
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -4
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  147.88263633442762,
+                  174.7798079009449
+                ],
+                "clockwiseDeg": -6.857781716296012,
+                "scale": 1.0025977857326236
+              },
+              "leg-near": {
+                "atPx": [
+                  117.98065392788938,
+                  176.87075820142505
+                ],
+                "clockwiseDeg": 6.292797243350709,
+                "scale": 0.9687395657745865
+              },
+              "arm-far-base": {
+                "atPx": [
+                  164.45608214177145,
+                  136.26747847691672
+                ],
+                "clockwiseDeg": -47,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    156.45608214177145,
+                    127.86747847691672
+                  ],
+                  [
+                    164.45608214177145,
+                    136.26747847691672
+                  ],
+                  [
+                    173.09854017816838,
+                    122.50628597448011
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  126.18962215992016,
+                  124.7461566147893
+                ],
+                "clockwiseDeg": -4,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  129.3780207239129,
+                  115.15037032094504
+                ],
+                "clockwiseDeg": -9,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  96.42192096533937,
+                  128.75741771201962
+                ],
+                "clockwiseDeg": -68,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  173.09854017816838,
+                  122.50628597448011
+                ],
+                "clockwiseDeg": -42,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "skill_04",
+          "durationMs": 125,
+          "attachments": {
+            "nearPalm": [
+              131.43,
+              124.77
+            ],
+            "lampGrip": [
+              171.42,
+              119.25
+            ],
+            "lampSupport": [
+              133.46,
+              117.71
+            ],
+            "beamAngleDegClockwise": -17.33
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -5
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  148.23491096798014,
+                  178.31307312880227
+                ],
+                "clockwiseDeg": -10.353399120639429,
+                "scale": 0.9637384751299432
+              },
+              "leg-near": {
+                "atPx": [
+                  118.2644763056673,
+                  177.7899372458447
+                ],
+                "clockwiseDeg": 7.863852112189394,
+                "scale": 0.97031798507239
+              },
+              "arm-far-base": {
+                "atPx": [
+                  168.86441114060696,
+                  142.16648431869785
+                ],
+                "clockwiseDeg": -60,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    160.86441114060696,
+                    132.32648431869785
+                  ],
+                  [
+                    168.86441114060696,
+                    142.16648431869785
+                  ],
+                  [
+                    174.94467919466823,
+                    127.9330609641158
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  130.98516530192896,
+                  126.57914422854815
+                ],
+                "clockwiseDeg": 1,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  134.99775892846964,
+                  117.29776004361943
+                ],
+                "clockwiseDeg": -7,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  100.98113475722434,
+                  127.98071515876666
+                ],
+                "clockwiseDeg": -61,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  174.94467919466823,
+                  127.9330609641158
+                ],
+                "clockwiseDeg": -55,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "skill_05",
+          "durationMs": 145,
+          "attachments": {
+            "nearPalm": [
+              132.35,
+              129.47
+            ],
+            "lampGrip": [
+              171.25,
+              118.48
+            ],
+            "lampSupport": [
+              136.13,
+              123.18
+            ],
+            "beamAngleDegClockwise": -15.0
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -6
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  147.02676918386115,
+                  179.36983428581775
+                ],
+                "clockwiseDeg": -12.094219243814262,
+                "scale": 0.9604138136808427
+              },
+              "leg-near": {
+                "atPx": [
+                  117.16583310856109,
+                  176.7573408969567
+                ],
+                "clockwiseDeg": 6.367683193968096,
+                "scale": 0.9721753855608322
+              },
+              "arm-far-base": {
+                "atPx": [
+                  170.83336680373785,
+                  143.25625589197014
+                ],
+                "clockwiseDeg": -65,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    162.83336680373785,
+                    134.37625589197015
+                  ],
+                  [
+                    170.83336680373785,
+                    143.25625589197014
+                  ],
+                  [
+                    175.08358466591497,
+                    127.84763336677241
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  133.4278194842943,
+                  126.55864520557972
+                ],
+                "clockwiseDeg": 5,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  138.0780752666381,
+                  117.57977438800035
+                ],
+                "clockwiseDeg": -2,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  103.399108604205,
+                  125.86382661054527
+                ],
+                "clockwiseDeg": -46,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  175.08358466591497,
+                  127.84763336677241
+                ],
+                "clockwiseDeg": -60,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "skill_06",
+          "durationMs": 180,
+          "attachments": {
+            "nearPalm": [
+              121.08,
+              143.23
+            ],
+            "lampGrip": [
+              177.0,
+              113.03
+            ],
+            "lampSupport": [
+              127.31,
+              139.34
+            ],
+            "beamAngleDegClockwise": -10.0
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -2
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  147.775,
+                  173.025
+                ],
+                "clockwiseDeg": -0.4577484882858517,
+                "scale": 0.9819580609433921
+              },
+              "leg-near": {
+                "atPx": [
+                  117.8,
+                  173.025
+                ],
+                "clockwiseDeg": 0.7033462784850233,
+                "scale": 0.9807480127602675
+              },
+              "arm-far-base": {
+                "atPx": [
+                  167.6,
+                  133.30499999999998
+                ],
+                "clockwiseDeg": -35,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    159.6,
+                    126.82499999999999
+                  ],
+                  [
+                    167.6,
+                    133.30499999999998
+                  ],
+                  [
+                    178.63313035652212,
+                    119.86355162060315
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  129.625,
+                  121.6
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  133.475,
+                  112.24999999999999
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  99.65,
+                  123.52499999999999
+                ],
+                "clockwiseDeg": -19,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  178.63313035652212,
+                  119.86355162060315
+                ],
+                "clockwiseDeg": -30,
+                "scale": 1
+              }
+            }
+          }
+        }
+      ],
+      "cueFrame": "skill_04"
+    },
+    "hit": {
+      "durationMs": 425,
+      "loop": false,
+      "frames": [
+        {
+          "name": "hit_01",
+          "durationMs": 65,
+          "attachments": {
+            "nearPalm": [
+              114.97,
+              143.29
+            ],
+            "lampGrip": [
+              166.12,
+              101.79
+            ],
+            "lampSupport": [
+              119.69,
+              137.67
+            ],
+            "beamAngleDegClockwise": -22.67
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -4
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  147.17503232515676,
+                  168.6338259681085
+                ],
+                "clockwiseDeg": 0.7627308341844288,
+                "scale": 1.0602249876372583
+              },
+              "leg-near": {
+                "atPx": [
+                  118.22140568214193,
+                  176.39192684505656
+                ],
+                "clockwiseDeg": 6.9565414713530505,
+                "scale": 0.9880962369378462
+              },
+              "arm-far-base": {
+                "atPx": [
+                  154.6396653372885,
+                  125.02751758521624
+                ],
+                "clockwiseDeg": -28,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    146.6396653372885,
+                    120.94751758521625
+                  ],
+                  [
+                    154.6396653372885,
+                    125.02751758521624
+                  ],
+                  [
+                    167.15013303404223,
+                    110.78223071522021
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  116.33370918361305,
+                  123.65865601980394
+                ],
+                "clockwiseDeg": -15,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  117.63256554311738,
+                  113.63079622035643
+                ],
+                "clockwiseDeg": -4,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  87.87830920242057,
+                  133.27616411235846
+                ],
+                "clockwiseDeg": -37,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  167.15013303404223,
+                  110.78223071522021
+                ],
+                "clockwiseDeg": -23,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "hit_02",
+          "durationMs": 95,
+          "attachments": {
+            "nearPalm": [
+              114.45,
+              136.94
+            ],
+            "lampGrip": [
+              167.0,
+              109.86
+            ],
+            "lampSupport": [
+              117.32,
+              130.18
+            ],
+            "beamAngleDegClockwise": -15.67
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -4
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  141.81210607949657,
+                  173.86422748913333
+                ],
+                "clockwiseDeg": -6.443667254501309,
+                "scale": 1.0177620934477918
+              },
+              "leg-near": {
+                "atPx": [
+                  112.49213174750075,
+                  180.09638042139565
+                ],
+                "clockwiseDeg": 7.169227492000547,
+                "scale": 0.9105709356461029
+              },
+              "arm-far-base": {
+                "atPx": [
+                  151.77318134239334,
+                  130.29525259131148
+                ],
+                "clockwiseDeg": -16,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    143.77318134239334,
+                    126.21525259131145
+                  ],
+                  [
+                    151.77318134239334,
+                    130.29525259131148
+                  ],
+                  [
+                    166.97202698335568,
+                    118.9623319094131
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  113.36686842587474,
+                  127.33658430973969
+                ],
+                "clockwiseDeg": -12,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  115.18876237955382,
+                  117.3904442332302
+                ],
+                "clockwiseDeg": -4,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  84.4471240987031,
+                  135.45167137341457
+                ],
+                "clockwiseDeg": -54,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  166.97202698335568,
+                  118.9623319094131
+                ],
+                "clockwiseDeg": -11,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "hit_03",
+          "durationMs": 120,
+          "attachments": {
+            "nearPalm": [
+              115.45,
+              144.25
+            ],
+            "lampGrip": [
+              172.28,
+              110.18
+            ],
+            "lampSupport": [
+              121.24,
+              139.73
+            ],
+            "beamAngleDegClockwise": -12.67
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -3
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  144.90258146344652,
+                  172.10280940602794
+                ],
+                "clockwiseDeg": -2.7775230033223255,
+                "scale": 1.0195906639639885
+              },
+              "leg-near": {
+                "atPx": [
+                  115.09178764978252,
+                  175.23605009247586
+                ],
+                "clockwiseDeg": 2.994618222238722,
+                "scale": 0.9618553114808666
+              },
+              "arm-far-base": {
+                "atPx": [
+                  159.83358787321075,
+                  130.4398487618737
+                ],
+                "clockwiseDeg": -25,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    151.83358787321075,
+                    124.91984876187368
+                  ],
+                  [
+                    159.83358787321075,
+                    130.4398487618737
+                  ],
+                  [
+                    173.04889037038802,
+                    118.21862624086131
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  121.47663283897327,
+                  122.85671254502238
+                ],
+                "clockwiseDeg": -6,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  124.32820100458855,
+                  113.15549823974857
+                ],
+                "clockwiseDeg": -3,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  91.86705631709951,
+                  127.90440788005422
+                ],
+                "clockwiseDeg": -25,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  173.04889037038802,
+                  118.21862624086131
+                ],
+                "clockwiseDeg": -20,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "hit_04",
+          "durationMs": 145,
+          "attachments": {
+            "nearPalm": [
+              112.85,
+              148.03
+            ],
+            "lampGrip": [
+              177.9,
+              111.62
+            ],
+            "lampSupport": [
+              120.0,
+              146.38
+            ],
+            "beamAngleDegClockwise": -9.0
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -2
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  147.775,
+                  172.025
+                ],
+                "clockwiseDeg": -0.031399009837082305,
+                "scale": 0.9987392236756458
+              },
+              "leg-near": {
+                "atPx": [
+                  117.8,
+                  172.025
+                ],
+                "clockwiseDeg": 0.1797339169974264,
+                "scale": 0.9949944816745554
+              },
+              "arm-far-base": {
+                "atPx": [
+                  167.6,
+                  131.825
+                ],
+                "clockwiseDeg": -32,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    159.6,
+                    125.82499999999999
+                  ],
+                  [
+                    167.6,
+                    131.825
+                  ],
+                  [
+                    179.2744430805757,
+                    118.53186723310122
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  129.625,
+                  120.6
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  133.475,
+                  111.24999999999999
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  99.65,
+                  122.52499999999999
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  179.2744430805757,
+                  118.53186723310122
+                ],
+                "clockwiseDeg": -27,
+                "scale": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "down": {
+      "durationMs": 887,
+      "loop": false,
+      "frames": [
+        {
+          "name": "down_01",
+          "durationMs": 82,
+          "attachments": {
+            "nearPalm": [
+              116.92,
+              146.15
+            ],
+            "lampGrip": [
+              171.98,
+              107.11
+            ],
+            "lampSupport": [
+              122.46,
+              141.34
+            ],
+            "beamAngleDegClockwise": -15.33
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -3
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  146.89827836270985,
+                  173.3906277486353
+                ],
+                "clockwiseDeg": -1.4728192639434565,
+                "scale": 0.9825022738446598
+              },
+              "leg-near": {
+                "atPx": [
+                  117.21499300218127,
+                  177.56234144991325
+                ],
+                "clockwiseDeg": 5.307723393264573,
+                "scale": 0.941292492003751
+              },
+              "arm-far-base": {
+                "atPx": [
+                  160.1784010112239,
+                  129.5945210539219
+                ],
+                "clockwiseDeg": -27,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    152.1784010112239,
+                    125.99452105392193
+                  ],
+                  [
+                    160.1784010112239,
+                    129.5945210539219
+                  ],
+                  [
+                    172.92772425652572,
+                    115.11981011425864
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  121.767936198179,
+                  124.99208409602518
+                ],
+                "clockwiseDeg": -8,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  124.27919976885742,
+                  115.19726121459527
+                ],
+                "clockwiseDeg": -1,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  92.35255905699854,
+                  131.0700638296307
+                ],
+                "clockwiseDeg": -28,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  172.92772425652572,
+                  115.11981011425864
+                ],
+                "clockwiseDeg": -22,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "down_02",
+          "durationMs": 100,
+          "attachments": {
+            "nearPalm": [
+              125.2,
+              139.46
+            ],
+            "lampGrip": [
+              167.46,
+              95.78
+            ],
+            "lampSupport": [
+              125.46,
+              132.13
+            ],
+            "beamAngleDegClockwise": -33.0
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -8
+            ],
+            "wholeRotationClockwise": -12,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  148.61479550852889,
+                  179.20804359107007
+                ],
+                "clockwiseDeg": -8.67618156995818,
+                "scale": 0.9262318546764022
+              },
+              "leg-near": {
+                "atPx": [
+                  119.80097617277777,
+                  187.4702733316846
+                ],
+                "clockwiseDeg": 12.084280792501445,
+                "scale": 0.8096693338274406
+              },
+              "arm-far-base": {
+                "atPx": [
+                  155.24726922425413,
+                  132.2583415061837
+                ],
+                "clockwiseDeg": -20,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    147.24726922425413,
+                    131.5383415061837
+                  ],
+                  [
+                    155.24726922425413,
+                    132.2583415061837
+                  ],
+                  [
+                    169.9478113164284,
+                    116.76006540217097
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  116.9932447043592,
+                  134.77797888552055
+                ],
+                "clockwiseDeg": -16,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  118.11689295683277,
+                  124.72897820860182
+                ],
+                "clockwiseDeg": -4,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  88.71002727855581,
+                  144.89063739081635
+                ],
+                "clockwiseDeg": -63,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  169.9478113164284,
+                  116.76006540217097
+                ],
+                "clockwiseDeg": -15,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "down_03",
+          "durationMs": 110,
+          "attachments": {
+            "nearPalm": [
+              134.22,
+              139.39
+            ],
+            "lampGrip": [
+              155.89,
+              76.79
+            ],
+            "lampSupport": [
+              129.03,
+              134.2
+            ],
+            "beamAngleDegClockwise": -63.33
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -12
+            ],
+            "wholeRotationClockwise": -36,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  150.57910144777213,
+                  181.5541806386276
+                ],
+                "clockwiseDeg": -14.817402854563582,
+                "scale": 0.94434077613341
+              },
+              "leg-near": {
+                "atPx": [
+                  123.6377499099546,
+                  194.6943557636302
+                ],
+                "clockwiseDeg": 23.88490011073964,
+                "scale": 0.8194585796732756
+              },
+              "arm-far-base": {
+                "atPx": [
+                  148.9545940636044,
+                  130.76615688882518
+                ],
+                "clockwiseDeg": -9,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    140.9545940636044,
+                    134.8461568888252
+                  ],
+                  [
+                    148.9545940636044,
+                    130.76615688882518
+                  ],
+                  [
+                    167.65792895742658,
+                    114.05425203481366
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  111.72275328381393,
+                  143.29013312191466
+                ],
+                "clockwiseDeg": -26,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  111.08434013958784,
+                  133.19867987387948
+                ],
+                "clockwiseDeg": -15,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  85.62526620356537,
+                  158.16048678604315
+                ],
+                "clockwiseDeg": -86,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  167.65792895742658,
+                  114.05425203481366
+                ],
+                "clockwiseDeg": -4,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "down_04",
+          "durationMs": 145,
+          "attachments": {
+            "nearPalm": [
+              153.28,
+              137.3
+            ],
+            "lampGrip": [
+              160.36,
+              75.58
+            ],
+            "lampSupport": [
+              148.77,
+              131.52
+            ],
+            "beamAngleDegClockwise": -71.0
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -3
+            ],
+            "wholeRotationClockwise": -63,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  148.81210607949657,
+                  179.86422748913333
+                ],
+                "clockwiseDeg": -11.70361941145296,
+                "scale": 0.9446939835049666
+              },
+              "leg-near": {
+                "atPx": [
+                  119.49213174750075,
+                  186.09638042139565
+                ],
+                "clockwiseDeg": 15.477104854441388,
+                "scale": 0.8945886514782478
+              },
+              "arm-far-base": {
+                "atPx": [
+                  158.77318134239334,
+                  135.81525259131146
+                ],
+                "clockwiseDeg": 7,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    150.77318134239334,
+                    132.21525259131147
+                  ],
+                  [
+                    158.77318134239334,
+                    135.81525259131146
+                  ],
+                  [
+                    177.43700497464798,
+                    130.9445044532845
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  120.36686842587474,
+                  133.3365843097397
+                ],
+                "clockwiseDeg": -12,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  122.18876237955384,
+                  123.3904442332302
+                ],
+                "clockwiseDeg": -6,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  91.4471240987031,
+                  141.45167137341457
+                ],
+                "clockwiseDeg": -52,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  177.43700497464798,
+                  130.9445044532845
+                ],
+                "clockwiseDeg": 12,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "down_05",
+          "durationMs": 200,
+          "attachments": {
+            "nearPalm": [
+              169.98,
+              160.17
+            ],
+            "lampGrip": [
+              152.25,
+              79.43
+            ],
+            "lampSupport": [
+              169.72,
+              152.84
+            ],
+            "beamAngleDegClockwise": -79.67
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              11
+            ],
+            "wholeRotationClockwise": -80,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  148.89827836270985,
+                  176.3906277486353
+                ],
+                "clockwiseDeg": -5.84260323740606,
+                "scale": 0.9586133561541904
+              },
+              "leg-near": {
+                "atPx": [
+                  119.21499300218127,
+                  180.56234144991325
+                ],
+                "clockwiseDeg": 8.876719422689316,
+                "scale": 0.9232032455872793
+              },
+              "arm-far-base": {
+                "atPx": [
+                  162.1784010112239,
+                  134.03452105392194
+                ],
+                "clockwiseDeg": 20,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    154.1784010112239,
+                    128.99452105392194
+                  ],
+                  [
+                    162.1784010112239,
+                    134.03452105392194
+                  ],
+                  [
+                    180.4884432515595,
+                    134.42484547940333
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  123.767936198179,
+                  127.99208409602518
+                ],
+                "clockwiseDeg": -8,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  126.27919976885742,
+                  118.19726121459527
+                ],
+                "clockwiseDeg": -3,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  94.35255905699854,
+                  134.0700638296307
+                ],
+                "clockwiseDeg": 1,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  180.4884432515595,
+                  134.42484547940333
+                ],
+                "clockwiseDeg": 25,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "down_06",
+          "durationMs": 250,
+          "attachments": {
+            "nearPalm": [
+              170.51,
+              159.49
+            ],
+            "lampGrip": [
+              151.38,
+              79.07
+            ],
+            "lampSupport": [
+              170.13,
+              152.16
+            ],
+            "beamAngleDegClockwise": -80.67
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              11
+            ],
+            "wholeRotationClockwise": -81,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  148.89827836270985,
+                  176.3906277486353
+                ],
+                "clockwiseDeg": -5.84260323740606,
+                "scale": 0.9586133561541904
+              },
+              "leg-near": {
+                "atPx": [
+                  119.21499300218127,
+                  180.56234144991325
+                ],
+                "clockwiseDeg": 8.876719422689316,
+                "scale": 0.9232032455872793
+              },
+              "arm-far-base": {
+                "atPx": [
+                  162.1784010112239,
+                  134.03452105392194
+                ],
+                "clockwiseDeg": 20,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    154.1784010112239,
+                    128.99452105392194
+                  ],
+                  [
+                    162.1784010112239,
+                    134.03452105392194
+                  ],
+                  [
+                    180.4884432515595,
+                    134.42484547940333
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  123.767936198179,
+                  127.99208409602518
+                ],
+                "clockwiseDeg": -8,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  126.27919976885742,
+                  118.19726121459527
+                ],
+                "clockwiseDeg": -3,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  94.35255905699854,
+                  134.0700638296307
+                ],
+                "clockwiseDeg": 1,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  180.4884432515595,
+                  134.42484547940333
+                ],
+                "clockwiseDeg": 25,
+                "scale": 1
+              }
+            }
+          }
+        }
+      ],
+      "holdFrame": "down_06"
+    },
+    "camp": {
+      "durationMs": 1000,
+      "loop": true,
+      "frames": [
+        {
+          "name": "camp_01",
+          "durationMs": 170,
+          "attachments": {
+            "nearPalm": [
+              112.85,
+              148.03
+            ],
+            "lampGrip": [
+              177.9,
+              111.62
+            ],
+            "lampSupport": [
+              120.0,
+              146.38
+            ],
+            "beamAngleDegClockwise": -9.0
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -2
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  147.775,
+                  172.025
+                ],
+                "clockwiseDeg": -0.031399009837082305,
+                "scale": 0.9987392236756458
+              },
+              "leg-near": {
+                "atPx": [
+                  117.8,
+                  172.025
+                ],
+                "clockwiseDeg": 0.1797339169974264,
+                "scale": 0.9949944816745554
+              },
+              "arm-far-base": {
+                "atPx": [
+                  167.6,
+                  131.825
+                ],
+                "clockwiseDeg": -32,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    159.6,
+                    125.82499999999999
+                  ],
+                  [
+                    167.6,
+                    131.825
+                  ],
+                  [
+                    179.2744430805757,
+                    118.53186723310122
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  129.625,
+                  120.6
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  133.475,
+                  111.24999999999999
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  99.65,
+                  122.52499999999999
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  179.2744430805757,
+                  118.53186723310122
+                ],
+                "clockwiseDeg": -27,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "camp_02",
+          "durationMs": 140,
+          "attachments": {
+            "nearPalm": [
+              118.15,
+              150.9
+            ],
+            "lampGrip": [
+              170.07,
+              109.05
+            ],
+            "lampSupport": [
+              124.37,
+              147.01
+            ],
+            "beamAngleDegClockwise": -16.0
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -6
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  147.36395789779064,
+                  182.1048540044655
+                ],
+                "clockwiseDeg": -14.506124052023925,
+                "scale": 0.9275202365943149
+              },
+              "leg-near": {
+                "atPx": [
+                  117.43003759352229,
+                  183.67362429284776
+                ],
+                "clockwiseDeg": 13.563574852267138,
+                "scale": 0.9219915468950723
+              },
+              "arm-far-base": {
+                "atPx": [
+                  164.75483096783947,
+                  137.98929681623133
+                ],
+                "clockwiseDeg": -44,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    156.75483096783947,
+                    135.34929681623134
+                  ],
+                  [
+                    164.75483096783947,
+                    137.98929681623133
+                  ],
+                  [
+                    172.436958214896,
+                    119.56356966748545
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  126.54745529220175,
+                  131.70022778552095
+                ],
+                "clockwiseDeg": -3,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  129.90283781013534,
+                  122.16154820403037
+                ],
+                "clockwiseDeg": -2,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  96.71428170370106,
+                  135.19135992830573
+                ],
+                "clockwiseDeg": -19,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  172.436958214896,
+                  119.56356966748545
+                ],
+                "clockwiseDeg": -39,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "camp_03",
+          "durationMs": 160,
+          "attachments": {
+            "nearPalm": [
+              79.89,
+              105.76
+            ],
+            "lampGrip": [
+              172.65,
+              104.48
+            ],
+            "lampSupport": [
+              72.71,
+              107.28
+            ],
+            "beamAngleDegClockwise": -14.0
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -11
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  146.40353747066172,
+                  187.75106323493137
+                ],
+                "clockwiseDeg": -25.317256613717603,
+                "scale": 0.9526130290236798
+              },
+              "leg-near": {
+                "atPx": [
+                  116.6519665752131,
+                  191.40409680350066
+                ],
+                "clockwiseDeg": 19.38793388266009,
+                "scale": 0.8254845221755457
+              },
+              "arm-far-base": {
+                "atPx": [
+                  160.51003204850252,
+                  139.25432604333642
+                ],
+                "clockwiseDeg": -26,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    152.51003204850252,
+                    140.4543260433364
+                  ],
+                  [
+                    160.51003204850252,
+                    139.25432604333642
+                  ],
+                  [
+                    173.51003204850252,
+                    120.50432604333642
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  122.12169383376201,
+                  138.9213059695798
+                ],
+                "clockwiseDeg": -7,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  124.80351815674297,
+                  129.17180247962364
+                ],
+                "clockwiseDeg": -3,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  92.60472142436831,
+                  144.48499088005866
+                ],
+                "clockwiseDeg": -179,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  173.51003204850252,
+                  120.50432604333642
+                ],
+                "clockwiseDeg": -21,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "camp_04",
+          "durationMs": 180,
+          "attachments": {
+            "nearPalm": [
+              74.83,
+              109.69
+            ],
+            "lampGrip": [
+              173.06,
+              105.69
+            ],
+            "lampSupport": [
+              68.08,
+              112.56
+            ],
+            "beamAngleDegClockwise": -13.67
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -11
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  146.40353747066172,
+                  188.75106323493137
+                ],
+                "clockwiseDeg": -26.15702852822166,
+                "scale": 0.9406371766225409
+              },
+              "leg-near": {
+                "atPx": [
+                  116.6519665752131,
+                  192.40409680350066
+                ],
+                "clockwiseDeg": 20.313392773521954,
+                "scale": 0.8150475523425205
+              },
+              "arm-far-base": {
+                "atPx": [
+                  160.51003204850252,
+                  140.25432604333642
+                ],
+                "clockwiseDeg": -25,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    152.51003204850252,
+                    141.4543260433364
+                  ],
+                  [
+                    160.51003204850252,
+                    140.25432604333642
+                  ],
+                  [
+                    173.8352847062347,
+                    121.73406304283877
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  122.12169383376201,
+                  139.9213059695798
+                ],
+                "clockwiseDeg": -7,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  124.80351815674297,
+                  130.17180247962364
+                ],
+                "clockwiseDeg": 0,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  92.60472142436831,
+                  145.48499088005866
+                ],
+                "clockwiseDeg": -190,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  173.8352847062347,
+                  121.73406304283877
+                ],
+                "clockwiseDeg": -20,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "camp_05",
+          "durationMs": 160,
+          "attachments": {
+            "nearPalm": [
+              79.72,
+              107.88
+            ],
+            "lampGrip": [
+              174.81,
+              106.45
+            ],
+            "lampSupport": [
+              72.63,
+              109.78
+            ],
+            "beamAngleDegClockwise": -12.33
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -11
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  146.90258146344652,
+                  190.10280940602794
+                ],
+                "clockwiseDeg": -26.965399958646465,
+                "scale": 0.9177109853445408
+              },
+              "leg-near": {
+                "atPx": [
+                  117.09178764978252,
+                  193.23605009247586
+                ],
+                "clockwiseDeg": 21.416077826236886,
+                "scale": 0.8124686157838577
+              },
+              "arm-far-base": {
+                "atPx": [
+                  161.83358787321075,
+                  141.23984876187367
+                ],
+                "clockwiseDeg": -24,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    153.83358787321075,
+                    142.91984876187368
+                  ],
+                  [
+                    161.83358787321075,
+                    141.23984876187367
+                  ],
+                  [
+                    175.495738961147,
+                    122.50523834023954
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  123.47663283897327,
+                  140.8567125450224
+                ],
+                "clockwiseDeg": -6,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  126.32820100458855,
+                  131.15549823974857
+                ],
+                "clockwiseDeg": -1,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  93.86705631709951,
+                  145.90440788005424
+                ],
+                "clockwiseDeg": -182,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  175.495738961147,
+                  122.50523834023954
+                ],
+                "clockwiseDeg": -19,
+                "scale": 1
+              }
+            }
+          }
+        },
+        {
+          "name": "camp_06",
+          "durationMs": 190,
+          "attachments": {
+            "nearPalm": [
+              120.98,
+              147.82
+            ],
+            "lampGrip": [
+              173.87,
+              106.21
+            ],
+            "lampSupport": [
+              125.8,
+              142.28
+            ],
+            "beamAngleDegClockwise": -12.33
+          },
+          "assembly": {
+            "groundAdjustPx": [
+              0,
+              -11
+            ],
+            "wholeRotationClockwise": 0,
+            "wholeRotationPivotPx": [
+              131,
+              118
+            ],
+            "pieces": {
+              "leg-far": {
+                "atPx": [
+                  146.39556293711692,
+                  189.4457591166338
+                ],
+                "clockwiseDeg": -26.758771961505193,
+                "scale": 0.9325514502173063
+              },
+              "leg-near": {
+                "atPx": [
+                  116.53462686181683,
+                  192.05825250549486
+                ],
+                "clockwiseDeg": 19.90505346239646,
+                "scale": 0.8170761500970188
+              },
+              "arm-far-base": {
+                "atPx": [
+                  162.14896992710996,
+                  141.1909474068041
+                ],
+                "clockwiseDeg": -27,
+                "scale": 0.85
+              },
+              "farArmHiddenExtension": {
+                "pathPx": [
+                  [
+                    154.14896992710996,
+                    142.3909474068041
+                  ],
+                  [
+                    162.14896992710996,
+                    141.1909474068041
+                  ],
+                  [
+                    174.81975734344397,
+                    122.21692183893707
+                  ]
+                ],
+                "layer": "behind torso, fill on unexposed joint"
+              },
+              "torso": {
+                "atPx": [
+                  123.83264509595341,
+                  139.79832349813577
+                ],
+                "clockwiseDeg": -5,
+                "scale": 1
+              },
+              "head": {
+                "atPx": [
+                  126.853088488916,
+                  130.14835346139947
+                ],
+                "clockwiseDeg": -2,
+                "scale": 1
+              },
+              "arm-near": {
+                "atPx": [
+                  94.13948382544257,
+                  144.32849168082342
+                ],
+                "clockwiseDeg": -36,
+                "scale": 1
+              },
+              "glove-far": {
+                "atPx": [
+                  174.81975734344397,
+                  122.21692183893707
+                ],
+                "clockwiseDeg": -22,
+                "scale": 1
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "partOriginsNativePx": {
+    "head": [
+      330.0,
+      286.0
+    ],
+    "torso": [
+      203.0,
+      39.0
+    ],
+    "leg-near": [
+      204.0,
+      36.0
+    ],
+    "leg-far": [
+      73.0,
+      31.0
+    ],
+    "arm-near": [
+      86.0,
+      23.0
+    ],
+    "arm-far-base": [
+      13.0,
+      51.0
+    ],
+    "glove-far": [
+      51.0,
+      71.0
+    ]
+  },
+  "attachmentCoordinates": "local frame pixels, +x right, +y down. mirror x around footAnchorPx when facing left",
+  "lampAsset": "Gemini separate; excluded from runtime action frames; portrait is the original approved board"
+}
