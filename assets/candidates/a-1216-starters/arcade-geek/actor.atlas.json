@@ -1,0 +1,532 @@
+{
+  "frames": {
+    "arcade-geek-idle-00": {
+      "frame": {
+        "x": 1278,
+        "y": 298,
+        "w": 191,
+        "h": 281
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 448,
+        "h": 384
+      },
+      "spriteSourceSize": {
+        "x": 110,
+        "y": 71,
+        "w": 191,
+        "h": 281
+      }
+    },
+    "arcade-geek-idle-01": {
+      "frame": {
+        "x": 437,
+        "y": 298,
+        "w": 195,
+        "h": 282
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 448,
+        "h": 384
+      },
+      "spriteSourceSize": {
+        "x": 111,
+        "y": 70,
+        "w": 195,
+        "h": 282
+      }
+    },
+    "arcade-geek-idle-02": {
+      "frame": {
+        "x": 1473,
+        "y": 298,
+        "w": 187,
+        "h": 281
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 448,
+        "h": 384
+      },
+      "spriteSourceSize": {
+        "x": 117,
+        "y": 71,
+        "w": 187,
+        "h": 281
+      }
+    },
+    "arcade-geek-idle-03": {
+      "frame": {
+        "x": 1078,
+        "y": 298,
+        "w": 196,
+        "h": 281
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 448,
+        "h": 384
+      },
+      "spriteSourceSize": {
+        "x": 111,
+        "y": 71,
+        "w": 196,
+        "h": 281
+      }
+    },
+    "arcade-geek-walk-00": {
+      "frame": {
+        "x": 1639,
+        "y": 4,
+        "w": 218,
+        "h": 283
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 448,
+        "h": 384
+      },
+      "spriteSourceSize": {
+        "x": 90,
+        "y": 69,
+        "w": 218,
+        "h": 283
+      }
+    },
+    "arcade-geek-walk-01": {
+      "frame": {
+        "x": 188,
+        "y": 4,
+        "w": 206,
+        "h": 287
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 448,
+        "h": 384
+      },
+      "spriteSourceSize": {
+        "x": 103,
+        "y": 65,
+        "w": 206,
+        "h": 287
+      }
+    },
+    "arcade-geek-walk-02": {
+      "frame": {
+        "x": 213,
+        "y": 298,
+        "w": 220,
+        "h": 282
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 448,
+        "h": 384
+      },
+      "spriteSourceSize": {
+        "x": 98,
+        "y": 70,
+        "w": 220,
+        "h": 282
+      }
+    },
+    "arcade-geek-walk-03": {
+      "frame": {
+        "x": 1055,
+        "y": 4,
+        "w": 193,
+        "h": 285
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 448,
+        "h": 384
+      },
+      "spriteSourceSize": {
+        "x": 115,
+        "y": 67,
+        "w": 193,
+        "h": 285
+      }
+    },
+    "arcade-geek-attack-00": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 180,
+        "h": 290
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 448,
+        "h": 384
+      },
+      "spriteSourceSize": {
+        "x": 116,
+        "y": 62,
+        "w": 180,
+        "h": 290
+      }
+    },
+    "arcade-geek-attack-01": {
+      "frame": {
+        "x": 809,
+        "y": 585,
+        "w": 210,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 448,
+        "h": 384
+      },
+      "spriteSourceSize": {
+        "x": 100,
+        "y": 94,
+        "w": 210,
+        "h": 258
+      }
+    },
+    "arcade-geek-attack-02": {
+      "frame": {
+        "x": 810,
+        "y": 298,
+        "w": 264,
+        "h": 281
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 448,
+        "h": 384
+      },
+      "spriteSourceSize": {
+        "x": 109,
+        "y": 71,
+        "w": 264,
+        "h": 281
+      }
+    },
+    "arcade-geek-attack-03": {
+      "frame": {
+        "x": 860,
+        "y": 4,
+        "w": 191,
+        "h": 286
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 448,
+        "h": 384
+      },
+      "spriteSourceSize": {
+        "x": 115,
+        "y": 66,
+        "w": 191,
+        "h": 286
+      }
+    },
+    "arcade-geek-skill-00": {
+      "frame": {
+        "x": 398,
+        "y": 4,
+        "w": 171,
+        "h": 287
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 448,
+        "h": 384
+      },
+      "spriteSourceSize": {
+        "x": 112,
+        "y": 65,
+        "w": 171,
+        "h": 287
+      }
+    },
+    "arcade-geek-skill-01": {
+      "frame": {
+        "x": 4,
+        "y": 298,
+        "w": 205,
+        "h": 283
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 448,
+        "h": 384
+      },
+      "spriteSourceSize": {
+        "x": 100,
+        "y": 69,
+        "w": 205,
+        "h": 283
+      }
+    },
+    "arcade-geek-skill-02": {
+      "frame": {
+        "x": 573,
+        "y": 4,
+        "w": 283,
+        "h": 286
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 448,
+        "h": 384
+      },
+      "spriteSourceSize": {
+        "x": 108,
+        "y": 66,
+        "w": 283,
+        "h": 286
+      }
+    },
+    "arcade-geek-skill-03": {
+      "frame": {
+        "x": 1252,
+        "y": 4,
+        "w": 195,
+        "h": 284
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 448,
+        "h": 384
+      },
+      "spriteSourceSize": {
+        "x": 105,
+        "y": 68,
+        "w": 195,
+        "h": 284
+      }
+    },
+    "arcade-geek-hit-00": {
+      "frame": {
+        "x": 1664,
+        "y": 298,
+        "w": 182,
+        "h": 281
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 448,
+        "h": 384
+      },
+      "spriteSourceSize": {
+        "x": 115,
+        "y": 71,
+        "w": 182,
+        "h": 281
+      }
+    },
+    "arcade-geek-hit-01": {
+      "frame": {
+        "x": 353,
+        "y": 585,
+        "w": 250,
+        "h": 279
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 448,
+        "h": 384
+      },
+      "spriteSourceSize": {
+        "x": 60,
+        "y": 73,
+        "w": 250,
+        "h": 279
+      }
+    },
+    "arcade-geek-hit-02": {
+      "frame": {
+        "x": 607,
+        "y": 585,
+        "w": 198,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 448,
+        "h": 384
+      },
+      "spriteSourceSize": {
+        "x": 120,
+        "y": 88,
+        "w": 198,
+        "h": 264
+      }
+    },
+    "arcade-geek-down-00": {
+      "frame": {
+        "x": 1023,
+        "y": 585,
+        "w": 246,
+        "h": 255
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 448,
+        "h": 384
+      },
+      "spriteSourceSize": {
+        "x": 71,
+        "y": 97,
+        "w": 246,
+        "h": 255
+      }
+    },
+    "arcade-geek-down-01": {
+      "frame": {
+        "x": 1273,
+        "y": 585,
+        "w": 283,
+        "h": 246
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 448,
+        "h": 384
+      },
+      "spriteSourceSize": {
+        "x": 44,
+        "y": 106,
+        "w": 283,
+        "h": 246
+      }
+    },
+    "arcade-geek-down-02": {
+      "frame": {
+        "x": 1560,
+        "y": 585,
+        "w": 308,
+        "h": 207
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 448,
+        "h": 384
+      },
+      "spriteSourceSize": {
+        "x": 48,
+        "y": 145,
+        "w": 308,
+        "h": 207
+      }
+    },
+    "arcade-geek-camp-00": {
+      "frame": {
+        "x": 636,
+        "y": 298,
+        "w": 170,
+        "h": 282
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 448,
+        "h": 384
+      },
+      "spriteSourceSize": {
+        "x": 122,
+        "y": 70,
+        "w": 170,
+        "h": 282
+      }
+    },
+    "arcade-geek-camp-01": {
+      "frame": {
+        "x": 4,
+        "y": 585,
+        "w": 170,
+        "h": 281
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 448,
+        "h": 384
+      },
+      "spriteSourceSize": {
+        "x": 119,
+        "y": 71,
+        "w": 170,
+        "h": 281
+      }
+    },
+    "arcade-geek-camp-02": {
+      "frame": {
+        "x": 1451,
+        "y": 4,
+        "w": 184,
+        "h": 284
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 448,
+        "h": 384
+      },
+      "spriteSourceSize": {
+        "x": 122,
+        "y": 68,
+        "w": 184,
+        "h": 284
+      }
+    },
+    "arcade-geek-camp-03": {
+      "frame": {
+        "x": 178,
+        "y": 585,
+        "w": 171,
+        "h": 280
+      },
+      "rotated": false,
+      "trimmed": true,
+      "sourceSize": {
+        "w": 448,
+        "h": 384
+      },
+      "spriteSourceSize": {
+        "x": 118,
+        "y": 72,
+        "w": 171,
+        "h": 280
+      }
+    }
+  },
+  "meta": {
+    "image": "actor.png",
+    "size": {
+      "w": 1872,
+      "h": 870
+    },
+    "scale": "1"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "id": "ticket_gate",
+  "footAnchorPx": [
+    352,
+    360
+  ],
+  "phaserOrigin": [
+    0.5,
+    0.8653846153846154
+  ],
+  "clips": {
+    "walk": {
+      "frames": [
+        {
+          "name": "ticket_gate-walk-00",
+          "durationMs": 145
+        },
+        {
+          "name": "ticket_gate-walk-01",
+          "durationMs": 115
+        },
+        {
+          "name": "ticket_gate-walk-02",
+          "durationMs": 145
+        },
+        {
+          "name": "ticket_gate-walk-03",
+          "durationMs": 115
+        }
+      ],
+      "durationMs": 520,
+      "loop": true
+    },
+    "attack": {
+      "frames": [
+        {
+          "name": "ticket_gate-attack-00",
+          "durationMs": 115
+        },
+        {
+          "name": "ticket_gate-attack-01",
+          "durationMs": 125
+        },
+        {
+          "name": "ticket_gate-attack-02",
+          "durationMs": 150
+        },
+        {
+          "name": "ticket_gate-attack-03",
+          "durationMs": 100
+        },
+        {
+          "name": "ticket_gate-attack-04",
+          "durationMs": 160
+        }
+      ],
+      "durationMs": 650,
+      "loop": false,
+      "cueFrame": "ticket_gate-attack-03"
+    },
+    "hit": {
+      "frames": [
+        {
+          "name": "ticket_gate-hit-00",
+          "durationMs": 75
+        },
+        {
+          "name": "ticket_gate-hit-01",
+          "durationMs": 100
+        },
+        {
+          "name": "ticket_gate-hit-02",
+          "durationMs": 135
+        }
+      ],
+      "durationMs": 310,
+      "loop": false
+    },
+    "down": {
+      "frames": [
+        {
+          "name": "ticket_gate-down-00",
+          "durationMs": 95
+        },
+        {
+          "name": "ticket_gate-down-01",
+          "durationMs": 115
+        },
+        {
+          "name": "ticket_gate-down-02",
+          "durationMs": 140
+        },
+        {
+          "name": "ticket_gate-down-03",
+          "durationMs": 360
+        }
+      ],
+      "durationMs": 710,
+      "loop": false
+    }
+  }
+}
