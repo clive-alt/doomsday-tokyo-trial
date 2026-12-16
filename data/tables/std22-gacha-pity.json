@@ -1,17 +1,17 @@
 {
- "table": "抽卡保底規則表（企劃）",
+ "table": "抽卡保底規則表（方案 B・已實裝）",
  "std_no": [
   22
  ],
- "note": "企劃稿-未實裝（Codex 起草，12/09 製作人定案，遊戲尚未實作）",
+ "note": "2026-12-16 製作人核定方案 B 並已實裝於 src/core/shopRules.ts、src/a1209Shop.ts 與 src/ui1208/recruitDrawPage.ts",
  "rows": [
   {
    "pool_id": "standard",
    "hard_pity_count": 50,
-   "soft_pity_rate": 0.14,
-   "soft_pity_start": 30,
-   "base_ssr_rate": 0.07,
-   "soft_pity_forced_character_ssr_rate": 0.2,
+   "soft_pity_start": 40,
+   "soft_pity_step": 0.04,
+   "base_ssr_rate": 0.028,
+   "effective_ssr_rate": 0.0389,
    "wishlist_rule": {
     "enabled": false,
     "on_ssr": "uniform_ssr_pool"
@@ -19,27 +19,27 @@
    "counter_scope": "per_save_per_pool",
    "currency_id": "diamonds",
    "counter_reset": "any_ssr_in_same_pool",
-   "status": "企劃稿-未實裝",
-   "note": "試驗值／未實裝。普通抽次綜合 SSR 率為 70% × 10%＝7%。只用基礎率估算，前 49 抽未中約 2.86%；第 30 抽起改 14%，第 50 抽前仍未中約 0.60%，用來限制少數長尾。一般與指定池各自記帳。SSR 在有效池內的同稀有度角色等機率分配。"
+   "status": "已實裝",
+   "note": "方案 B（已實裝）。基礎綜合 SSR 率 70% × 4%＝2.8%（SR 18.2%／R 49.0%／強化道具 30.0%）；第 40 抽起進入軟保底，每抽綜合 SSR 率 +4%（第 40 抽 6.8%、…、第 49 抽 42.8%）；第 50 抽 100% 必中 SSR。含保底綜合 SSR 率 3.89%（期望 25.7 抽／隻）。一般池與專屬池各自記帳，中 SSR 即歸零。"
   },
   {
    "pool_id": "target",
    "hard_pity_count": 50,
-   "soft_pity_rate": 0.14,
-   "soft_pity_start": 30,
-   "base_ssr_rate": 0.07,
-   "soft_pity_forced_character_ssr_rate": 0.2,
+   "soft_pity_start": 40,
+   "soft_pity_step": 0.04,
+   "base_ssr_rate": 0.028,
+   "effective_ssr_rate": 0.0389,
    "wishlist_rule": {
     "enabled": true,
     "selection_count": 1,
-    "on_ssr": "selected_ssr_only",
+    "on_ssr": "weekly_up_ssr_only",
     "selection_change_resets_counter": false
    },
    "counter_scope": "per_save_per_pool",
-   "currency_id": "target-ticket",
+   "currency_id": "diamonds",
    "counter_reset": "any_ssr_in_same_pool",
-   "status": "企劃稿-未實裝",
-   "note": "試驗值／未實裝。普通抽次綜合 SSR 率為 70% × 10%＝7%。只用基礎率估算，前 49 抽未中約 2.86%；第 30 抽起改 14%，第 50 抽前仍未中約 0.60%，用來限制少數長尾。一般與指定池各自記帳。每次確認抽卡鎖定一位有效 SSR；更換人選保留指定池計數。"
+   "status": "已實裝",
+   "note": "方案 B（已實裝）。基礎綜合 SSR 率 70% × 4%＝2.8%（SR 18.2%／R 49.0%／強化道具 30.0%）；第 40 抽起每抽綜合 SSR 率 +4%；第 50 抽 100% 必中當週 UP SSR。含保底綜合 SSR 率 3.89%（期望 25.7 抽／隻）。抽中 SSR 必為當週輪替 UP 角色；換週不重置專屬池保底計數。"
   }
  ]
 }
